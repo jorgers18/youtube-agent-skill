@@ -4,8 +4,8 @@
  "language": "es-ES",
  "voice": {
   "reference": "$STUDIO_HOME/voices/ref_infantil.wav",
-  "exaggeration": 0.75,
-  "cfg_weight": 0.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
   "temperature": 0.8,
   "tempo": 1.0,
   "aliases": {
@@ -16,7 +16,8 @@
    "groak": "croac",
    "wow": "guau"
   },
-  "max_tries": 8
+  "max_tries": 8,
+  "_profile": "Parecida a Speechma 'Ximena' (es-ES, femenina, estándar): mujer joven castellana, clara y amable."
  },
  "style": {
   "chip": "#ff9ff3",

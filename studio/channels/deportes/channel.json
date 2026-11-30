@@ -3,12 +3,12 @@
  "slug": "deportes",
  "language": "es-ES",
  "voice": {
-  "reference": "$STUDIO_HOME/voices/ref_grave.wav",
-  "exaggeration": 0.75,
-  "cfg_weight": 0.35,
+  "reference": "$STUDIO_HOME/voices/ref_castellano.wav",
+  "exaggeration": 0.6,
+  "cfg_weight": 0.45,
   "temperature": 0.8,
-  "tempo": 1.06,
-  "fx": "acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2,equalizer=f=110:t=q:w=1:g=4,equalizer=f=3200:t=q:w=1.2:g=3,equalizer=f=8000:t=q:w=1:g=1.5"
+  "tempo": 1.03,
+  "_profile": "Parecida a Speechma 'Santa Rivas' (es-ES, masculina, natural): hombre castellano, natural y cercano."
  },
  "style": {
   "chip": "#ffd60a",
