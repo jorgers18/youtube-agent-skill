@@ -1,6 +1,6 @@
 {
- "script": "¡Hola, peques! ¿Jugamos a los sonidos de los animales? ¿Cómo hace el perro? ¡Guau, guau! ¿Cómo hace el gato? ¡Miau, miau! ¿Cómo hace la rana? ¡Croac, croac! Perro, guau. Gato, miau. Rana, croac. ¡Muy bien, peques! ¡Hasta la próxima!",
- "heard": "Hola peques, ¿Jugamos a los sonidos de los animales? ¿Cómo hace el perro? ¡Guau, guau! ¿Cómo hace el gato? ¡Mío, mío! ¿Cómo hace la rana? ¡Cruac, cruac! Perro, guau, gato, mío, rana, cruac. Muy bien, peques. Hasta la próxima.",
- "similarity_raw": 0.846,
+ "script": "¡Hola, peques! ¿Jugamos a los sonidos de los animales? ¿Cómo hace el perro? ¡Guau, guau! ¿Cómo hace el gato? ¡Miau, miau! ¿Cómo hace la rana? ¡Croac, croac! ¡Qué bien! ¿Lo repetimos todos juntos? Perro, guau. Gato, miau. Rana, croac. ¡Muy bien, peques! ¡Hasta la próxima!",
+ "heard": "Hola peques, ¿jugamos a los sonidos de los animales? ¿Cómo hace el perro? ¡Guau, guau! ¿Cómo hace el gato? ¡Miao, miau! ¿Cómo hace la rana? ¡Crowac, crowac! Qué bien, lo repetimos todos juntos. Perro, guau, gato, miau, rana, crowac. Muy bien, peques, hasta la próxima.",
+ "similarity_raw": 0.911,
  "note": "Numbers are heard as digits, so raw similarity below 1.0 is normal; read both texts."
 }
