@@ -1,0 +1,39 @@
+#!/usr/bin/env bash
+# One-time setup for the studio on a fresh machine or cloud session (~5-10 min, ~4 GB).
+# Needs network access to: pypi, github.com, huggingface.co, us.aws.cdn.hf.co
+# Installs into $STUDIO_HOME (default ~/.studio): a venv with Chatterbox (voice) + faster-whisper (checks),
+# the Spanish (Spain) reference voice used for cloning, and warms the model caches.
+set -euo pipefail
+STUDIO_HOME="${STUDIO_HOME:-$HOME/.studio}"
+export HF_HOME="$STUDIO_HOME/hf" HF_HUB_DISABLE_XET=1
+mkdir -p "$STUDIO_HOME/voices"
+
+command -v ffmpeg >/dev/null || { apt-get update -q && apt-get install -y -q ffmpeg; }
+node -e "require('playwright')" 2>/dev/null || { echo "playwright (node) is required"; exit 1; }
+python3 -c "import PIL" 2>/dev/null || pip install -q pillow
+
+if [ ! -x "$STUDIO_HOME/venv/bin/python" ]; then
+  python3 -m venv "$STUDIO_HOME/venv"
+fi
+"$STUDIO_HOME/venv/bin/pip" install -q chatterbox-tts faster-whisper num2words "setuptools<81"
+
+# Castilian reference voice: Piper es_ES-davefx (CC0) reads a sentence full of z/c sounds;
+# Chatterbox clones its accent and timbre.
+REF="$STUDIO_HOME/voices/ref_castellano.wav"
+if [ ! -f "$REF" ]; then
+  pip install -q piper-tts
+  base=https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/davefx/medium
+  curl -sSL -o "$STUDIO_HOME/voices/davefx.onnx" "$base/es_ES-davefx-medium.onnx"
+  curl -sSL -o "$STUDIO_HOME/voices/davefx.onnx.json" "$base/es_ES-davefx-medium.onnx.json"
+  echo "Hola a todos. Hoy os cuento una curiosidad que seguro que no conocíais. En Zaragoza, en Valencia y en Barcelona, cinco cerezas y doce zapatos. Vosotros ya sabéis que el cielo de Castilla es azul. Venga, vamos a ello." \
+    | python3 -m piper -m "$STUDIO_HOME/voices/davefx.onnx" -f "$REF"
+fi
+
+# Warm caches (downloads Chatterbox multilingual + Whisper small once)
+"$STUDIO_HOME/venv/bin/python" - <<'EOF'
+from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+from faster_whisper import WhisperModel
+ChatterboxMultilingualTTS.from_pretrained(device="cpu"); WhisperModel("small", device="cpu", compute_type="int8")
+print("models ready")
+EOF
+echo "STUDIO READY at $STUDIO_HOME"

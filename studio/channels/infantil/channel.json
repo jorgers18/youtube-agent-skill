@@ -1,0 +1,7 @@
+{
+ "name": "Animalitos Curiosos",
+ "slug": "infantil",
+ "language": "es-ES",
+ "voice": {"reference": "$STUDIO_HOME/voices/ref_castellano.wav", "exaggeration": 0.6, "cfg_weight": 0.5, "temperature": 0.8, "tempo": 0.97},
+ "style": {"chip": "#ff9ff3", "accent": "#ffd93d", "gap": 0.5, "end_hold": 1.2}
+}

@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 .DS_Store
 zips/
+studio/channels/*/videos/*/build/
+studio/channels/*/videos/*/out/*.mp4
+studio/channels/*/videos/*/out/*.png
+__pycache__/

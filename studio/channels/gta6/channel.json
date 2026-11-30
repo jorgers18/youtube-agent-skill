@@ -1,0 +1,7 @@
+{
+ "name": "Leonida al Día",
+ "slug": "gta6",
+ "language": "es-ES",
+ "voice": {"reference": "$STUDIO_HOME/voices/ref_castellano.wav", "exaggeration": 0.75, "cfg_weight": 0.4, "temperature": 0.8, "tempo": 1.08},
+ "style": {"chip": "#ff4fd8", "accent": "#4df3ff", "gap": 0.3, "end_hold": 0.9}
+}

@@ -1,0 +1,7 @@
+{
+ "name": "Fútbol en 30 segundos",
+ "slug": "deportes",
+ "language": "es-ES",
+ "voice": {"reference": "$STUDIO_HOME/voices/ref_castellano.wav", "exaggeration": 0.7, "cfg_weight": 0.4, "temperature": 0.8, "tempo": 1.06},
+ "style": {"chip": "#ffd60a", "accent": "#ffd60a", "gap": 0.35, "end_hold": 1.0}
+}

@@ -1,0 +1,181 @@
+#!/usr/bin/env python3
+"""Studio production CLI.
+
+    python3 studio/engine/make.py preview <video_dir>   # stills of every scene, no voice needed
+    python3 studio/engine/make.py tts     <video_dir> [i ...]  # narration (all lines, or only line i)
+    python3 studio/engine/make.py render  <video_dir>   # animate + mux -> <video_dir>/out/video.mp4
+    python3 studio/engine/make.py check   <video_dir>   # Whisper the final audio, compare to script
+    python3 studio/engine/make.py kit     <video_dir>   # upload kit: out/upload.md
+    python3 studio/engine/make.py all     <video_dir>   # tts + render + check + kit
+
+Heavy deps live in $STUDIO_HOME (default ~/.studio); run studio/setup.sh once per machine.
+"""
+import difflib, json, os, re, subprocess, sys, shutil
+
+ENGINE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, ENGINE)
+import core  # noqa: E402
+
+HOME = os.path.expanduser(os.environ.get("STUDIO_HOME", "~/.studio"))
+VPY = os.path.join(HOME, "venv", "bin", "python")
+ENV = dict(os.environ, HF_HOME=os.path.join(HOME, "hf"), HF_HUB_DISABLE_XET="1", STUDIO_HOME=HOME)
+
+
+def sh(*a, **k):
+    subprocess.run(a, check=True, **k)
+
+
+def need_setup():
+    if not os.path.exists(VPY):
+        raise SystemExit(f"Studio not set up: run  bash studio/setup.sh  (expects {VPY})")
+
+
+def paths(vd):
+    b = os.path.join(vd, "build"); o = os.path.join(vd, "out")
+    for p in (b, o, os.path.join(b, "tts"), os.path.join(b, "audio")):
+        os.makedirs(p, exist_ok=True)
+    return b, o
+
+
+def cmd_tts(vd, only=()):
+    need_setup(); b, _ = paths(vd)
+    v = core.load_video(vd); ch = core.load_channel(vd)
+    json.dump(v.LINES, open(os.path.join(b, "lines.json"), "w"), ensure_ascii=False)
+    json.dump(ch["voice"], open(os.path.join(b, "voice.json"), "w"))
+    sh(VPY, os.path.join(ENGINE, "tts_verify.py"), os.path.join(b, "tts"), os.path.join(b, "lines.json"),
+       os.path.join(b, "voice.json"), *[str(i) for i in only], env=ENV)
+
+
+def prepare_audio(vd):
+    """Apply channel tempo to the raw TTS lines; return per-scene (pcm path, words, dur)."""
+    b, _ = paths(vd); ch = core.load_channel(vd); f = float(ch["voice"].get("tempo", 1.0))
+    W = json.load(open(os.path.join(b, "tts", "words.json"))); out = []
+    for i in range(len(W)):
+        src = os.path.join(b, "tts", f"s{i}.wav"); dst = os.path.join(b, "audio", f"p{i}.wav")
+        af = ["-af", f"atempo={f}"] if abs(f - 1) > 1e-3 else []
+        sh("ffmpeg", "-y", "-v", "error", "-i", src, *af, "-ar", "44100", "-ac", "1", "-c:a", "pcm_s16le", dst)
+        e = W[str(i)]
+        out.append((dst, [(w, s / f, en / f) for w, s, en in e["words"]], e["dur"] / f))
+    return out
+
+
+def cmd_render(vd):
+    b, o = paths(vd); v = core.load_video(vd); ch = core.load_channel(vd)
+    style = ch.get("style", {}); audio = prepare_audio(vd)
+    n_sc = len(v.SCENES); gaps = [style.get("gap", 0.35)] * (n_sc - 1) + [style.get("end_hold", 1.0)]
+    parts = []
+    for i, sc in enumerate(v.SCENES):
+        pcm, words, D = audio[i]; e = core.envelope(pcm)
+        T = D + gaps[i]; n = int(round(T * core.FPS)); fr = []
+        for k in range(n):
+            t = k / core.FPS; a = e[min(k, len(e) - 1)] if t < D else 0.0
+            fr.append({"svg": sc["fn"](t, a, words, D), "ts": 0.6 + 0.4 * core.ease(t / 0.25),
+                       "to": min(1, t / 0.12), "bz": 1 + 0.05 * t / T})
+        html = os.path.abspath(os.path.join(b, f"s{i}.html"))
+        open(html, "w").write(core.scene_html(sc["bg"], v.TAG, sc.get("big"), sc.get("h"), sc.get("sub"),
+                                              style.get("chip", "#ffd60a"), style.get("accent", "#ffd60a")))
+        fj = os.path.join(b, f"fr{i}.json"); json.dump(fr, open(fj, "w"))
+        d = os.path.join(b, "frames", f"s{i}"); shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
+        sh("node", os.path.join(ENGINE, "frames.js"), html, fj, d)
+        seg = os.path.join(b, "audio", f"a{i}.wav")
+        sh("ffmpeg", "-y", "-v", "error", "-i", pcm, "-af", f"apad=whole_dur={T:.3f}", "-t", f"{n / core.FPS:.4f}", seg)
+        parts.append((d, n, seg)); print(f"scene {i}: {n} frames", flush=True)
+    with open(os.path.join(b, "imgs.txt"), "w") as fh:
+        for d, n, _ in parts:
+            for k in range(n):
+                fh.write(f"file '{os.path.abspath(d)}/f{k:05d}.jpg'\nduration {1 / core.FPS:.6f}\n")
+    with open(os.path.join(b, "auds.txt"), "w") as fh:
+        for *_, a in parts:
+            fh.write(f"file '{os.path.abspath(a)}'\n")
+    full = os.path.join(b, "full.wav")
+    sh("ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(b, "auds.txt"), "-c:a", "pcm_s16le", full)
+    mp4 = os.path.join(o, "video.mp4")
+    sh("ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(b, "imgs.txt"), "-i", full,
+       "-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-crf", "20", "-preset", "medium",
+       "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-shortest", mp4)
+    print("RENDERED", mp4, flush=True)
+
+
+def cmd_check(vd):
+    need_setup(); b, o = paths(vd); v = core.load_video(vd)
+    code = ("import torchaudio as ta,sys\nfrom faster_whisper import WhisperModel\n"
+            "m=WhisperModel('small',device='cpu',compute_type='int8')\nw,sr=ta.load(sys.argv[1])\n"
+            "a=ta.functional.resample(w.mean(0),sr,16000).numpy()\nprint(''.join(s.text for s in m.transcribe(a,language='es')[0]).strip())")
+    heard = subprocess.run([VPY, "-c", code, os.path.join(b, "full.wav")], env=ENV, capture_output=True, text=True, check=True).stdout.strip().splitlines()[-1]
+    sys.path.insert(0, ENGINE)
+    norm = lambda s: re.sub(r"[^a-záéíóúüñ0-9 ]", " ", s.lower()).split()
+    script = " ".join(v.LINES)
+    sim = difflib.SequenceMatcher(None, norm(script), norm(heard)).ratio()
+    rep = {"script": script, "heard": heard, "similarity_raw": round(sim, 3),
+           "note": "Numbers are heard as digits, so raw similarity below 1.0 is normal; read both texts."}
+    json.dump(rep, open(os.path.join(o, "check.json"), "w"), ensure_ascii=False, indent=1)
+    print(json.dumps(rep, ensure_ascii=False, indent=1))
+
+
+def cmd_kit(vd):
+    _, o = paths(vd); v = core.load_video(vd); m = v.META; ch = core.load_channel(vd)
+    tags = ", ".join(m.get("tags", []))
+    md = f"""# Paquete de subida
+
+**Canal:** {ch['name']}
+**Archivo:** `out/video.mp4` (vertical 1080x1920, Short)
+
+## Título
+{m['title']}
+
+## Texto de portada
+{m.get('thumb', '')}
+
+## Descripción
+{m['description']}
+
+## Etiquetas
+{tags}
+
+## Ajustes en YouTube Studio
+- Público: **{'Contenido para niños (made for kids): SÍ' if m.get('made_for_kids') else 'No es contenido para niños'}**
+- Contenido alterado o sintético: **Sí** (voz generada por IA)
+- Licencia: estándar de YouTube
+
+## Checklist antes de publicar
+- [ ] Escuchado entero: voz completa, sin cortes ni palabras raras
+- [ ] Datos verificados (ver `facts` en video.py)
+- [ ] Título y portada revisados con /yt-package
+"""
+    open(os.path.join(o, "upload.md"), "w").write(md); print("KIT", os.path.join(o, "upload.md"))
+
+
+def cmd_preview(vd):
+    """Render one still per scene at 60% of a fake 4 s line, mouth half open. No voice needed."""
+    b, o = paths(vd); v = core.load_video(vd); ch = core.load_channel(vd); style = ch.get("style", {})
+    fs = []
+    for i, sc in enumerate(v.SCENES):
+        fake = [(w, j * 0.3, j * 0.3 + 0.25) for j, w in enumerate(v.LINES[i].split())]
+        D = max(1.0, len(fake) * 0.3); svg = sc["fn"](D * 0.6, 0.5, fake, D)
+        page = core.scene_html(sc["bg"], v.TAG, sc.get("big"), sc.get("h"), sc.get("sub"),
+                               style.get("chip", "#ffd60a"), style.get("accent", "#ffd60a")).replace(
+            '<svg id="fg" class="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>',
+            f'<svg id="fg" class="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">{svg}</svg>')
+        p = os.path.abspath(os.path.join(b, f"preview{i}.html")); open(p, "w").write(page); fs.append(p)
+    sh("node", os.path.join(ENGINE, "shot.js"), *fs)
+    from PIL import Image
+    n = len(fs); cols = min(n, 3); rows = (n + cols - 1) // cols
+    sheet = Image.new("RGB", (cols * 360, rows * 640))
+    for k, p in enumerate(fs):
+        sheet.paste(Image.open(p.replace(".html", ".png")).resize((360, 640)), ((k % cols) * 360, (k // cols) * 640))
+    out = os.path.join(o, "preview.png"); sheet.save(out); print("PREVIEW", out)
+
+
+if __name__ == "__main__":
+    if len(sys.argv) < 3:
+        raise SystemExit(__doc__)
+    c, vd, rest = sys.argv[1], sys.argv[2], sys.argv[3:]
+    if c == "tts": cmd_tts(vd, [int(x) for x in rest])
+    elif c == "render": cmd_render(vd)
+    elif c == "check": cmd_check(vd)
+    elif c == "kit": cmd_kit(vd)
+    elif c == "preview": cmd_preview(vd)
+    elif c == "all":
+        cmd_tts(vd); cmd_render(vd); cmd_check(vd); cmd_kit(vd)
+    else:
+        raise SystemExit(__doc__)
