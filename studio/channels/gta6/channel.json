@@ -3,8 +3,8 @@
  "slug": "gta6",
  "language": "es-ES",
  "voice": {
-  "reference": "$STUDIO_HOME/voices/ref_castellano.wav",
-  "exaggeration": 0.85,
+  "reference": "$STUDIO_HOME/voices/ref_grave.wav",
+  "exaggeration": 0.75,
   "cfg_weight": 0.35,
   "temperature": 0.8,
   "tempo": 1.08,

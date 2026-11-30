@@ -29,6 +29,9 @@ if [ ! -f "$REF" ]; then
     | python3 -m piper -m "$STUDIO_HOME/voices/davefx.onnx" -f "$REF"
 fi
 
+# Deeper male reference for deportes/gta6 (owner, 30/11/2026: "más grave y entretenida"): davefx ref, -2 semitones.
+[ -f "$STUDIO_HOME/voices/ref_grave.wav" ] || ffmpeg -v error -y -i "$REF" -af "asetrate=22050*0.89,aresample=22050,atempo=1.1236" "$STUDIO_HOME/voices/ref_grave.wav"
+
 # Kids reference voice: Piper es_ES-sharvard female speaker (dataset CC BY 3.0, Univ. of Edinburgh).
 KREF="$STUDIO_HOME/voices/ref_infantil.wav"
 if [ ! -f "$KREF" ]; then

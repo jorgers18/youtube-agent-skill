@@ -15,7 +15,8 @@ contada en menos de 35 segundos, que puedas soltar en el grupo de WhatsApp.**
 - Cada escena tiene un fondo distinto y los muñecos reaccionan a las palabras clave (ver `PROCESO.md`).
 
 ## Voz
-Castellana, animada (expresividad 0,7, ritmo +6 %). Exclamaciones solo en el gancho, el dato clave y el CTA.
+Castellana, grave y entretenida, que retenga hasta el final (referencia `ref_grave.wav`, expresividad 0,75,
+ritmo +6 %, tratamiento de locutor). Decisión del dueño, 30/11/2026. Exclamaciones solo en el gancho, el dato clave y el CTA.
 
 ## Temas que funcionan (ver `/yt-viral`)
 Récords de Mundiales, finales raras, reglas que ya no existen, goles imposibles, rachas, primeras veces.
