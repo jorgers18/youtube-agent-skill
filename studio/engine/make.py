@@ -101,7 +101,7 @@ def cmd_check(vd):
     need_setup(); b, o = paths(vd); v = core.load_video(vd)
     code = ("import torchaudio as ta,sys\nfrom faster_whisper import WhisperModel\n"
             "m=WhisperModel('small',device='cpu',compute_type='int8')\nw,sr=ta.load(sys.argv[1])\n"
-            "a=ta.functional.resample(w.mean(0),sr,16000).numpy()\nprint(''.join(s.text for s in m.transcribe(a,language='es')[0]).strip())")
+            "a=ta.functional.resample(w.mean(0),sr,16000).numpy()\nprint(''.join(s.text for s in m.transcribe(a,language='es',vad_filter=False,condition_on_previous_text=False)[0]).strip())")
     heard = subprocess.run([VPY, "-c", code, os.path.join(b, "full.wav")], env=ENV, capture_output=True, text=True, check=True).stdout.strip().splitlines()[-1]
     sys.path.insert(0, ENGINE)
     norm = lambda s: re.sub(r"[^a-záéíóúüñ0-9 ]", " ", s.lower()).split()
