@@ -92,6 +92,8 @@ META = dict(
 )
 
 facts = [
-    ("Las ranas no beben por la boca: absorben agua a través de la piel, sobre todo por una zona de la barriga y los muslos",
-     "pendiente (buscar: zoológico/acuario + enciclopedia o universidad)", "pendiente"),
+    ("Las ranas no beben por la boca: absorben agua a través de la piel, sobre todo por una zona de la barriga y los muslos ('parche de bebida')",
+     "Live Science 'How do frogs breathe and drink through their skin?' (livescience.com/animals/frogs/how-do-frogs-breathe-and-drink-through-their-skin, cita a un herpetólogo de museo); "
+     "American Physiological Society vía ScienceDaily (sciencedaily.com/releases/2002/08/020827062602.htm: 'most terrestrial amphibians acquire water by absorption across their skin rather than by oral drinking')",
+     "verificado 2026-11-30 (simplificación válida para niños: es lo general en ranas adultas)"),
 ]

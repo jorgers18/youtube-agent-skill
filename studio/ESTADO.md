@@ -2,11 +2,29 @@
 
 Actualizado por el director y los agentes. Fases: idea → guion → verificación → escenas → producción → revisión humana → publicado.
 
+**Semana 1 (30/11/2026)**: el dueño pidió primero UN vídeo por canal para dar el visto bueno al estilo. El resto
+de la semana queda en espera hasta ese visto bueno.
+
 | Vídeo | Canal | Fase | Necesita del dueño |
 |-------|-------|------|--------------------|
-| deportes/0001-sukur | deportes | **revisión humana** (producido con el motor del estudio) | ver y escuchar `out/video.mp4`; comprobar que el récord sigue vigente tras el Mundial 2026; ¿publicar? |
-| infantil/0001-ranas | infantil | guion (piloto) | — (lo verifica `verificador`) |
-| gta6/0001-vice-city | gta6 | guion (piloto) | — (lo verifica `verificador`) |
+| deportes/0001-sukur | deportes | **revisión humana** | ver y escuchar `out/video.mp4`; ¿publicar? (récord de 11 s comprobado: sigue vigente tras el Mundial 2026; el gol más rápido de 2026 fue a los ~64 s) |
+| infantil/0001-ranas | infantil | producción en curso (verificado 30/11/2026) | — |
+| gta6/0001-vice-city | gta6 | verificado 30/11/2026; escenas revisadas; pendiente de producir | — |
+| deportes/0002-pele | deportes | guion verificado 30/11/2026, **en espera del visto bueno** (sin escenas revisadas ni producir) | visto bueno al estilo de los pilotos |
+| deportes/0003-klose | deportes | guion verificado y **corregido** 30/11/2026, **en espera del visto bueno** | visto bueno al estilo de los pilotos |
+| deportes/0004-dos-balones | deportes | guion verificado 30/11/2026, **en espera del visto bueno** | visto bueno al estilo de los pilotos |
+| infantil/0002 | infantil | **en espera del visto bueno** (sin crear; candidata: conejos, visión casi 360°, ya comprobada) | visto bueno al estilo del piloto |
+| gta6/0002 | gta6 | **en espera del visto bueno** (sin crear; candidata: ya a la venta en PS5/Xbox, PC sin anunciar) | visto bueno al estilo del piloto |
+
+## Verificación de la semana 1
+- **0003-klose**: el dato "Klose, récord de 16 goles" ya NO es vigente. En el Mundial 2026 Mbappé acabó con 22 y Messi con 21.
+  El guion se reescribió: cuenta cómo lo batió en el 7-1 y que su récord duró doce años (2014-2026).
+- **0004-dos-balones**: confirmado (Sky Sports, WION, theScore): un tiempo con el balón de cada selección. Las fuentes no
+  coinciden en quién lo decidió (FIFA, el árbitro o un sorteo), así que el guion no lo dice.
+- **0002-pele**: todo confirmado (Guinness, FIFA, 11v11, History.com). Sigue siendo el goleador más joven de una final.
+- **gta6/0001-vice-city**: Leonida y Vice City son oficiales (Rockstar). Que se inspiren en Florida y Miami lo dice la prensa,
+  no Rockstar literalmente: se deja con el chip OFICIAL pero queda anotado en `facts`.
+- **gta6**: las cifras de ventas del lanzamiento no coinciden entre fuentes; no se usan.
 
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6

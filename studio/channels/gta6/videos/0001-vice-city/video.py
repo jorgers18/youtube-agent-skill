@@ -65,7 +65,7 @@ SCENES = [
     dict(bg=bg_neon_city(1), fn=s0, h="GTA 6 vuelve a casa"),
     dict(bg=bg_beach_sunset(), fn=s1, big="VICE CITY", h="Inspirada en Miami"),
     dict(bg=bg_neon_city(2), fn=s2, h="Ya existía en", sub="GTA Vice City"),
-    dict(bg='<rect width="1080" height="1920" fill="#1a0533"/>', fn=s3, big="LEONIDA", sub="Inspirado en Florida"),
+    dict(bg='<rect width="1080" height="1920" fill="#1a0533"/>', fn=s3, big="Leonida", sub="Inspirado en Florida"),
     dict(bg=bg_beach_sunset(), fn=s4, h="¿Qué zona explorarías primero?"),
     dict(bg=bg_neon_city(3), fn=s5, h="Sígueme", sub="Más de Leonida cada semana"),
 ]
@@ -80,7 +80,14 @@ META = dict(
 )
 
 facts = [
-    ("GTA 6 está ambientado en el estado de Leonida (inspirado en Florida) e incluye Vice City", "pendiente: Rockstar Games (web/tráiler) + prensa", "pendiente"),
-    ("Vice City está inspirada en Miami", "pendiente", "pendiente"),
-    ("GTA Vice City salió en 2002", "pendiente", "pendiente"),
+    ("GTA 6 está ambientado en el estado de Leonida e incluye Vice City",
+     "Rockstar Games, descripción oficial del tráiler 1 ('heads to the state of Leonida, home to the neon-soaked streets of Vice City'); "
+     "GameSpot (gamespot.com/articles/gta-6-trailer-2025-release/1100-6518649/); Gematsu (gematsu.com/2025/05/grand-theft-auto-vi-second-trailer-characters-and-places-detailed)",
+     "verificado 2026-11-30"),
+    ("Vice City está inspirada en Miami y Leonida en Florida",
+     "AV Club (avclub.com/grand-theft-auto-6-trailer); WJLA (wjla.com ... florida-inspired-vice-city-leonida ...); Miami New Times",
+     "verificado 2026-11-30 como dato de PRENSA: Rockstar no dice 'Miami' ni 'Florida' literalmente; es la lectura unánime de la prensa y del original de 2002"),
+    ("GTA Vice City salió en 2002", "GameSpot (misma pieza: 'first appeared on 2002's Grand Theft Auto: Vice City'); Rockstar Games (catálogo)", "verificado 2026-11-30"),
+    ("Contexto a 30-11-2026: GTA 6 salió el 19-11-2026 en PS5 y Xbox Series X|S; sin versión de PC anunciada (el guion no lo menciona)",
+     "Take-Two, resultados 2.º trimestre fiscal 2027 (09-11-2026); Guinness World Records (noviembre 2026); VGC guía PC", "verificado 2026-11-30"),
 ]
