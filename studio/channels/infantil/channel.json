@@ -8,12 +8,21 @@
   "cfg_weight": 0.5,
   "temperature": 0.8,
   "tempo": 0.94,
-  "fx": "asetrate=24000*1.08,aresample=24000,atempo=0.926"
+  "fx": "asetrate=24000*1.08,aresample=24000,atempo=0.926",
+  "aliases": {
+   "miao": "miau",
+   "miau": "miau",
+   "cruac": "croac",
+   "croak": "croac",
+   "groak": "croac",
+   "wow": "guau"
+  },
+  "max_tries": 8
  },
  "style": {
   "chip": "#ff9ff3",
   "accent": "#ffd93d",
-  "gap": 0.6,
-  "end_hold": 1.4
+  "gap": 1.0,
+  "end_hold": 1.8
  }
 }

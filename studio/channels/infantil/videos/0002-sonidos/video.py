@@ -13,6 +13,7 @@ LINES = [
     "¿Cómo hace el perro? ¡Guau, guau!",
     "¿Cómo hace el gato? ¡Miau, miau!",
     "¿Cómo hace la rana? ¡Croac, croac!",
+    "¡Qué bien! ¿Lo repetimos todos juntos?",
     "Perro, guau. Gato, miau. Rana, croac.",
     "¡Muy bien, peques! ¡Hasta la próxima!",
 ]
@@ -68,6 +69,7 @@ SCENES = [
     dict(bg=bg_meadow(2), fn=ask_answer("perro", "guau", "¡GUAU!", "#e76f51"), h="¿Cómo hace el perro?"),
     dict(bg=bg_room(), fn=ask_answer("gato", "miau", "¡MIAU!", "#f4a259"), h="¿Cómo hace el gato?"),
     dict(bg=bg_meadow(3), fn=ask_answer("rana", "croac", "¡CROAC!", "#2a9d8f"), h="¿Cómo hace la rana?"),
+    dict(bg=bg_meadow(5), fn=s0, h="¿Lo repetimos juntos?"),
     dict(bg=bg_room("#e0fbfc", "#98c1d9"), fn=s4, h="¡Repasamos!"),
     dict(bg=bg_meadow(4), fn=s5, h="¡Muy bien, peques!"),
 ]
