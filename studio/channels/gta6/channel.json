@@ -22,5 +22,26 @@
   "accent": "#4df3ff",
   "gap": 0.3,
   "end_hold": 0.9
+ },
+ "voice_elevenlabs": {
+  "engine": "elevenlabs",
+  "voice_name": "Adam",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  },
+  "tempo": 1.0,
+  "aliases": {
+   "gta vi": "ge te a seis",
+   "gta 6": "ge te a seis",
+   "gta seis": "ge te a seis",
+   "gta": "ge te a",
+   "vice city": "vais síti"
+  },
+  "max_tries": 4,
+  "_note": "Para activarla: renombra este bloque a 'voice' (y el actual a 'voice_chatterbox'). Necesita la clave de ElevenLabs guardada como Network secret de api.elevenlabs.io en el entorno."
  }
 }

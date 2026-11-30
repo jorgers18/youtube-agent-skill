@@ -15,7 +15,37 @@ work, lines_p, voice_p = sys.argv[1:4]
 only = [int(x) for x in sys.argv[4:]]
 lines = json.load(open(lines_p)); voice = json.load(open(voice_p))
 os.makedirs(work, exist_ok=True)
-tts = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
+ENGINE = voice.get("engine", "chatterbox")
+tts = ChatterboxMultilingualTTS.from_pretrained(device="cpu") if ENGINE == "chatterbox" else None
+SR = tts.sr if tts else 24000
+
+
+def eleven(text):
+    """ElevenLabs TTS. The API key is injected by the environment's network proxy (Network secret for
+    api.elevenlabs.io, header xi-api-key), so the value sent here is only a placeholder."""
+    import io, subprocess, urllib.request
+    hdr = {"xi-api-key": os.environ.get("ELEVENLABS_API_KEY", "placeholder"), "Content-Type": "application/json"}
+    vid = voice.get("voice_id")
+    if not vid:  # look the voice up by name, e.g. "Adam"
+        req = urllib.request.Request("https://api.elevenlabs.io/v1/voices", headers=hdr)
+        vs = json.load(urllib.request.urlopen(req, timeout=60))["voices"]
+        match = [v for v in vs if v["name"].lower().startswith(voice["voice_name"].lower())]
+        if not match:
+            raise SystemExit(f"ElevenLabs voice {voice['voice_name']!r} not found; available: {[v['name'] for v in vs]}")
+        vid = voice["voice_id"] = match[0]["voice_id"]
+    body = json.dumps({"text": text, "model_id": voice.get("model_id", "eleven_multilingual_v2"),
+                       "language_code": "es", "voice_settings": voice.get("settings", {})}).encode()
+    req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{vid}?output_format=mp3_44100_128",
+                                 data=body, headers=hdr, method="POST")
+    mp3 = urllib.request.urlopen(req, timeout=120).read()
+    wav = subprocess.run(["ffmpeg", "-v", "error", "-i", "pipe:0", "-ar", str(SR), "-ac", "1", "-f", "wav", "pipe:1"],
+                         input=mp3, capture_output=True, check=True).stdout
+    w, _ = ta.load(io.BytesIO(wav))
+    return w
+
+
+def synth(text):
+    return eleven(text) if ENGINE == "elevenlabs" else tts.generate(text, **kw)
 asr = WhisperModel(voice.get("whisper", "small"), device="cpu", compute_type="int8")
 
 
@@ -41,16 +71,16 @@ def trim_lead(w, sr, th=0.012):
 
 
 def transcribe(w):
-    a = ta.functional.resample(w.mean(0), tts.sr, 16000).numpy()
+    a = ta.functional.resample(w.mean(0), SR, 16000).numpy()
     segs, _ = asr.transcribe(a, language="es", word_timestamps=True)
     return [(x.word.strip(), float(x.start), float(x.end)) for s in segs for x in s.words]
 
 
 wp = os.path.join(work, "words.json")
 out = json.load(open(wp)) if os.path.exists(wp) else {}
-kw = dict(language_id="es", exaggeration=voice.get("exaggeration", 0.5), cfg_weight=voice.get("cfg_weight", 0.5),
+kw = {} if ENGINE != "chatterbox" else dict(language_id="es", exaggeration=voice.get("exaggeration", 0.5), cfg_weight=voice.get("cfg_weight", 0.5),
           temperature=voice.get("temperature", 0.8))
-if voice.get("reference"):
+if voice.get("reference") and ENGINE == "chatterbox":
     kw["audio_prompt_path"] = os.path.expanduser(os.path.expandvars(voice["reference"]))
 tries = voice.get("max_tries", 6)
 
@@ -59,7 +89,7 @@ for i, text in enumerate(lines):
         continue
     ref = norm(text); best = None
     for k in range(tries):
-        w = trim_lead(tts.generate(text, **kw), tts.sr)
+        w = trim_lead(synth(text), SR)
         words = transcribe(w); hyp = norm(" ".join(x[0] for x in words))
         sim = difflib.SequenceMatcher(None, ref, hyp).ratio()
         tail = bool(hyp) and hyp[-1] == ref[-1] and len(hyp) <= len(ref) + 1
@@ -73,10 +103,10 @@ for i, text in enumerate(lines):
     # cut right after the last scripted word, so trailing artefacts never reach the video
     last = ref[-1]
     ends = [e for wd, s, e in words if last in norm(wd)]
-    end = min((ends[-1] if ends else words[-1][2]) + 0.25, w.shape[-1] / tts.sr)
-    w = w[:, :int(end * tts.sr)]
-    g = int(0.08 * tts.sr); w[:, -g:] *= torch.linspace(1, 0, g)
-    ta.save(os.path.join(work, f"s{i}.wav"), w, tts.sr)
+    end = min((ends[-1] if ends else words[-1][2]) + 0.25, w.shape[-1] / SR)
+    w = w[:, :int(end * SR)]
+    g = int(0.08 * SR); w[:, -g:] *= torch.linspace(1, 0, g)
+    ta.save(os.path.join(work, f"s{i}.wav"), w, SR)
     out[str(i)] = {"words": words, "sim": round(sim, 3), "tail_ok": tail, "dur": end, "text": text}
     json.dump(out, open(wp, "w"), ensure_ascii=False, indent=1)
 print("TTS_DONE", flush=True)

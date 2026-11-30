@@ -4,11 +4,10 @@
  "language": "es-ES",
  "voice": {
   "reference": "$STUDIO_HOME/voices/ref_infantil.wav",
-  "exaggeration": 0.65,
+  "exaggeration": 0.5,
   "cfg_weight": 0.5,
   "temperature": 0.8,
-  "tempo": 0.94,
-  "fx": "asetrate=24000*1.08,aresample=24000,atempo=0.926",
+  "tempo": 0.97,
   "aliases": {
    "miao": "miau",
    "miau": "miau",

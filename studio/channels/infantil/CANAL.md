@@ -28,7 +28,8 @@ científicos complicados; lo que se enseña lo tiene que entender un niño de 3 
   Movimientos suaves y repetitivos: saltitos, saludos, brazos arriba. Nada brusco ni rápido.
 
 ## Voz
-Femenina, castellana, de cuentacuentos: cálida, lenta (ritmo -6 %) y algo más aguda (+1 semitono aprox.).
+Femenina, castellana, natural y cálida (expresividad 0,5, ritmo -3 %), sin efectos de tono. Decisión del dueño,
+30/11/2026: "la voz más real" (el agudizado sonaba artificial).
 Referencia `ref_infantil.wav` (voz es_ES-sharvard F, dataset CC BY 3.0 de la Universidad de Edimburgo).
 Las onomatopeyas se escriben como se dicen y se comprueban al oírlas ("guau, guau", "miau", "croac, croac").
 

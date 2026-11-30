@@ -2,6 +2,32 @@
  "name": "Fútbol en 30 segundos",
  "slug": "deportes",
  "language": "es-ES",
- "voice": {"reference": "$STUDIO_HOME/voices/ref_castellano.wav", "exaggeration": 0.7, "cfg_weight": 0.4, "temperature": 0.8, "tempo": 1.06},
- "style": {"chip": "#ffd60a", "accent": "#ffd60a", "gap": 0.35, "end_hold": 1.0}
+ "voice": {
+  "reference": "$STUDIO_HOME/voices/ref_castellano.wav",
+  "exaggeration": 0.7,
+  "cfg_weight": 0.4,
+  "temperature": 0.8,
+  "tempo": 1.06
+ },
+ "style": {
+  "chip": "#ffd60a",
+  "accent": "#ffd60a",
+  "gap": 0.35,
+  "end_hold": 1.0
+ },
+ "voice_elevenlabs": {
+  "engine": "elevenlabs",
+  "voice_name": "Adam",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  },
+  "tempo": 1.0,
+  "aliases": {},
+  "max_tries": 4,
+  "_note": "Para activarla: renombra este bloque a 'voice' (y el actual a 'voice_chatterbox'). Necesita la clave de ElevenLabs guardada como Network secret de api.elevenlabs.io en el entorno."
+ }
 }
