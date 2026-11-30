@@ -16,6 +16,7 @@ LINES = [
     "Llega otro más. ¿Cuántos hay? ¡Tres!",
     "¡Y llegan dos más! Uno, dos, tres, cuatro, cinco.",
     "¿Cuántos conejitos hay? ¡Cinco!",
+    "¡Otra vez, todos juntos! Uno, dos, tres, cuatro, cinco.",
     "¡Muy bien, peques! ¡Hasta la próxima!",
 ]
 
@@ -109,6 +110,17 @@ def s5(t, a, W, D):
     return bunnies(t, 5, jump_at=tn) + big_num(5, (t - tn) / 0.35 if t >= tn else 0)
 
 
+def s_repaso(t, a, W, D):  # recap: each bunny hops and shows its number when it is said
+    xs, sc = layout(5); out = ""
+    for n in range(1, 6):
+        ts = times(W, n); tn = ts[-1] if ts else D * (0.3 + 0.13 * n)
+        hop = abs(math.sin((t - tn) * 6)) * 60 if tn <= t < tn + 0.55 else 4 * abs(math.sin(t * 3 + n))
+        out += animal(xs[n - 1], 1420 - hop, sc, kind="conejo", face="joy" if t >= tn else "smile", flip=(xs[n - 1] > 540))
+        if t >= tn:
+            out += small_num(xs[n - 1], 1420 - 470 * sc - 70, n, (t - tn) / 0.3)
+    return out
+
+
 def s6(t, a, W, D):  # goodbye with soft confetti
     w = 22 * math.sin(t * 8)
     xs, sc = layout(5); out = confetti_fall(t, 3, 50)
@@ -125,6 +137,7 @@ SCENES = [
     dict(bg=bg_meadow(3), fn=count_scene(3, 1), h="¿Cuántos hay?"),
     dict(bg=bg_meadow(5), fn=s4, h="¡Contamos!"),
     dict(bg=bg_room("#e0fbfc", "#98c1d9"), fn=s5, h="¿Cuántos conejitos?"),
+    dict(bg=bg_room("#fff3b0", "#ffb4a2"), fn=s_repaso, h="¡Otra vez!"),
     dict(bg=bg_meadow(4), fn=s6, h="¡Muy bien, peques!"),
 ]
 
