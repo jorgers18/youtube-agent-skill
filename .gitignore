@@ -6,3 +6,4 @@ studio/channels/*/videos/*/build/
 studio/channels/*/videos/*/out/*.mp4
 studio/channels/*/videos/*/out/*.png
 __pycache__/
+studio/channels/*/videos/*/build.log
