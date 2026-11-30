@@ -23,5 +23,23 @@
   "accent": "#ffd93d",
   "gap": 1.0,
   "end_hold": 1.8
+ },
+ "voice_speechma": {
+  "engine": "speechma",
+  "voice_name": "Ximena",
+  "settings": {
+   "rate": -5
+  },
+  "tempo": 1.0,
+  "aliases": {
+   "miao": "miau",
+   "miau": "miau",
+   "cruac": "croac",
+   "croak": "croac",
+   "groak": "croac",
+   "wow": "guau"
+  },
+  "max_tries": 3,
+  "_note": "Activar renombrando a 'voice'. Necesita la clave de la API de Speechma como Network secret de speechma.com (cabecera X-API-Key)."
  }
 }

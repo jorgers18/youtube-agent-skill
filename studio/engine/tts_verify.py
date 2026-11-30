@@ -44,8 +44,40 @@ def eleven(text):
     return w
 
 
+def speechma(text):
+    """Speechma API. Key injected by the network proxy (Network secret for speechma.com, header X-API-Key)."""
+    import io, subprocess, urllib.request
+    hdr = {"X-API-Key": os.environ.get("SPEECHMA_API_KEY", "placeholder"), "Content-Type": "application/json"}
+    vid = voice.get("voice_id")
+    if not vid:  # look the voice up by name, e.g. "Ximena"
+        req = urllib.request.Request("https://speechma.com/api/v1/voices", headers=hdr)
+        data = json.load(urllib.request.urlopen(req, timeout=60))
+        vs = data.get("voices", data.get("data", data)) if isinstance(data, dict) else data
+        name = voice["voice_name"].lower()
+        match = [v for v in vs if name in str(v.get("name", "")).lower()
+                 and str(v.get("language", v.get("locale", ""))).lower().replace("_", "-").startswith(("es-es", "spanish (spain)", "es"))]
+        if not match:
+            raise SystemExit(f"Speechma voice {voice['voice_name']!r} not found")
+        vid = voice["voice_id"] = match[0].get("voice_id", match[0].get("id"))
+        print("speechma voice", voice["voice_name"], "->", vid, flush=True)
+    body = {"text": text, "voice": vid}
+    for k in ("rate", "pitch", "style"):
+        if k in voice.get("settings", {}):
+            body[k] = voice["settings"][k]
+    req = urllib.request.Request("https://speechma.com/api/v1/tts", data=json.dumps(body).encode(), headers=hdr, method="POST")
+    mp3 = urllib.request.urlopen(req, timeout=120).read()
+    wav = subprocess.run(["ffmpeg", "-v", "error", "-i", "pipe:0", "-ar", str(SR), "-ac", "1", "-f", "wav", "pipe:1"],
+                         input=mp3, capture_output=True, check=True).stdout
+    w, _ = ta.load(io.BytesIO(wav))
+    return w
+
+
 def synth(text):
-    return eleven(text) if ENGINE == "elevenlabs" else tts.generate(text, **kw)
+    if ENGINE == "elevenlabs":
+        return eleven(text)
+    if ENGINE == "speechma":
+        return speechma(text)
+    return tts.generate(text, **kw)
 asr = WhisperModel(voice.get("whisper", "small"), device="cpu", compute_type="int8")
 
 
