@@ -1,9 +1,13 @@
-# Ideas — infantil
+# Ideas — infantil (niños de 2 a 5 años)
 
-| # | Idea | Animal | Estado |
-|---|------|--------|--------|
-| 1 | Las ranas beben agua por la piel | rana | piloto escrito (0001-ranas), **pendiente de verificación** |
-| 2 | Los conejos ven casi todo a su alrededor sin girar la cabeza | conejo | idea |
-| 3 | Los osos pardos pueden dormir meses en invierno (hibernación) | oso | idea |
-| 4 | Los gatos pasan gran parte del día durmiendo | gato | idea (buscar cifra fiable) |
-| 5 | El olfato de los perros es muchísimo mejor que el nuestro | perro | idea (buscar cifra fiable) |
+Un concepto sencillo por vídeo, con pregunta y respuesta y animalitos.
+
+| # | Idea | Concepto | Estado |
+|---|------|----------|--------|
+| 1 | ¿Cómo hacen los animales? Perro, gato y rana | sonidos | piloto (0002-sonidos) |
+| 2 | Contamos hasta 5 con conejitos | números 1-5 | idea |
+| 3 | Los colores con globos: rojo, azul y amarillo | colores | idea |
+| 4 | Formas: círculo, cuadrado y triángulo | formas | idea |
+| 5 | Osito se lava los dientes | hábitos | idea |
+| 6 | Cabeza, manos y pies: las partes del cuerpo | cuerpo | idea |
+| — | Las ranas beben por la piel (0001-ranas) | dato científico | **archivado**: es para niños mayores |

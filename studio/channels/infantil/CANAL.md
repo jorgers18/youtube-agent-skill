@@ -3,30 +3,36 @@
 Nombre provisional: cámbialo en `channel.json` y aquí cuando tengas el definitivo.
 
 ## Público y promesa
-Niños de 3 a 8 años (y sus padres) en España y Latinoamérica. **Un dato sorprendente y verdadero sobre un
-animal, explicado por animalitos simpáticos, en 30-40 segundos.**
+**Niños pequeños de 2 a 5 años** (y sus padres) en España y Latinoamérica. **Aprender jugando una cosa muy sencilla
+con animalitos simpáticos: sonidos de animales, colores, contar hasta 5, formas, partes del cuerpo y hábitos del día
+(lavarse los dientes, recoger los juguetes, dar las gracias).** Decisión del dueño, 30/11/2026: nada de datos
+científicos complicados; lo que se enseña lo tiene que entender un niño de 3 años.
 
 ## Obligatorio por ser contenido infantil
 - En YouTube Studio marcar **"Sí, es contenido creado para niños"** en cada vídeo (`META["made_for_kids"]=True`).
   Es una obligación legal (COPPA / acuerdo con la FTC). Implica: sin comentarios, sin anuncios personalizados,
-  sin notificaciones ni tarjetas de suscripción. Por eso el CTA es amable y sin presión.
+  sin notificaciones ni tarjetas de suscripción. Por eso la despedida es amable y sin pedir suscripciones.
 - Cumplir la política de contenido infantil de YouTube: nada de miedo, violencia, sustos, peligros imitables,
   burlas, comida basura como premio ni personajes de terceros (Peppa, Bluey, Pokémon… prohibidos).
-- Voz más lenta y clara (ritmo -3 %), frases cortas, vocabulario sencillo, una idea por frase.
 
 ## Formato (fijo)
-- Short vertical, 30-40 s, 5-6 escenas.
-- Estructura: pregunta curiosa ("¿Sabías que…?") → el animal se presenta → el dato explicado con un ejemplo
-  que un niño entienda → repetición del dato → despedida ("¡Hasta la próxima, amiguitos!").
-- Chip: `¿SABÍAS QUE…?`
+- Short vertical, 30-45 s, 5-7 escenas.
+- **Un solo concepto por vídeo** (un sonido por animal, un color, un número…).
+- Estructura: saludo ("¡Hola, peques!") → presentación del juego → 3 repeticiones del concepto con un animal cada
+  una, **siempre con pregunta y respuesta** ("¿Cómo hace el perro? ¡Guau, guau!") → repaso rápido → despedida
+  ("¡Muy bien, peques! ¡Hasta la próxima!").
+- Frases de 4 a 10 palabras. Vocabulario de un niño de 3 años. Repetir es bueno.
+- Chip: `¡APRENDEMOS!`
+- En pantalla, palabras grandes y muy pocas: el sonido ("¡GUAU!"), el número ("3"), el color.
 - Fondos alegres (`bg_meadow`, `bg_room`), personajes de `art.animal()` (oso, gato, conejo, perro, rana).
-  Movimientos suaves: saltitos, saludos, brazos arriba. Nada brusco.
+  Movimientos suaves y repetitivos: saltitos, saludos, brazos arriba. Nada brusco ni rápido.
 
 ## Voz
-Castellana, cálida (expresividad 0,6, ritmo -3 %). Sin gritos.
+Femenina, castellana, de cuentacuentos: cálida, lenta (ritmo -6 %) y algo más aguda (+1 semitono aprox.).
+Referencia `ref_infantil.wav` (voz es_ES-sharvard F, dataset CC BY 3.0 de la Universidad de Edimburgo).
+Las onomatopeyas se escriben como se dicen y se comprueban al oírlas ("guau, guau", "miau", "croac, croac").
 
 ## Reglas
-- **Datos científicos verificados** en dos fuentes serias (zoológicos, National Geographic, enciclopedias,
-  universidades), apuntados en `facts`.
-- Si un dato es una simplificación, que siga siendo verdad.
+- Lo que se enseña tiene que ser **verdad** aunque sea sencillo (los sonidos, colores y números no admiten errores).
 - Nada de pedir a los niños que hagan cosas fuera de la pantalla que puedan ser peligrosas.
+- El piloto 0001-ranas (dato científico) queda archivado: es para niños mayores y no encaja en esta línea.

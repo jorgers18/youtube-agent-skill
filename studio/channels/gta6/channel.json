@@ -2,6 +2,18 @@
  "name": "Leonida al Día",
  "slug": "gta6",
  "language": "es-ES",
- "voice": {"reference": "$STUDIO_HOME/voices/ref_castellano.wav", "exaggeration": 0.75, "cfg_weight": 0.4, "temperature": 0.8, "tempo": 1.08},
- "style": {"chip": "#ff4fd8", "accent": "#4df3ff", "gap": 0.3, "end_hold": 0.9}
+ "voice": {
+  "reference": "$STUDIO_HOME/voices/ref_castellano.wav",
+  "exaggeration": 0.85,
+  "cfg_weight": 0.35,
+  "temperature": 0.8,
+  "tempo": 1.08,
+  "fx": "acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2,equalizer=f=110:t=q:w=1:g=4,equalizer=f=3200:t=q:w=1.2:g=3,equalizer=f=8000:t=q:w=1:g=1.5"
+ },
+ "style": {
+  "chip": "#ff4fd8",
+  "accent": "#4df3ff",
+  "gap": 0.3,
+  "end_hold": 0.9
+ }
 }

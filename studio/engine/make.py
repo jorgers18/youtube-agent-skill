@@ -52,7 +52,8 @@ def prepare_audio(vd):
     W = json.load(open(os.path.join(b, "tts", "words.json"))); out = []
     for i in range(len(W)):
         src = os.path.join(b, "tts", f"s{i}.wav"); dst = os.path.join(b, "audio", f"p{i}.wav")
-        af = ["-af", f"atempo={f}"] if abs(f - 1) > 1e-3 else []
+        chain = ([ch["voice"]["fx"]] if ch["voice"].get("fx") else []) + ([f"atempo={f}"] if abs(f - 1) > 1e-3 else [])
+        af = ["-af", ",".join(chain)] if chain else []
         sh("ffmpeg", "-y", "-v", "error", "-i", src, *af, "-ar", "44100", "-ac", "1", "-c:a", "pcm_s16le", dst)
         e = W[str(i)]
         out.append((dst, [(w, s / f, en / f) for w, s, en in e["words"]], e["dur"] / f))

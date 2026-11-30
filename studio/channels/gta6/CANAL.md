@@ -18,7 +18,8 @@ explicados en 25-35 segundos, siempre diciendo qué es oficial y qué es rumor.*
   personajes genéricos con estética de playa y neón.
 
 ## Voz
-Castellana, enérgica (expresividad 0,75, ritmo +8 %).
+Castellana, enérgica y con gancho de locutor (expresividad 0,85, ritmo +8 %, tratamiento de radio: compresión,
+graves y presencia; ver `fx` en `channel.json`). Decisión del dueño, 30/11/2026: "más atractiva".
 - En `LINES` escribe las marcas como se pronuncian: "Ge te a seis" (GTA 6), "Vais Síti" (Vice City). Con "GTA" y
   "Vice City" la voz dice "cara" y "Bisse City" (piloto 0001, 30/11/2026). En pantalla y en `META`, bien escritas.
 - Apunta a 25-35 s: con 6 frases cortas el piloto se quedó en 19,8 s; usa frases de 60-90 caracteres.

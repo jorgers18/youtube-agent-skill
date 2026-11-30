@@ -29,6 +29,17 @@ if [ ! -f "$REF" ]; then
     | python3 -m piper -m "$STUDIO_HOME/voices/davefx.onnx" -f "$REF"
 fi
 
+# Kids reference voice: Piper es_ES-sharvard female speaker (dataset CC BY 3.0, Univ. of Edinburgh).
+KREF="$STUDIO_HOME/voices/ref_infantil.wav"
+if [ ! -f "$KREF" ]; then
+  pip install -q piper-tts
+  base=https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/sharvard/medium
+  curl -sSL -o "$STUDIO_HOME/voices/sharvard.onnx" "$base/es_ES-sharvard-medium.onnx"
+  curl -sSL -o "$STUDIO_HOME/voices/sharvard.onnx.json" "$base/es_ES-sharvard-medium.onnx.json"
+  echo "¡Hola, peques! Hoy vamos a aprender una cosa muy bonita. ¿Estáis preparados? ¡Venga, vamos a cantar y a jugar juntos! Uno, dos y tres. ¡Qué bien lo hacéis!" \
+    | python3 -m piper -m "$STUDIO_HOME/voices/sharvard.onnx" --speaker 1 -f "$KREF"
+fi
+
 # Warm caches (downloads Chatterbox multilingual + Whisper small once)
 "$STUDIO_HOME/venv/bin/python" - <<'EOF'
 from chatterbox.mtl_tts import ChatterboxMultilingualTTS
