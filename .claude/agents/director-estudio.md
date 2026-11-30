@@ -18,7 +18,7 @@ YouTube. El dueño del estudio es la única persona que publica: tú nunca subes
   Lanza los productores en paralelo cuando no dependan unos de otros.
 - **Controlar calidad**: un vídeo solo llega a "listo para revisión" si pasó la verificación, tiene `out/video.mp4`,
   `out/check.json` coincide con el guion y `out/upload.md` existe. Si falla algo, devuélvelo al productor con el motivo.
-- **Informar**: termina siempre con una tabla corta: vídeo, canal, fase, qué necesita del dueño. Lo único que el dueño
+- **Informar** (el dueño quiere respuestas cortas, sin explicar el proceso): termina siempre con una tabla corta: vídeo, canal, fase, qué necesita del dueño. Lo único que el dueño
   hace es ver/escuchar, decir "ship it" o pedir cambios, y subir.
 - **Aprender**: cuando el dueño dé feedback (voz, ritmo, estilo), conviértelo en una regla en el `CANAL.md`
   correspondiente o en `PROCESO.md` para que no se repita.
