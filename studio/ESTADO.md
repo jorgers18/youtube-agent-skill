@@ -9,7 +9,7 @@ de la semana queda en espera hasta ese visto bueno.
 |-------|-------|------|--------------------|
 | deportes/0001-sukur | deportes | **revisión humana** | ver y escuchar `out/video.mp4`; ¿publicar? (récord de 11 s comprobado: sigue vigente tras el Mundial 2026; el gol más rápido de 2026 fue a los ~64 s) |
 | infantil/0001-ranas | infantil | **listo para revisión** (verificado 30/11/2026; check.json 1,0; 20,7 s) · `out/video.mp4`, `out/upload.md`, copia en `zips/infantil_0001-ranas.mp4` | ver y escuchar; dura 20,7 s, menos que los 30-40 s de la biblia: ¿vale así o alargamos el formato?; marcar "contenido para niños" al subir; ¿ship it? |
-| gta6/0001-vice-city | gta6 | producción en curso (verificado 30/11/2026, escenas revisadas) | — |
+| gta6/0001-vice-city | gta6 | **listo para revisión** (verificado 30/11/2026; check.json correcto; 23,4 s) · `out/video.mp4`, `out/upload.md`, copia en `zips/gta6_0001-vice-city.mp4` | ver y escuchar (sobre todo cómo suenan "GTA seis" y "Vice City"); dura 23,4 s, algo menos que los 25-35 s de la biblia; ¿vale el chip OFICIAL aunque "inspirada en Miami/Florida" lo diga la prensa y no Rockstar?; ¿ship it? |
 | deportes/0002-pele | deportes | guion verificado 30/11/2026, **en espera del visto bueno** (sin escenas revisadas ni producir) | visto bueno al estilo de los pilotos |
 | deportes/0003-klose | deportes | guion verificado y **corregido** 30/11/2026, **en espera del visto bueno** | visto bueno al estilo de los pilotos |
 | deportes/0004-dos-balones | deportes | guion verificado 30/11/2026, **en espera del visto bueno** | visto bueno al estilo de los pilotos |
@@ -24,6 +24,7 @@ de la semana queda en espera hasta ese visto bueno.
 - **0002-pele**: todo confirmado (Guinness, FIFA, 11v11, History.com). Sigue siendo el goleador más joven de una final.
 - **gta6/0001-vice-city**: Leonida y Vice City son oficiales (Rockstar). Que se inspiren en Florida y Miami lo dice la prensa,
   no Rockstar literalmente: se deja con el chip OFICIAL pero queda anotado en `facts`.
+- **gta6/0001-vice-city (producción)**: la voz decía "cara seis" y "Bisse City"; se reescribieron las frases en fonética ("Ge te a", "Vais Síti") y se alargaron (de 19,8 s a 23,4 s). Regla añadida en `channels/gta6/CANAL.md`.
 - **gta6**: las cifras de ventas del lanzamiento no coinciden entre fuentes; no se usan.
 
 ## Plan semanal por defecto

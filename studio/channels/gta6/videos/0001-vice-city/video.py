@@ -9,12 +9,13 @@ from core import ease, wt
 TAG = "OFICIAL"
 
 LINES = [
-    "GTA seis vuelve a una ciudad que muchos ya conocen.",
-    "Se llama Vice City, y está inspirada en Miami.",
-    "Ya apareció en GTA Vice City, en el año dos mil dos.",
+    # Voz con ortografía fonética: "Ge te a" = GTA, "Vais Síti" = Vice City (en pantalla van bien escritos).
+    "¡Ge te a seis vuelve a una ciudad que muchos jugadores ya conocen muy bien!",
+    "Se llama Vais Síti, y está inspirada en la ciudad de Miami.",
+    "Ya salió en Ge te a Vais Síti, en el año dos mil dos. ¡Hace más de veinte años!",
     "Pero ahora forma parte de un estado entero: Leonida, inspirado en Florida.",
-    "¿Qué zona quieres explorar primero? Te leo en comentarios.",
-    "Sígueme para más de Leonida.",
+    "¿Qué zona de Leonida quieres explorar primero? ¡Cuéntamelo en los comentarios!",
+    "Sígueme para más noticias de Leonida.",
 ]
 
 GUY = dict(skin="tan", hair="short", haircol="#1a120c", shirt="#ff7f50", pants="#264653", glasses=True)
