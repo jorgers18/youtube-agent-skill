@@ -1,0 +1,6 @@
+{
+ "script": "¿Sabías que las ranas no beben agua con la boca? ¡Hola, amiguitos! Soy Rita, la rana. Las ranas beben agua a través de su piel. Cuando se meten en un charco, su barriguita absorbe el agua, como una esponja. ¡Así, sin abrir la boca, ya no tienen sed! ¡Hasta la próxima, amiguitos!",
+ "heard": "¿Sabías que las ranas no beben agua con la boca? Hola, amiguitos, soy Rita, la rana. Las ranas beben agua a través de su piel. Cuando se meten en un charco, su barriguita absorbe el agua, como una esponja. Así, sin abrir la boca, ya no tienen sed. Hasta la próxima, amiguitos.",
+ "similarity_raw": 1.0,
+ "note": "Numbers are heard as digits, so raw similarity below 1.0 is normal; read both texts."
+}

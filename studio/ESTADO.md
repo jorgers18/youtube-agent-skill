@@ -8,8 +8,8 @@ de la semana queda en espera hasta ese visto bueno.
 | Vídeo | Canal | Fase | Necesita del dueño |
 |-------|-------|------|--------------------|
 | deportes/0001-sukur | deportes | **revisión humana** | ver y escuchar `out/video.mp4`; ¿publicar? (récord de 11 s comprobado: sigue vigente tras el Mundial 2026; el gol más rápido de 2026 fue a los ~64 s) |
-| infantil/0001-ranas | infantil | producción en curso (verificado 30/11/2026) | — |
-| gta6/0001-vice-city | gta6 | verificado 30/11/2026; escenas revisadas; pendiente de producir | — |
+| infantil/0001-ranas | infantil | **listo para revisión** (verificado 30/11/2026; check.json 1,0; 20,7 s) · `out/video.mp4`, `out/upload.md`, copia en `zips/infantil_0001-ranas.mp4` | ver y escuchar; dura 20,7 s, menos que los 30-40 s de la biblia: ¿vale así o alargamos el formato?; marcar "contenido para niños" al subir; ¿ship it? |
+| gta6/0001-vice-city | gta6 | producción en curso (verificado 30/11/2026, escenas revisadas) | — |
 | deportes/0002-pele | deportes | guion verificado 30/11/2026, **en espera del visto bueno** (sin escenas revisadas ni producir) | visto bueno al estilo de los pilotos |
 | deportes/0003-klose | deportes | guion verificado y **corregido** 30/11/2026, **en espera del visto bueno** | visto bueno al estilo de los pilotos |
 | deportes/0004-dos-balones | deportes | guion verificado 30/11/2026, **en espera del visto bueno** | visto bueno al estilo de los pilotos |
