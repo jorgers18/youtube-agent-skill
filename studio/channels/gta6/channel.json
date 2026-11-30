@@ -8,7 +8,14 @@
   "cfg_weight": 0.35,
   "temperature": 0.8,
   "tempo": 1.08,
-  "fx": "acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2,equalizer=f=110:t=q:w=1:g=4,equalizer=f=3200:t=q:w=1.2:g=3,equalizer=f=8000:t=q:w=1:g=1.5"
+  "fx": "acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2,equalizer=f=110:t=q:w=1:g=4,equalizer=f=3200:t=q:w=1.2:g=3,equalizer=f=8000:t=q:w=1:g=1.5",
+  "aliases": {
+   "gta vi": "ge te a seis",
+   "gta 6": "ge te a seis",
+   "gta seis": "ge te a seis",
+   "gta": "ge te a",
+   "vice city": "vais síti"
+  }
  },
  "style": {
   "chip": "#ff4fd8",

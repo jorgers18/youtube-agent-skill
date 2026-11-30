@@ -19,8 +19,13 @@ tts = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
 asr = WhisperModel(voice.get("whisper", "small"), device="cpu", compute_type="int8")
 
 
+ALIASES = {k.lower(): v.lower() for k, v in voice.get("aliases", {}).items()}
+
+
 def norm(s):
     s = s.lower()
+    for k, v in ALIASES.items():  # what Whisper writes -> how the script spells it for the voice
+        s = s.replace(k, v)
     s = re.sub(r"\d+", lambda m: " " + num2words(int(m.group()), lang="es") + " ", s)
     s = re.sub(r"[^a-záéíóúüñ ]", " ", s)
     return s.split()

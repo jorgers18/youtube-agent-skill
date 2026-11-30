@@ -32,6 +32,8 @@ Lee primero `studio/channels/deportes/videos/0001-sukur/video.py`: es el ejemplo
 
 - **Una frase por escena**, 50-100 caracteres. Números escritos en letra ("dos mil dos", "once").
   Nombres extranjeros escritos como se pronuncian en la voz ("Hakan Shukur"), y bien escritos en pantalla ("Şükür").
+  Si escribes algo fonéticamente, añade en `channel.json` → `voice.aliases` cómo lo escribe Whisper
+  (`"vice city": "vais síti"`) para que la comprobación no rechace las tomas buenas.
 - Cada escena: fondo distinto (`bg`), y una función `fn(t, a, W, D)` que devuelve el SVG del primer plano:
   - `a` (volumen de la voz 0..1): úsalo como `mouth=a` en el personaje que "habla".
   - `wt(W, "palabra", por_defecto)`: el segundo en que se dice esa palabra. **Las acciones van atadas a palabras**
