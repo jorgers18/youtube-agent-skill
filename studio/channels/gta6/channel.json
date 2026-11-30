@@ -3,12 +3,12 @@
  "slug": "gta6",
  "language": "es-ES",
  "voice": {
-  "reference": "$STUDIO_HOME/voices/ref_grave.wav",
-  "exaggeration": 0.75,
-  "cfg_weight": 0.35,
+  "reference": "$STUDIO_HOME/voices/ref_castellano.wav",
+  "exaggeration": 0.6,
+  "cfg_weight": 0.45,
   "temperature": 0.8,
-  "tempo": 1.08,
-  "fx": "acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2,equalizer=f=110:t=q:w=1:g=4,equalizer=f=3200:t=q:w=1.2:g=3,equalizer=f=8000:t=q:w=1:g=1.5",
+  "tempo": 1.03,
+  "_profile": "Misma voz que deportes (tipo Speechma 'Santa Rivas').",
   "aliases": {
    "gta vi": "ge te a seis",
    "gta 6": "ge te a seis",
