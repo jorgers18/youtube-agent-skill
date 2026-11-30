@@ -5,7 +5,7 @@ Un concepto sencillo por vídeo, con pregunta y respuesta y animalitos.
 | # | Idea | Concepto | Estado |
 |---|------|----------|--------|
 | 1 | ¿Cómo hacen los animales? Perro, gato y rana | sonidos | piloto (0002-sonidos) |
-| 2 | Contamos hasta 5 con conejitos | números 1-5 | idea |
+| 2 | Contamos hasta 5 con conejitos | números 1-5 | **en producción** (0003-conejitos) |
 | 3 | Los colores con globos: rojo, azul y amarillo | colores | idea |
 | 4 | Formas: círculo, cuadrado y triángulo | formas | idea |
 | 5 | Osito se lava los dientes | hábitos | idea |
