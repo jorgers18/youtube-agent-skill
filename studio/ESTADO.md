@@ -14,7 +14,7 @@ de la semana queda en espera hasta ese visto bueno.
 | deportes/0002-pele | deportes | guion verificado 30/11/2026, **en espera del visto bueno** (sin escenas revisadas ni producir) | visto bueno al estilo de los pilotos |
 | deportes/0003-klose | deportes | guion verificado y **corregido** 30/11/2026, **en espera del visto bueno** | visto bueno al estilo de los pilotos |
 | deportes/0004-dos-balones | deportes | guion verificado 30/11/2026, **en espera del visto bueno** | visto bueno al estilo de los pilotos |
-| infantil/0002 | infantil | **en espera del visto bueno** (sin crear; candidata: conejos, visión casi 360°, ya comprobada) | visto bueno al estilo del piloto |
+| infantil/0003 | infantil | **en espera del visto bueno** (sin crear; candidata: contamos hasta 5 con conejitos) | visto bueno al estilo del piloto 0002-sonidos |
 | gta6/0002 | gta6 | **en espera del visto bueno** (sin crear; candidata: ya a la venta en PS5/Xbox, PC sin anunciar) | visto bueno al estilo del piloto |
 
 ## Verificación de la semana 1
