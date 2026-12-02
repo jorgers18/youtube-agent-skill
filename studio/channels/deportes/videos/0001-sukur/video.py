@@ -15,7 +15,7 @@ LINES = [
     "Corea saca de centro... pierde el balón. ¡Y el delantero turco no perdona!",
     "¡Hakan Shukur marca a los once segundos! El gol más rápido de la historia de los Mundiales.",
     "Turquía ganó tres a dos, ¡y terminó tercera del mundo!",
-    "¿Lo sabías? ¡Sígueme para una curiosidad de fútbol cada día!",
+    "¿A que no lo sabías? ¡Sígueme para una curiosidad de fútbol cada día!",
 ]
 
 SUKUR = dict(skin="light", hair="buzz", haircol="#3a2a1f", num="9", **TUR)

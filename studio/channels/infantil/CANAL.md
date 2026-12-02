@@ -28,7 +28,7 @@ científicos complicados; lo que se enseña lo tiene que entender un niño de 3 
   Movimientos suaves y repetitivos: saltitos, saludos, brazos arriba. Nada brusco ni rápido.
 
 ## Voz
-**Voz FIJADA (dueño, 30/11/2026): femenina castellana tipo 'Ximena' — `voice` en `channel.json`. No cambiarla sin orden del dueño.**
+**Voz FIJADA (dueño, 2/12/2026): Kokoro `ef_dora` algo más aguda y alegre, ver `voice` en `channel.json`. No cambiarla sin orden del dueño.**
 Femenina, castellana, natural, alegre y entretenida para enganchar a los niños (expresividad 0,75), sin efectos de tono. Decisión del dueño,
 30/11/2026: "la voz más real" (el agudizado sonaba artificial).
 Referencia `ref_infantil.wav` (voz es_ES-sharvard F, dataset CC BY 3.0 de la Universidad de Edimburgo).

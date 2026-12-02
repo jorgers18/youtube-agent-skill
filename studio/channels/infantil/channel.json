@@ -3,11 +3,12 @@
  "slug": "infantil",
  "language": "es-ES",
  "voice": {
-  "reference": "$STUDIO_HOME/voices/ref_infantil.wav",
-  "exaggeration": 0.55,
-  "cfg_weight": 0.5,
-  "temperature": 0.8,
+  "engine": "kokoro",
+  "voice_name": "ef_dora",
+  "speed": 1.0,
+  "script": "studio/engine/kokoro_tts.py",
   "tempo": 1.0,
+  "max_tries": 3,
   "aliases": {
    "miao": "miau",
    "miau": "miau",
@@ -16,8 +17,8 @@
    "groak": "croac",
    "wow": "guau"
   },
-  "max_tries": 8,
-  "_profile": "Parecida a Speechma 'Ximena' (es-ES, femenina, estándar): mujer joven castellana, clara y amable."
+  "fx": "asetrate=24000*1.12,aresample=24000,atempo=0.893",
+  "_profile": "Kokoro ef_dora, un poco más aguda y alegre (opción B). Fijada por el dueño el 2/12/2026."
  },
  "style": {
   "chip": "#ff9ff3",
@@ -42,5 +43,22 @@
   },
   "max_tries": 3,
   "_note": "Activar renombrando a 'voice'. Necesita la clave de la API de Speechma como Network secret de speechma.com (cabecera X-API-Key)."
+ },
+ "voice_chatterbox_antigua": {
+  "reference": "$STUDIO_HOME/voices/ref_infantil.wav",
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.8,
+  "tempo": 1.0,
+  "aliases": {
+   "miao": "miau",
+   "miau": "miau",
+   "cruac": "croac",
+   "croak": "croac",
+   "groak": "croac",
+   "wow": "guau"
+  },
+  "max_tries": 8,
+  "_profile": "Parecida a Speechma 'Ximena' (es-ES, femenina, estándar): mujer joven castellana, clara y amable."
  }
 }

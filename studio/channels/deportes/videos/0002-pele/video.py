@@ -15,7 +15,7 @@ LINES = [
     "Un chaval de diecisiete años llamado Pelé marca dos goles. ¡Brasil gana cinco a dos!",
     "Es el goleador más joven de la historia de una final del Mundial.",
     "Y después ganó dos Mundiales más: es el único jugador con tres.",
-    "¿Lo sabías? ¡Sígueme para una curiosidad de fútbol cada día!",
+    "¿A que no lo sabías? ¡Sígueme para una curiosidad de fútbol cada día!",
 ]
 
 PELE = dict(skin="brown", hair="buzz", haircol="#111", num="10", **BRA)
