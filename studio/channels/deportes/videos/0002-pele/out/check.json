@@ -1,6 +1,6 @@
 {
  "script": "¡Tenía diecisiete años y marcó dos goles en una final del Mundial! Mundial de mil novecientos cincuenta y ocho. Final: Brasil contra Suecia, la anfitriona. Un chaval de diecisiete años llamado Pelé marca dos goles. ¡Brasil gana cinco a dos! Es el goleador más joven de la historia de una final del Mundial. Y después ganó dos Mundiales más: es el único jugador con tres. ¿Lo sabías? ¡Sígueme para una curiosidad de fútbol cada día!",
- "heard": "Tenía 17 años y marcó dos goles en una final del Mundial, Mundial de 1958, final Brasil contra Suecia, Lanfitriona, un chaval de 17 años llamado Pelé marca dos goles, Brasil gana cinco a dos, es el goleador más joven de la historia de una final del Mundial, y después ganó dos mundiales más, es el único jugador con tres, lo sabías, sígueme para una curiosidad de fútbol cada día.",
- "similarity_raw": 0.91,
+ "heard": "Tenía 17 años y marcó dos goles en una final del Mundial, Mundial de 1958, final Brasil contra Suecia la Anfitriona, un chaval de 17 años llamado Pelé marca dos goles, Brasil gana 5-2, es el goleador más joven de la historia de una final del Mundial, y después ganó dos mundiales más, es el único jugador con tres, ¿lo sabías? Déjame para una curiosidad de fútbol cada día.",
+ "similarity_raw": 0.883,
  "note": "Numbers are heard as digits, so raw similarity below 1.0 is normal; read both texts."
 }
