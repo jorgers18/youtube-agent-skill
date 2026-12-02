@@ -72,7 +72,19 @@ def speechma(text):
     return w
 
 
+def kokoro(text):
+    """Kokoro (Apache-2.0, local). Runs kokoro-onnx with the system python via voice['script']."""
+    import subprocess, tempfile
+    out = tempfile.mktemp(suffix=".wav")
+    subprocess.run(["python3", os.path.expanduser(os.path.expandvars(voice["script"])), voice["voice_name"],
+                    str(voice.get("speed", 1.0)), out], input=text, text=True, check=True, capture_output=True)
+    w, sr = ta.load(out)
+    return ta.functional.resample(w.mean(0, keepdim=True), sr, SR)
+
+
 def synth(text):
+    if ENGINE == "kokoro":
+        return kokoro(text)
     if ENGINE == "elevenlabs":
         return eleven(text)
     if ENGINE == "speechma":
