@@ -15,7 +15,8 @@ Objetivo: tener a las 8:00 (Madrid) los 3 vídeos del día (uno por canal) y man
    - **Voces fijadas**: no tocar `voice` de ningún `channel.json`.
 4. **Entregar en cuanto estén** (hacia las 8:00): NO esperes a las 8:00 — la sesión se cierra al terminar el turno
    y la entrega se pierde (pasó el 2/12/2026). Manda los 3 `out/video.mp4` al dueño con SendUserFile
-   (archivo, sin explicaciones: una línea con el título de cada uno y, solo si hace falta, qué debe comprobar).
+   y, en el mismo mensaje, para cada vídeo: canal, **título**, **descripción** (lista para copiar), **etiquetas** y si es
+   "contenido para niños" (sacado de `META` / `out/upload.md`). Nada más, salvo algo que deba comprobar.
    Si alguno no está, manda los que haya y di en una línea cuál falta y por qué.
 5. **Cerrar**: marca el día como "entregado" en `CALENDARIO.md`, añade una fila nueva para que siempre haya 3 días
    planificados, actualiza `ESTADO.md` e `ideas.md`, commit + push a la rama.
