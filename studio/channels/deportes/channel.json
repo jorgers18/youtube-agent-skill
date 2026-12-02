@@ -3,12 +3,14 @@
  "slug": "deportes",
  "language": "es-ES",
  "voice": {
-  "reference": "$STUDIO_HOME/voices/ref_castellano.wav",
-  "exaggeration": 0.6,
-  "cfg_weight": 0.45,
-  "temperature": 0.8,
-  "tempo": 1.03,
-  "_profile": "Parecida a Speechma 'Santa Rivas' (es-ES, masculina, natural): hombre castellano, natural y cercano."
+  "engine": "kokoro",
+  "voice_name": "em_santa",
+  "speed": 1.05,
+  "script": "studio/engine/kokoro_tts.py",
+  "tempo": 1.0,
+  "max_tries": 3,
+  "aliases": {},
+  "_profile": "Kokoro em_santa (Apache-2.0). Fijada por el dueño el 2/12/2026."
  },
  "style": {
   "chip": "#ffd60a",
@@ -41,5 +43,13 @@
   "aliases": {},
   "max_tries": 3,
   "_note": "Activar renombrando a 'voice'. Necesita la clave de la API de Speechma como Network secret de speechma.com (cabecera X-API-Key)."
+ },
+ "voice_chatterbox_antigua": {
+  "reference": "$STUDIO_HOME/voices/ref_castellano.wav",
+  "exaggeration": 0.6,
+  "cfg_weight": 0.45,
+  "temperature": 0.8,
+  "tempo": 1.03,
+  "_profile": "Parecida a Speechma 'Santa Rivas' (es-ES, masculina, natural): hombre castellano, natural y cercano."
  }
 }

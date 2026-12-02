@@ -18,7 +18,7 @@ explicados en 25-35 segundos, siempre diciendo qué es oficial y qué es rumor.*
   personajes genéricos con estética de playa y neón.
 
 ## Voz
-**Voz FIJADA (dueño, 30/11/2026): la misma que deportes (masculina castellana natural tipo 'Santa Rivas'). No cambiarla sin orden del dueño.**
+**Voz FIJADA (dueño, 2/12/2026): Kokoro `em_santa` (gratuita, Apache-2.0), ver `voice` en `channel.json`. No cambiarla sin orden del dueño.**
 Castellana, grave y entretenida (referencia `ref_grave.wav`, decisión del dueño 30/11/2026), con gancho de locutor (expresividad 0,75, ritmo +8 %, tratamiento de radio: compresión,
 graves y presencia; ver `fx` en `channel.json`). Decisión del dueño, 30/11/2026: "más atractiva".
 - En `LINES` escribe las marcas como se pronuncian: "Ge te a seis" (GTA 6), "Vais Síti" (Vice City). Con "GTA" y

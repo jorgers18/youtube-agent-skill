@@ -3,19 +3,20 @@
  "slug": "gta6",
  "language": "es-ES",
  "voice": {
-  "reference": "$STUDIO_HOME/voices/ref_castellano.wav",
-  "exaggeration": 0.6,
-  "cfg_weight": 0.45,
-  "temperature": 0.8,
-  "tempo": 1.03,
-  "_profile": "Misma voz que deportes (tipo Speechma 'Santa Rivas').",
+  "engine": "kokoro",
+  "voice_name": "em_santa",
+  "speed": 1.05,
+  "script": "studio/engine/kokoro_tts.py",
+  "tempo": 1.0,
+  "max_tries": 3,
   "aliases": {
    "gta vi": "ge te a seis",
    "gta 6": "ge te a seis",
    "gta seis": "ge te a seis",
    "gta": "ge te a",
    "vice city": "vais síti"
-  }
+  },
+  "_profile": "Kokoro em_santa (Apache-2.0). Fijada por el dueño el 2/12/2026."
  },
  "style": {
   "chip": "#ff4fd8",
@@ -43,5 +44,20 @@
   },
   "max_tries": 4,
   "_note": "Para activarla: renombra este bloque a 'voice' (y el actual a 'voice_chatterbox'). Necesita la clave de ElevenLabs guardada como Network secret de api.elevenlabs.io en el entorno."
+ },
+ "voice_chatterbox_antigua": {
+  "reference": "$STUDIO_HOME/voices/ref_castellano.wav",
+  "exaggeration": 0.6,
+  "cfg_weight": 0.45,
+  "temperature": 0.8,
+  "tempo": 1.03,
+  "_profile": "Misma voz que deportes (tipo Speechma 'Santa Rivas').",
+  "aliases": {
+   "gta vi": "ge te a seis",
+   "gta 6": "ge te a seis",
+   "gta seis": "ge te a seis",
+   "gta": "ge te a",
+   "vice city": "vais síti"
+  }
  }
 }

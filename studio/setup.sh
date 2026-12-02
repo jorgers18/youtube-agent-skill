@@ -43,6 +43,13 @@ if [ ! -f "$KREF" ]; then
     | python3 -m piper -m "$STUDIO_HOME/voices/sharvard.onnx" --speaker 1 -f "$KREF"
 fi
 
+# Kokoro (Apache-2.0): voice of deportes and gta6 (em_santa) — owner's choice, 2/12/2026.
+pip install -q kokoro-onnx soundfile
+mkdir -p "$STUDIO_HOME/kokoro"
+for f in kokoro-v1.0.onnx voices-v1.0.bin; do
+  [ -f "$STUDIO_HOME/kokoro/$f" ] || curl -sSL -o "$STUDIO_HOME/kokoro/$f" "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f"
+done
+
 # Warm caches (downloads Chatterbox multilingual + Whisper small once)
 "$STUDIO_HOME/venv/bin/python" - <<'EOF'
 from chatterbox.mtl_tts import ChatterboxMultilingualTTS

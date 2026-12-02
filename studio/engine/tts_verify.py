@@ -76,7 +76,10 @@ def kokoro(text):
     """Kokoro (Apache-2.0, local). Runs kokoro-onnx with the system python via voice['script']."""
     import subprocess, tempfile
     out = tempfile.mktemp(suffix=".wav")
-    subprocess.run(["python3", os.path.expanduser(os.path.expandvars(voice["script"])), voice["voice_name"],
+    script = os.path.expanduser(os.path.expandvars(voice["script"]))
+    if not os.path.isabs(script):
+        script = os.path.join(os.path.dirname(os.path.abspath(__file__)), os.path.basename(script))
+    subprocess.run(["python3", script, voice["voice_name"],
                     str(voice.get("speed", 1.0)), out], input=text, text=True, check=True, capture_output=True)
     w, sr = ta.load(out)
     return ta.functional.resample(w.mean(0, keepdim=True), sr, SR)
