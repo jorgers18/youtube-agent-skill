@@ -9,7 +9,7 @@ contada en menos de 35 segundos, que puedas soltar en el grupo de WhatsApp.**
 ## Formato (fijo)
 - Short vertical, 25-35 s, 5-6 escenas, una frase por escena.
 - Estructura: **gancho con el dato más raro** → contexto (año, partido) → el giro → el dato clave → remate → CTA
-  ("¿Lo sabías? Sígueme para una curiosidad de fútbol cada día.").
+  ("¿A que no lo sabías? Sígueme para una curiosidad de fútbol cada día.").
 - Chip: `CURIOSIDAD #N` (numeración correlativa del canal).
 - Personajes en dibujo con los colores de su selección o club, sin escudos, patrocinadores ni caras reales.
 - Cada escena tiene un fondo distinto y los muñecos reaccionan a las palabras clave (ver `PROCESO.md`).

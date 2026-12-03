@@ -16,7 +16,7 @@ LINES = [
     "Miroslav Klose marca el segundo gol alemán... ¡y llega a dieciséis en Mundiales!",
     "Supera los quince de Ronaldo, el brasileño. ¡Y se lo quita en su propia casa!",
     "Alemania ganó siete a uno, y el récord de Klose duró doce años, hasta dos mil veintiséis.",
-    "¿Lo sabías? ¡Sígueme para una curiosidad de fútbol cada día!",
+    "¿A que no lo sabías? ¡Sígueme para una curiosidad de fútbol cada día!",
 ]
 
 KLOSE = dict(skin="light", hair="short", haircol="#6b4a2b", num="11", **GER)
