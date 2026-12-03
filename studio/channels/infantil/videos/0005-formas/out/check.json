@@ -1,0 +1,6 @@
+{
+ "script": "¡Hola, peques! ¿Jugamos con las formas? Mira esta forma. ¿Qué forma es? ¡Un círculo! ¿Y esta forma? ¿Qué forma es? ¡Un cuadrado! ¿Y esta otra? ¿Qué forma es? ¡Un triángulo! ¡Qué bonitas! ¿Las repasamos todas juntas? Círculo, cuadrado y triángulo. ¡Muy bien! ¿Dónde está el círculo? ¡Aquí está! ¡Muy bien, peques! ¡Hasta la próxima!",
+ "heard": "Hola Peques, jugamos con las formas. Mira esta forma, que forma es un círculo. Y esta forma, que forma es un cuadrado. Y esta otra, que forma es un triángulo. Qué bonitas, las repasamos todas juntas. Círculo, cuadrado y triángulo, muy bien. ¿Dónde está el círculo? Aquí está. Muy bien Peques, hasta la próxima.",
+ "similarity_raw": 0.944,
+ "note": "Numbers are heard as digits, so raw similarity below 1.0 is normal; read both texts."
+}

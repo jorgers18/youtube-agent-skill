@@ -9,6 +9,7 @@ con al menos 2 días (4 tandas) planificados por delante. Nunca repetir tema ent
 | 2026-12-01 | 8:00 | 0001-sukur | 0002-sonidos | 0001-vice-city | entregado |
 | 2026-12-02 | 8:00 | 0002-pele | 0003-conejitos | 0002-actualizacion | entregado |
 | 2026-12-03 | 8:00 | 0003-klose | 0004-colores | 0003-banda-sonora | entregado (rehecho en la sesión principal) |
-| 2026-12-03 | 17:00 | 0005-reto-preguntas (4 preguntas, la última "imposible") | 0005-formas (nuevo) | 0004 (curiosidad oficial de Leonida) | planificado |
+| 2026-12-03 | 17:00 | 0005-reto-preguntas | 0005-formas | 0004-netflix | entregado |
 | 2026-12-04 | 8:00 | 0004-dos-balones | 0006-cuerpo (nuevo) | 0005 (novedad oficial del día) | planificado |
 | 2026-12-04 | 17:00 | 0006 (idea nueva de ideas.md o /yt-viral) | 0007-dientes (nuevo) | 0006 (curiosidad oficial) | planificado |
+| 2026-12-05 | 8:00 | 0006 (idea nueva) | 0008 (nuevo: hábitos o animales) | 0007 (novedad oficial) | planificado |
