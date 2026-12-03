@@ -7,7 +7,7 @@ Un concepto sencillo por vídeo, con pregunta y respuesta y animalitos.
 | 1 | ¿Cómo hacen los animales? Perro, gato y rana | sonidos | piloto (0002-sonidos) |
 | 2 | Contamos hasta 5 con conejitos | números 1-5 | **en producción** (0003-conejitos) |
 | 3 | Los colores con globos: rojo, azul y amarillo | colores | idea |
-| 4 | Formas: círculo, cuadrado y triángulo | formas | idea |
+| 4 | Formas: círculo, cuadrado y triángulo | formas | guion (0005-formas) |
 | 5 | Osito se lava los dientes | hábitos | idea |
 | 6 | Cabeza, manos y pies: las partes del cuerpo | cuerpo | idea |
 | — | Las ranas beben por la piel (0001-ranas) | dato científico | **archivado**: es para niños mayores |
