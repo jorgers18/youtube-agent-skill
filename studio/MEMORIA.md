@@ -1,0 +1,32 @@
+# Memoria del estudio (lo importante, para no depender del historial del chat)
+
+## Dueño y normas
+- Normas en `CLAUDE.md`: respuestas cortas en español; cuando pide un vídeo, mandarlo sin explicar el proceso.
+- Nunca publicar en YouTube ni pedir contraseñas. El dueño sube los vídeos.
+
+## Canales (YouTube)
+| Canal | Carpeta | Handle | Voz fijada |
+|---|---|---|---|
+| Fútbol en 30 segundos | `studio/channels/deportes` | @Fútbolen30segundoos | Kokoro `em_santa` |
+| Animalitos Curiosos (2-5 años, contenido para niños) | `studio/channels/infantil` | @AnimalitoosCuriosoos | Kokoro `ef_dora` +tono |
+| Leonida al Día (GTA 6) | `studio/channels/gta6` | @LeonidaaalDíaa | Kokoro `em_santa` |
+- Avatares y banners en `studio/branding/`.
+- GTA 6: solo datos oficiales (Rockstar/Take-Two), arte propio, sin logos; fonética en LINES ("Ge te a seis", "Vais Síti").
+- Fútbol: CTA "¿A que no lo sabías? Sígueme…" (Kokoro dice mal "¿Lo sabías?").
+
+## Entregas diarias
+- Dos tandas, 3 vídeos cada una (uno por canal): **8:00** y **17:00** hora de Madrid.
+- Tareas programadas que disparan en ESTA sesión: `trig_01MGnUD6SWjgi3Mcnk9triEn` (arranca 7:23) y
+  `trig_01UJ9RQWvtD8f4aydzh9TfQD` (arranca 16:23). Siguen `studio/RUTINA_DIARIA.md`.
+- Cada entrega: los 3 vídeos + por vídeo título, descripción para copiar, etiquetas y si es "contenido para niños".
+- Calendario en `studio/CALENDARIO.md`; estado en `studio/ESTADO.md`; ideas en `channels/*/ideas.md`.
+
+## Técnica
+- Motor: `studio/engine/make.py` (preview / tts / render / check / kit / all). Instalación: `bash studio/setup.sh`.
+- En esta sesión: `STUDIO_HOME=/tmp/claude-0/-home-user-youtube-agent-skill/3ac80fe9-ff66-5a6f-819c-0a5a2c08f731/scratchpad/studiohome`.
+- Producir de uno en uno (solo CPU). Guiones: los agentes `productor-*` escriben y hacen preview; luego producción en cola.
+- Rama de trabajo: `claude/youtube-agent-skill-plugin-wkqwx6` (commit + push tras cada cambio). Vídeos `.mp4` no se versionan; copias en `zips/`.
+- Entorno cloud: `youtube-agent-skill` (hosts permitidos: youtube, huggingface, cdn hf, speechma).
+
+## Pendientes / avisos al dueño
+- Datos del Mundial 2026 (Mbappé/Messi superan a Klose) y cifras de GTA 6 vienen de prensa, sin fuente primaria leída.
