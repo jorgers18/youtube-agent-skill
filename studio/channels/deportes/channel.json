@@ -9,7 +9,10 @@
   "script": "studio/engine/kokoro_tts.py",
   "tempo": 1.0,
   "max_tries": 3,
-  "aliases": {},
+  "aliases": {
+   "lucien laurent": "lusián lorán",
+   "luciano laurent": "lusián lorán"
+  },
   "_profile": "Kokoro em_santa (Apache-2.0). Fijada por el dueño el 2/12/2026."
  },
  "style": {

@@ -8,5 +8,5 @@ Formato: idea · por qué engancha · fuentes a comprobar · estado
 | 2 | Pelé, campeón del mundo con 17 años y 2 goles en la final de 1958; único con 3 Mundiales | "Tenía 17 años…" | guion escrito y verificado (0002-pele), **en espera del visto bueno** |
 | 3 | Klose bate el récord de Ronaldo (15→16) en el 7-1 a Brasil, en Brasil | "El récord cayó en el peor partido de Brasil" | guion escrito y verificado (0003-klose), **corregido**: Klose ya no es el máximo goleador (Mbappé 22 y Messi 21 tras el Mundial 2026); **en espera del visto bueno** |
 | 4 | Final de 1930: un balón por tiempo (Argentina el 1.º, Uruguay el 2.º) | "La primera final se jugó con dos balones" | guion escrito (0004-dos-balones); balones **verificados** (Sky Sports, WION, theScore); **en espera del visto bueno** |
-| 5 | Formato reto: 4 preguntas, la última "imposible" (rinde 9-55x según /yt-viral) | "¿Llegas a la 4?" | idea |
+| 5 | Formato reto: 4 preguntas, la última "imposible" (rinde 9-55x según /yt-viral) | "¿Llegas a la 4?" | guion escrito (0005-reto-preguntas): España 2010, URSS Euro 1960, tarjetas México 70, Lucien Laurent 1930; **pendiente de verificación** |
 | 6 | Mbappé, nuevo máximo goleador de los Mundiales (22) tras el Mundial 2026, por delante de Messi (21) y Klose (16) | "Klose tuvo el récord doce años" | idea (verificado 30/11/2026 con beIN y SI) |
