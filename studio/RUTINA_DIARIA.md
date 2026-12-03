@@ -2,8 +2,8 @@
 
 Objetivo: tener para la hora de la tanda (8:00 o 17:00, Madrid) sus 3 vídeos (uno por canal) y mandárselos al dueño. Nunca publicar.
 
-1. **Preparar**: primero da acceso de escritura al repositorio con la herramienta `add_repo` (owner `jorgers18`,
-   repo `youtube-agent-skill`, access `push`); sin eso el push falla (pasó el 2/12/2026). Rama `claude/youtube-agent-skill-plugin-wkqwx6` actualizada; `bash studio/setup.sh` (STUDIO_HOME por
+1. **Preparar**: las tareas se ejecutan en la sesión principal del estudio (desde el 3/12/2026), que ya tiene acceso de
+   escritura al repositorio y el entorno instalado en `STUDIO_HOME`. Rama `claude/youtube-agent-skill-plugin-wkqwx6` actualizada; `bash studio/setup.sh` (STUDIO_HOME por
    defecto `~/.studio`). Lee `CLAUDE.md` (normas del dueño), `studio/PROCESO.md`, `studio/CALENDARIO.md`, `studio/ESTADO.md`.
 2. **Qué toca**: la fila de hoy y de tu tanda en `CALENDARIO.md` (haz `git pull` antes: la otra tanda puede haber
    cambiado cosas). Si no hay fila, elige la mejor idea pendiente de cada `ideas.md` sin repetir temas ya hechos.
