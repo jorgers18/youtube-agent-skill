@@ -30,5 +30,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - **4/12 8:00** entregado: deportes/0004-dos-balones, infantil/0006-cuerpo, gta6/0005-record-trailer (cifras de Rockstar vía prensa; rockstargames.com bloqueado).
 
+- **4/12 17:00** entregado ~18:45: deportes/0006-trece-goles, infantil/0007-dientes, gta6/0006-seis-regiones. Retraso: el bucle de espera usaba `pgrep -f "make.py all"`, que se encontraba a sí mismo. Producir en cadena con un solo comando, sin esperas por pgrep.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
