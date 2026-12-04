@@ -28,5 +28,7 @@ de la semana queda en espera hasta ese visto bueno.
 - **gta6/0001-vice-city (producción)**: la voz decía "cara seis" y "Bisse City"; se reescribieron las frases en fonética ("Ge te a", "Vais Síti") y se alargaron (de 19,8 s a 23,4 s). Regla añadida en `channels/gta6/CANAL.md`.
 - **gta6**: las cifras de ventas del lanzamiento no coinciden entre fuentes; no se usan.
 
+- **4/12 8:00** entregado: deportes/0004-dos-balones, infantil/0006-cuerpo, gta6/0005-record-trailer (cifras de Rockstar vía prensa; rockstargames.com bloqueado).
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
