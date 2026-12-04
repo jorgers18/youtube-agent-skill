@@ -17,7 +17,7 @@ LINES = [
     "No se ponían de acuerdo con el balón, así que cada tiempo se jugó con uno.",
     "Con el balón argentino, la primera parte acabó dos a uno para Argentina.",
     "Con el balón uruguayo, ¡Uruguay remontó y ganó cuatro a dos!",
-    "¿Lo sabías? ¡Sígueme para una curiosidad de fútbol cada día!",
+    "¿A que no lo sabías? ¡Sígueme para una curiosidad de fútbol cada día!",
 ]
 
 URUP = dict(skin="tan", hair="slick", haircol="#111", num="9", **URU)
@@ -95,7 +95,7 @@ SCENES = [
     dict(bg=bg_pitch(), fn=s2, h="¿Con qué balón?", sub="Uno por tiempo"),
     dict(bg='<rect width="1080" height="1920" fill="#05060a"/>', fn=s3, h="Balón argentino"),
     dict(bg=bg_stadium(seed=13), fn=s4, h="Balón uruguayo", sub="Uruguay, primer campeón"),
-    dict(bg=bg_stadium(seed=14), fn=s5, h="¿Lo sabías?", sub="Sígueme: una curiosidad cada día"),
+    dict(bg=bg_stadium(seed=14), fn=s5, h="¿A que no lo sabías?", sub="Sígueme: una curiosidad cada día"),
 ]
 
 META = dict(
@@ -103,7 +103,7 @@ META = dict(
     thumb="UNO POR TIEMPO",
     description="En la final del Mundial 1930 en Montevideo, Uruguay y Argentina no se pusieron de acuerdo con el "
                 "balón: se jugó un tiempo con cada uno. Argentina ganaba 2-1 al descanso y Uruguay remontó 4-2. "
-                "¿Lo sabías? #shorts #futbol #mundial #curiosidades",
+                "¿A que no lo sabías? #shorts #futbol #mundial #curiosidades",
     tags=["fútbol", "mundial", "curiosidades", "Mundial 1930", "Uruguay", "Argentina", "shorts"],
     made_for_kids=False,
 )
