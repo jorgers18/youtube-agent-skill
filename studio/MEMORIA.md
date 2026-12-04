@@ -24,6 +24,7 @@
 ## Técnica
 - Motor: `studio/engine/make.py` (preview / tts / render / check / kit / all). Instalación: `bash studio/setup.sh`.
 - En esta sesión: `STUDIO_HOME=/tmp/claude-0/-home-user-youtube-agent-skill/3ac80fe9-ff66-5a6f-819c-0a5a2c08f731/scratchpad/studiohome`.
+- Entregas con nombre `zips/entregas/AAAA-MM-DD_HHh_Canal.mp4` (Futbol, Infantil, GTA6), nunca "video.mp4".
 - Producir de uno en uno (solo CPU). Guiones: los agentes `productor-*` escriben y hacen preview; luego producción en cola.
 - Rama de trabajo: `claude/youtube-agent-skill-plugin-wkqwx6` (commit + push tras cada cambio). Vídeos `.mp4` no se versionan; copias en `zips/`.
 - Entorno cloud: `youtube-agent-skill` (hosts permitidos: youtube, huggingface, cdn hf, speechma).

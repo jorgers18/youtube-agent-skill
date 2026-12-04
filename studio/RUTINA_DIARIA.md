@@ -15,6 +15,7 @@ Objetivo: tener para la hora de la tanda (8:00 o 17:00, Madrid) sus 3 vídeos (u
    - `make.py preview` y revisa `out/preview.png`; luego `make.py all` (borra antes `build/tts` si la voz es antigua).
    - Revisa `out/check.json`; si una frase falla, `make.py tts <carpeta> <i>` y `make.py render <carpeta>`.
    - **Voces fijadas**: no tocar `voice` de ningún `channel.json`.
+4. **Nombre del archivo (orden del dueño, 4/12/2026)**: nunca mandar "video.mp4". Copia cada vídeo a `zips/entregas/AAAA-MM-DD_HHh_Canal.mp4` (Canal = Futbol, Infantil o GTA6; p. ej. `2026-12-05_08h_Futbol.mp4`) y manda esa copia.
 4. **Entregar en cuanto estén** (hacia la hora de la tanda): NO esperes a la hora exacta — la sesión se cierra al terminar el turno
    y la entrega se pierde (pasó el 2/12/2026). Manda los 3 `out/video.mp4` al dueño con SendUserFile
    y, en el mismo mensaje, para cada vídeo: canal, **título**, **descripción** (lista para copiar), **etiquetas** y si es
