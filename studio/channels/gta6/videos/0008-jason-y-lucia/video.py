@@ -37,13 +37,13 @@ def card(x, y, s, initial, name, line, col=PINK, rot=0, reveal=1.0):
            f'<path d="M-120 -40 Q0 -110 120 -40 L120 10 L-120 10 Z" fill="#5c5470"/>'
            f'<text y="-120" {FONT} font-size="90" text-anchor="middle" fill="#d9d9d9">?</text>')
     out = (f'<g transform="translate({x},{y}) rotate({rot}) scale({s:.2f})">'
-           f'<rect x="-200" y="-280" width="400" height="520" rx="30" fill="#14002b" stroke="{col}" stroke-width="12"/>'
+           f'<rect x="-230" y="-280" width="460" height="520" rx="30" fill="#14002b" stroke="{col}" stroke-width="12"/>'
            f'<rect x="-170" y="-250" width="340" height="270" rx="20" fill="#241046"/>' + sil +
            f'<circle cx="140" cy="-230" r="56" fill="{col}" stroke="#fff" stroke-width="8"/>'
            f'<text x="140" y="-205" {FONT} font-size="70" text-anchor="middle" fill="#fff">{initial}</text>')
     if reveal > 0:
         out += (f'<g opacity="{reveal:.2f}"><text y="100" {FONT} font-size="46" text-anchor="middle" fill="#fff">{name}</text>'
-                f'<text y="170" {FONT} font-size="32" text-anchor="middle" fill="{col}">{line}</text></g>')
+                f'<text y="170" {FONT} font-size="29" text-anchor="middle" fill="{col}">{line}</text></g>')
     return out + "</g>"
 
 
@@ -72,15 +72,11 @@ def s0(t, a, W, D):  # hosts react; two "?" cards drop in, then show J and L; "x
     k1 = ease((t - 0.2) / 0.4)
     k2 = ease((t - 0.5) / 0.4)
     r = ease((t - wt(W, "yéison", D * 0.6)) / 0.4)
-    b = ease((t - wt(W, "dos", D * 0.25)) / 0.35)
-    out = (card(300, 900 - 600 * (1 - k1), 0.9 * k1, "J", "JASON", "", CYAN, -6, r)
-           + card(780, 900 - 600 * (1 - k2), 0.9 * k2, "L", "LUCIA", "", PINK, 6, r))
-    if b > 0:
-        out += (f'<g transform="translate(540,1330) scale({b:.2f})"><circle r="110" fill="{GOLD}" stroke="#fff" stroke-width="10"/>'
-                f'<text y="52" {FONT} font-size="150" text-anchor="middle" fill="#14002b">2</text></g>')
+    out = (card(300, 1180 - 600 * (1 - k1), 0.9 * k1, "J", "JASON", "", CYAN, -6, r)
+           + card(780, 1180 - 600 * (1 - k2), 0.9 * k2, "L", "LUCIA", "", PINK, 6, r))
     bob = 6 * math.sin(t * 5)
-    return (out + person(280, 1660 + bob, 0.5, face="shock" if r > 0.5 else "smile", mouth=a if a > 0.05 else None, **GUY)
-            + person(800, 1660 - bob, 0.5, flip=True, face="joy" if r > 0.5 else "smile", **GIRL))
+    return (out + person(250, 1720 + bob, 0.42, face="shock" if r > 0.5 else "smile", mouth=a if a > 0.05 else None, **GUY)
+            + person(830, 1720 - bob, 0.42, flip=True, face="joy" if r > 0.5 else "smile", **GIRL))
 
 
 def s1(t, a, W, D):  # trailer 1: generic TV with a striped "prison" shirt icon and a "?" card
@@ -103,15 +99,15 @@ def s2(t, a, W, D):  # 6 May 2025: calendar + browser window where both names ty
     shown = [nm[:int(len(nm) * n)] for nm in names]
     win = ""
     if w > 0:
-        win = (f'<g transform="translate(540,1240) scale({w:.2f})">'
+        win = (f'<g transform="translate(540,1450) scale({w:.2f})">'
                f'<rect x="-420" y="-240" width="840" height="480" rx="24" fill="#fff" stroke="{PINK}" stroke-width="10"/>'
                f'<rect x="-420" y="-240" width="840" height="70" rx="24" fill="#ddd"/>'
                + "".join(f'<circle cx="{-380 + i * 40}" cy="-205" r="12" fill="{c_}"/>' for i, c_ in enumerate((RED, GOLD, GREEN)))
                + f'<text x="-360" y="-60" {FONT} font-size="44" fill="#555">WEB OFICIAL</text>'
                f'<text x="-360" y="40" {FONT} font-size="66" fill="#0b2545">{shown[0]}</text>'
                f'<text x="-360" y="140" {FONT} font-size="66" fill="#b5179e">{shown[1]}</text></g>')
-    return (cal(270, 640, 0.9 * c, "MAYO", "6", "2025")
-            + screen(760, 620, 0.55 * c, "TRÁILER 2", f'<path d="M-50 -60 L60 0 L-50 60 Z" fill="{CYAN}"/>')
+    return (cal(270, 1000, 0.8 * c, "MAYO", "6", "2025")
+            + screen(760, 980, 0.5 * c, "TRÁILER 2", f'<path d="M-50 -60 L60 0 L-50 60 Z" fill="{CYAN}"/>')
             + win + person(900, 1760, 0.4, flip=True, mouth=a if a > 0.05 else None, **GUY))
 
 
@@ -135,16 +131,16 @@ def s4(t, a, W, D):  # Jason card + a star medal (ex-soldier) + palm island (Leo
     k = ease(t / 0.4)
     m = ease((t - wt(W, "ejército", D * 0.35)) / 0.35)
     isl = ease((t - wt(W, "kis", D * 0.75)) / 0.4)
-    medal = (f'<g transform="translate(220,760) scale({m:.2f}) rotate({10 * math.sin(t * 3):.1f})">'
+    medal = (f'<g transform="translate(200,1000) scale({m:.2f}) rotate({10 * math.sin(t * 3):.1f})">'
              f'<path d="M-40 -140 L0 -60 L40 -140" stroke="{RED}" stroke-width="30" fill="none"/>'
              f'<circle r="80" fill="{GOLD}" stroke="#fff" stroke-width="8"/>'
              f'<path d="M0 -50 L14 -16 L50 -14 L22 8 L32 44 L0 24 L-32 44 L-22 8 L-50 -14 L-14 -16 Z" fill="#fff"/></g>') if m > 0 else ""
-    island = (f'<g transform="translate(860,760) scale({isl:.2f})"><ellipse cx="0" cy="60" rx="150" ry="36" fill="#f4d58d"/>'
+    island = (f'<g transform="translate(880,1000) scale({isl:.2f})"><ellipse cx="0" cy="60" rx="150" ry="36" fill="#f4d58d"/>'
               f'<path d="M0 60 Q-10 -20 10 -90" stroke="#7f5539" stroke-width="16" fill="none"/>'
               + "".join(f'<path d="M10 -90 q{dx} {dy} {dx * 2} {dy + 40}" stroke="{GREEN}" stroke-width="18" fill="none" stroke-linecap="round"/>'
                         for dx, dy in ((-50, -30), (50, -30), (-40, 10), (45, 10)))
               + f'<text y="150" {FONT} font-size="40" text-anchor="middle" fill="#fff">LEONIDA KEYS</text></g>') if isl > 0 else ""
-    return (medal + island + card(540, 1150, 0.85 * k, "J", "JASON DUVAL", "Exsoldado del ejército", CYAN, 0, m)
+    return (medal + island + card(540, 1300, 0.8 * k, "J", "JASON DUVAL", "Exsoldado del ejército", CYAN, 0, m)
             + car(-300 + 1700 * ((t * 0.3) % 1), 1820, 0.45, color=CYAN, wheel_rot=-t * 600)
             + person(910, 1700, 0.4, flip=True, mouth=a if a > 0.05 else None, **GUY))
 

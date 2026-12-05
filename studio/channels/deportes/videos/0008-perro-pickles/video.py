@@ -168,13 +168,13 @@ facts = [
      "washingtonpost.com/history/2022/11/20/world-cup-trophy-heist-pickles/); CNN 'Dog who saved the World Cup for "
      "England' (18-06-2010, edition.cnn.com/2010/LIVING/06/18/mf.pickles.world.cup.trophy/); FIFA.com 'The story of "
      "the FIFA World Cup trophy'; Wikipedia '1966 theft of the Jules Rimet Trophy' (solo apoyo)",
-     "pendiente (fuentes consultadas 2026-12-05)"),
+     "verificado 2026-12-05"),
     ("Días después (27-03-1966) el perro Pickles lo encontró envuelto en papel de periódico bajo un seto en el sur "
      "de Londres (Upper Norwood), paseando con su dueño David Corbett",
      "Washington Post (misma pieza); CNN (misma pieza); Bloomberg 20-03-2026 (dice 'entrada', no seto: en voz se "
      "dice 'seto' como WaPo/CNN)",
-     "pendiente (fuentes consultadas 2026-12-05)"),
+     "verificado 2026-12-05"),
     ("Inglaterra ganó el Mundial de 1966 (4-2 a Alemania Occidental) y Pickles fue invitado al banquete de celebración",
      "Washington Post (misma pieza); CNN (misma pieza); FIFA.com (resultado de la final)",
-     "pendiente (fuentes consultadas 2026-12-05)"),
+     "verificado 2026-12-05"),
 ]

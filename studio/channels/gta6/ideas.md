@@ -6,7 +6,7 @@ Toda idea lleva fecha de consulta y fuente. OFICIAL = Rockstar Games / Take-Two.
 |---|------|------|--------|
 | 1 | Vuelta a Vice City (Miami) dentro de Leonida (Florida) | OFICIAL | piloto escrito (0001-vice-city), **pendiente de verificación** |
 | 2 | Fecha de lanzamiento y plataformas (comprobar el estado a día de hoy) | OFICIAL | idea, consultado 30/11/2026: salió el 19/11/2026 en PS5 y Xbox Series X\|S (Take-Two, resultados 09/11/2026); **PC sin anunciar** (aviso de descargas falsas) |
-| 3 | Los dos protagonistas y lo que se sabe de ellos | OFICIAL | idea |
+| 3 | Los dos protagonistas: Lucia en el tráiler 1 (05/12/2023); nombres Jason Duval y Lucia Caminos en la web oficial con el tráiler 2 (06/05/2025): ella recién salida de la cárcel, él exsoldado que trabaja para traficantes en Leonida Keys. Consultado 05/12/2026: TechRadar, GamesRadar, Tom's Guide, NME, citando a Rockstar | OFICIAL | guion + preview (0008-jason-y-lucia), **pendiente de verificación** |
 | 4 | Las zonas de Leonida vistas en los tráileres y la web oficial | OFICIAL | ver #8 (0006-seis-regiones) |
 | 5 | Récords de visualizaciones de los tráileres | OFICIAL/prensa | idea: confirmar cifras con dos fuentes |
 | 6 | Cifras de ventas del lanzamiento | OFICIAL/prensa | **no usar todavía**: las cifras publicadas no coinciden entre fuentes (30/11/2026) |
