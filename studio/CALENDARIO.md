@@ -14,7 +14,7 @@ con al menos 2 días (4 tandas) planificados por delante. Nunca repetir tema ent
 | 2026-12-04 | 17:00 | 0006-trece-goles | 0007-dientes | 0006-seis-regiones | entregado (con retraso: cola atascada) |
 | 2026-12-05 | 8:00 | 0007-dinamarca-92 | 0008-juguetes | 0007-dos-retrasos | entregado |
 | 2026-12-05 | 17:00 | 0008-perro-pickles | 0009-naranja | 0008-jason-y-lucia | entregado |
-| 2026-12-06 | 8:00 | 0009 (idea nueva) | 0010 (nuevo: animales o hábitos) | 0009 (novedad oficial) | planificado |
-| 2026-12-06 | 17:00 | 0010 (idea nueva) | 0011 (nuevo: contar o colores) | 0010 (curiosidad oficial) | planificado |
-| 2026-12-07 | 8:00 | 0011 (idea nueva) | 0012 (nuevo: animales o hábitos) | 0011 (novedad oficial) | planificado |
-| 2026-12-07 | 17:00 | 0012 (idea nueva) | 0013 (nuevo: contar, colores o formas) | 0012 (curiosidad oficial) | planificado |
+| 2026-12-06 | 8:00 | 0009 (idea nueva) | 0010 (nuevo: animales o hábitos) | 0009 (Easter egg) | planificado |
+| 2026-12-06 | 17:00 | 0010 (idea nueva) | 0011 (nuevo: contar o colores) | 0010 (Easter egg) | planificado |
+| 2026-12-07 | 8:00 | 0011 (idea nueva) | 0012 (nuevo: animales o hábitos) | 0011 (Easter egg) | planificado |
+| 2026-12-07 | 17:00 | 0012 (idea nueva) | 0013 (nuevo: contar, colores o formas) | 0012 (Easter egg) | planificado |

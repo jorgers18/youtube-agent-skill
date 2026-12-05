@@ -31,3 +31,4 @@
 
 ## Pendientes / avisos al dueño
 - Datos del Mundial 2026 (Mbappé/Messi superan a Klose) y cifras de GTA 6 vienen de prensa, sin fuente primaria leída.
+- GTA 6: desde el 5/12/2026 los vídeos son sobre **Easter eggs** (ver `channels/gta6/CANAL.md`).
