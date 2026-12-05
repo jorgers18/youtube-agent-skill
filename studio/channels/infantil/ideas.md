@@ -13,4 +13,7 @@ Un concepto sencillo por vídeo, con pregunta y respuesta y animalitos.
 | 7 | Cabeza, manos y pies: las partes del cuerpo | cuerpo | idea |
 | 8 | Recogemos los juguetes: pelota y bloques a la caja, cuento a la estantería | hábitos (orden) | guion (0008-juguetes) |
 | 9 | Damos las gracias y pedimos por favor | hábitos (cortesía) | idea |
+| 10 | El color naranja: zanahoria, calabaza y naranja | colores (uno nuevo) | guion (0009-naranja) |
+| 11 | Contamos hasta 5 con estrellas o manzanas | números 1-5 | idea |
+| 12 | El color verde: hoja, rana y manzana verde | colores (uno nuevo) | idea |
 | — | Las ranas beben por la piel (0001-ranas) | dato científico | **archivado**: es para niños mayores |
