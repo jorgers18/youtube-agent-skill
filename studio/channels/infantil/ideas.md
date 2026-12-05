@@ -11,4 +11,6 @@ Un concepto sencillo por vídeo, con pregunta y respuesta y animalitos.
 | 5 | Nos lavamos los dientes: cepillo, poquita pasta, arriba y abajo, mañana y noche | hábitos | guion (0007-dientes) |
 | 6 | ¿Dónde está la nariz? Nariz, orejas y ojos | cuerpo (cara) | guion (0006-cuerpo) |
 | 7 | Cabeza, manos y pies: las partes del cuerpo | cuerpo | idea |
+| 8 | Recogemos los juguetes: pelota y bloques a la caja, cuento a la estantería | hábitos (orden) | guion (0008-juguetes) |
+| 9 | Damos las gracias y pedimos por favor | hábitos (cortesía) | idea |
 | — | Las ranas beben por la piel (0001-ranas) | dato científico | **archivado**: es para niños mayores |
