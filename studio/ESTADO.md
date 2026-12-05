@@ -34,5 +34,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - **5/12 8:00** entregado: deportes/0007-dinamarca-92, infantil/0008-juguetes, gta6/0007-dos-retrasos.
 
+- **5/12 17:00** entregado: deportes/0008-perro-pickles, infantil/0009-naranja, gta6/0008-jason-y-lucia.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
