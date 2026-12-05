@@ -1,0 +1,6 @@
+{
+ "script": "¡Hola, peques! ¿Recogemos los juguetes? ¿Dónde va la pelota? ¡Dentro de la caja! ¿Y los bloques? ¡También a la caja! ¿Dónde va el cuento? ¡En la estantería! Repasamos: pelota, bloques y cuento. ¡Cada uno a su sitio! ¿Cómo queda la habitación? ¡Ordenada y bonita! ¡Muy bien, peques! ¡Hasta la próxima!",
+ "heard": "Hola peques, recogemos los juguetes. ¿Dónde va la pelota dentro de la caja? ¿Y los bloques también a la caja? ¿Dónde va el cuento en la estantería? Prepasamos pelota, bloques y cuento, cada uno a su sitio. ¿Cómo queda la habitación ordenada y bonita? Muy bien, peques, hasta la próxima.",
+ "similarity_raw": 0.98,
+ "note": "Numbers are heard as digits, so raw similarity below 1.0 is normal; read both texts."
+}
