@@ -13,6 +13,6 @@ con al menos 2 días (4 tandas) planificados por delante. Nunca repetir tema ent
 | 2026-12-04 | 8:00 | 0004-dos-balones | 0006-cuerpo | 0005-record-trailer | entregado |
 | 2026-12-04 | 17:00 | 0006-trece-goles | 0007-dientes | 0006-seis-regiones | entregado (con retraso: cola atascada) |
 | 2026-12-05 | 8:00 | 0007-dinamarca-92 | 0008-juguetes | 0007-dos-retrasos | entregado |
-| 2026-12-05 | 17:00 | 0007 (idea nueva) | 0009 (nuevo: contar o colores) | 0008 (curiosidad oficial) | planificado |
-| 2026-12-06 | 8:00 | 0008 (idea nueva) | 0010 (nuevo: animales o hábitos) | 0009 (novedad oficial) | planificado |
-| 2026-12-06 | 17:00 | 0009 (idea nueva) | 0011 (nuevo: contar o colores) | 0010 (curiosidad oficial) | planificado |
+| 2026-12-05 | 17:00 | 0008 (idea nueva) | 0009 (nuevo: contar o colores) | 0008 (curiosidad oficial) | planificado |
+| 2026-12-06 | 8:00 | 0009 (idea nueva) | 0010 (nuevo: animales o hábitos) | 0009 (novedad oficial) | planificado |
+| 2026-12-06 | 17:00 | 0010 (idea nueva) | 0011 (nuevo: contar o colores) | 0010 (curiosidad oficial) | planificado |
