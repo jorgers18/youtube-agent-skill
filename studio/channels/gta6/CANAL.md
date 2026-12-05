@@ -26,8 +26,8 @@ graves y presencia; ver `fx` en `channel.json`). Decisión del dueño, 30/11/202
 - Apunta a 25-35 s: con 6 frases cortas el piloto se quedó en 19,8 s; usa frases de 60-90 caracteres.
 
 ## Tema actual (orden del dueño, 5/12/2026)
-**Los siguientes vídeos son sobre Easter eggs de GTA 6** (secretos, guiños y referencias escondidas en los tráileres, la web oficial o el juego).
-- Chip `EASTER EGG`. Cada uno con **dos fuentes de prensa seria** que lo muestren; decir en voz quién lo descubrió ("los fans encontraron…") si no lo confirma Rockstar.
+**Los siguientes vídeos son sobre Easter eggs de GTA 6** (secretos, guiños y referencias escondidas en los tráileres, la web oficial o el juego) **o sobre temas con potencial viral** (lo que más se comenta esa semana, mirar con `/yt-viral`). El productor elige cada día lo que más pueda enganchar.
+- Chip `EASTER EGG` o `VIRAL` según el tema. Cada uno con **dos fuentes de prensa seria** que lo muestren; decir en voz quién lo descubrió ("los fans encontraron…") si no lo confirma Rockstar.
 - Nada de filtraciones, dataminado de builds robadas ni rumores presentados como hechos.
 - Arte propio: recrear el guiño con dibujos genéricos, nunca capturas.
 
