@@ -15,8 +15,13 @@ con al menos 2 días (4 tandas) planificados por delante. Nunca repetir tema ent
 | 2026-12-05 | 8:00 | 0007-dinamarca-92 | 0008-juguetes | 0007-dos-retrasos | entregado |
 | 2026-12-05 | 17:00 | 0008-perro-pickles | 0009-naranja | 0008-jason-y-lucia | entregado |
 | 2026-12-06 | 8:00 | 0009-milagro-berna | 0010-grande-pequeno | 0009-caiman-florida | entregado |
-| 2026-12-06 | 17:00 | 0010 (idea nueva) | — (canal parado) | 0010 (Easter egg o viral) | planificado |
-| 2026-12-07 | 8:00 | 0011 (idea nueva) | — (canal parado) | 0011 (Easter egg o viral) | planificado |
-| 2026-12-07 | 17:00 | 0012 (idea nueva) | — (canal parado) | 0012 (Easter egg o viral) | planificado |
 
-**6/12/2026**: infantil parado. Curiosidades e historias entran en las tandas cuando el dueño dé el visto bueno a los pilotos.
+
+## Desde el 6/12/2026 17:00 (infantil parado; 4 canales)
+
+| Fecha | Tanda | Deportes | GTA 6 | Curiosidades | Historias | Estado |
+|-------|-------|----------|-------|--------------|-----------|--------|
+| 2026-12-06 | 17:00 | 0010 (idea nueva) | 0010 (Easter egg o viral) | 0002 (nueva) | 0002 mensaje-de-manana cap 2 | planificado |
+| 2026-12-07 | 8:00 | 0011 (idea nueva) | 0011 (Easter egg o viral) | 0003 (nueva) | 0003 cap 3 | planificado |
+| 2026-12-07 | 17:00 | 0012 (idea nueva) | 0012 (Easter egg o viral) | 0004 (nueva) | 0004 cap 4 | planificado |
+| 2026-12-08 | 8:00 | 0013 (idea nueva) | 0013 (Easter egg o viral) | 0005 (nueva) | 0005 cap 5 | planificado |
