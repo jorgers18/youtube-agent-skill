@@ -38,5 +38,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - **6/12 8:00** entregado: deportes/0009-milagro-berna, infantil/0010-grande-pequeno, gta6/0009-caiman-florida (primer Easter egg).
 
+- **6/12** pilotos entregados: curiosidades/0001-pulpo-tres-corazones, historias/0001-mensaje-de-manana-cap1 (serie "Mensaje de mañana", 7 capítulos). Pendientes del visto bueno.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
