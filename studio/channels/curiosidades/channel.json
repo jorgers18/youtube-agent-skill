@@ -1,0 +1,26 @@
+{
+ "name": "Curiosidades en 30 segundos",
+ "slug": "curiosidades",
+ "language": "es-ES",
+ "voice": {
+  "engine": "kokoro",
+  "voice_name": "em_santa",
+  "speed": 1.05,
+  "script": "studio/engine/kokoro_tts.py",
+  "tempo": 1.0,
+  "max_tries": 3,
+  "aliases": {},
+  "_profile": "Kokoro em_santa (Apache-2.0), la misma que fútbol y GTA 6. Fijada por el dueño el 6/12/2026."
+ },
+ "style": {
+  "chip": "#4cc9f0",
+  "accent": "#4cc9f0",
+  "gap": 0.35,
+  "end_hold": 1.0
+ },
+ "youtube": {
+  "handle": "",
+  "channel_id": "",
+  "url": ""
+ }
+}

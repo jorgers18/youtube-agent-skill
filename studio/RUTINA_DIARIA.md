@@ -7,7 +7,7 @@ Objetivo: tener para la hora de la tanda (8:00 o 17:00, Madrid) sus 3 vídeos (u
    defecto `~/.studio`). Lee `CLAUDE.md` (normas del dueño), `studio/PROCESO.md`, `studio/CALENDARIO.md`, `studio/ESTADO.md`.
 2. **Qué toca**: la fila de hoy y de tu tanda en `CALENDARIO.md` (haz `git pull` antes: la otra tanda puede haber
    cambiado cosas). Si no hay fila, elige la mejor idea pendiente de cada `ideas.md` sin repetir temas ya hechos.
-3. **Por cada canal** (deportes → infantil → GTA 6), de uno en uno (máquina solo CPU):
+3. **Por cada canal activo** (deportes → GTA 6 → curiosidades → historias; infantil PARADO desde el 6/12/2026), de uno en uno (máquina solo CPU):
    - Producción en cadena en UN solo comando en segundo plano (`make.py all A; make.py all B; make.py all C`). Nunca esperar con `pgrep -f "make.py"`: se encuentra a sí mismo y se queda colgado (pasó el 4/12/2026).
    - Si el `video.py` no existe, escríbelo siguiendo el `CANAL.md` y el vídeo de referencia del canal.
    - Verifica los datos (web, dos fuentes; GTA 6: solo Rockstar/Take-Two es OFICIAL). Si algo no se confirma,

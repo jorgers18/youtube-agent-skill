@@ -32,3 +32,4 @@
 ## Pendientes / avisos al dueño
 - Datos del Mundial 2026 (Mbappé/Messi superan a Klose) y cifras de GTA 6 vienen de prensa, sin fuente primaria leída.
 - GTA 6: desde el 5/12/2026 los vídeos son sobre **Easter eggs o temas con potencial viral** (elige el productor) (ver `channels/gta6/CANAL.md`).
+- **6/12/2026**: canal infantil PARADO. Canales nuevos (voz em_santa): `curiosidades` (curiosidad real por vídeo) e `historias` (ficción por capítulos con cliffhanger; fichas en `channels/historias/series/`). Agentes `productor-curiosidades` y `productor-historias`. Pilotos pendientes del visto bueno del dueño; hasta entonces las tandas son fútbol + GTA 6.
