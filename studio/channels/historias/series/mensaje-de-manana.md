@@ -1,6 +1,6 @@
 # Mensaje de mañana — ficha de la serie
 
-Serie 1 del canal · 7 capítulos · empezada el 6/12/2026 · estado: **capítulo 1 escrito (preview), pendiente de visto bueno**.
+Serie 1 del canal · 7 capítulos · empezada el 6/12/2026 · estado: **capítulos 1 y 2 escritos (preview), pendientes de visto bueno**.
 
 ## Premisa
 A las 3:03 de la madrugada, Lucía (17 años) recibe un mensaje enviado desde su propio número… con fecha de mañana.
@@ -43,7 +43,15 @@ años, y que ella tuvo un hermano pequeño del que nadie, ni ella misma, se acue
 ## Qué se ha revelado ya
 - Cap. 1: mensajes a las 3:03 desde su propio número con fecha de mañana; "no abras cuando llamen tres veces"; llamaron
   tres veces y no abrió; "Ya está dentro". (Aún no se sabe qué o quién está dentro.)
+- Cap. 2: lo que "está dentro" es un sobre empapado en el pasillo que huele a mar (sin nadie a la vista). Dentro: una
+  llave antigua oxidada y una foto doblada por la mitad, con "Punta Gris" escrito abajo: Lucía de niña ante un faro
+  rojo y blanco que no recuerda. Al desdoblarla, de su mano va un niño al que no ha visto nunca. (Aún NO se dice que se
+  llama Marcos ni que es su hermano; tampoco quién dejó el sobre.)
 
 ## Arte
 - Lucía: `person()` + pelo largo dibujado detrás (`lucia()` en el `video.py` del cap. 1); reutilizarla igual.
+- Marcos de niño (cap. 2, en la foto): `person()` pelo rizado castaño `#6b4226`, camiseta naranja `#f4a261`,
+  pantalón `#264653` (`MARCOS` en el cap. 2). Reutilizar este aspecto en caps. 5 y 7.
+- Faro de Punta Gris: blanco con franjas rojas, linterna dorada (`lighthouse()` en el cap. 2). El cap. 2 importa
+  `lucia()`, `phone()`, `rain()` y fondos del `video.py` del cap. 1 (no renombrar esa carpeta).
 - Móvil con burbuja de mensaje "Yo" y hora 3:03 (`phone()` en el cap. 1). Paleta nocturna: azules, morados, rosa del canal.

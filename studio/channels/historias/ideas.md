@@ -2,4 +2,4 @@
 
 | # | Idea | Gancho | Estado |
 |---|------|--------|--------|
-| 1 | Serie «Mensaje de mañana» (7 capítulos, ficha en `series/mensaje-de-manana.md`) | "Recibió un mensaje de su propio número… enviado mañana" | cap. 1 escrito (0001-mensaje-de-manana-cap1), **pendiente del visto bueno** |
+| 1 | Serie «Mensaje de mañana» (7 capítulos, ficha en `series/mensaje-de-manana.md`) | "Recibió un mensaje de su propio número… enviado mañana" | caps. 1 y 2 escritos (0001-…-cap1, 0002-…-cap2), **pendientes del visto bueno**; siguiente: cap. 3 «El faro» |
