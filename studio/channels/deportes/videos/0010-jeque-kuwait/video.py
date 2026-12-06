@@ -167,16 +167,16 @@ facts = [
      "beIN Sports 'The Sheikh Who Walked to the Pitch and Disallowed a Goal during the World Cup' (02-06-2026); "
      "Arab News 'Kuwait's crowning glory turns into a nightmare at Spain 1982 World Cup' (arabnews.com/node/1690661); "
      "Goal.com ES 'El jeque que anuló un gol a Francia'",
-     "pendiente (fecha 2026-12-06)"),
+     "verificado 2026-12-06"),
     ("Suena un silbato en la grada, los jugadores de Kuwait se detienen y Alain Giresse marca",
      "Sports Illustrated 'World Cup countdown: Prince Fahid's stunning intervention' (22-04-2018); "
      "Goal.com ES (misma pieza); El Tiempo 'Historia de cómo un jeque árabe pidió anular gol en el Mundial de España 82'",
-     "pendiente (fecha 2026-12-06)"),
+     "verificado 2026-12-06"),
     ("El jeque Fahad Al-Ahmed Al-Jaber Al-Sabah, presidente de la federación de Kuwait, baja al campo a protestar "
      "y el árbitro (Miroslav Stupar) anula el gol",
      "beIN Sports (misma pieza); Sports Illustrated (misma pieza); Arab News (misma pieza)",
-     "pendiente (fecha 2026-12-06)"),
+     "verificado 2026-12-06"),
     ("Resultado final: Francia 4-1 Kuwait (el 4-1 lo marcó Bossis al final)",
      "Goal.com ES (misma pieza); beIN Sports (misma pieza); Arab News (misma pieza)",
-     "pendiente (fecha 2026-12-06)"),
+     "verificado 2026-12-06"),
 ]
