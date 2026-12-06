@@ -36,5 +36,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - **5/12 17:00** entregado: deportes/0008-perro-pickles, infantil/0009-naranja, gta6/0008-jason-y-lucia.
 
+- **6/12 8:00** entregado: deportes/0009-milagro-berna, infantil/0010-grande-pequeno, gta6/0009-caiman-florida (primer Easter egg).
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
