@@ -158,14 +158,14 @@ facts = [
     ("Fase de grupos del Mundial de Suiza 1954: Hungría 8-3 Alemania Occidental (Basilea, 20-06-1954)",
      "FIFA (inside.fifa.com 'The Walter, weather, miracle men in numbers'; página del torneo Suiza 1954); "
      "Al Jazeera 'World Cup 1954: West Germany, Hungary and the Miracle of Berne' (26-10-2022); 11v11.com",
-     "pendiente 2026-12-06"),
+     "verificado 2026-12-06 (8-3 el 20-06-1954, final el 04-07-1954)"),
     ("Final, Berna (Wankdorf), 04-07-1954 (dos semanas después): Hungría 2-0 en los primeros ocho minutos "
      "(Puskás 6', Czibor 8'); Alemania empata (Morlock 10', Rahn 18'); Rahn marca el 3-2 en el minuto 84",
      "DFB Datencenter (dfb.de/en/data-center/fifa-world-cup/1954-in-switzerland/final/germany-hungary-136877); "
      "FIFA.com 'El milagro de Berna' (inside.fifa.com/es/news/milagro-berna-1194258); 11v11.com (Germany v Hungary, "
      "04 July 1954)",
-     "pendiente 2026-12-06"),
+     "verificado 2026-12-06 (8-3 el 20-06-1954, final el 04-07-1954)"),
     ("Alemania Occidental, campeona del mundo por primera vez; en Alemania se conoce como 'el milagro de Berna'",
      "FIFA.com (misma pieza); Al Jazeera (misma pieza); swissinfo.ch 'The miracle of Bern'",
-     "pendiente 2026-12-06"),
+     "verificado 2026-12-06 (8-3 el 20-06-1954, final el 04-07-1954)"),
 ]
