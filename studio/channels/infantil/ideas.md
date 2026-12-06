@@ -16,4 +16,7 @@ Un concepto sencillo por vídeo, con pregunta y respuesta y animalitos.
 | 10 | El color naranja: zanahoria, calabaza y naranja | colores (uno nuevo) | guion (0009-naranja) |
 | 11 | Contamos hasta 5 con estrellas o manzanas | números 1-5 | idea |
 | 12 | El color verde: hoja, rana y manzana verde | colores (uno nuevo) | idea |
+| 13 | Grande y pequeño: oso, gato y conejo grande o pequeño; brazos arriba y bolita | tamaño (opuestos) | guion (0010-grande-pequeno) |
+| 14 | Nos lavamos las manos: agua, jabón, frotar y secar | hábitos (higiene) | idea |
+| 15 | ¿Dónde vive cada animal? Casita, charca y madriguera | animales | idea |
 | — | Las ranas beben por la piel (0001-ranas) | dato científico | **archivado**: es para niños mayores |
