@@ -16,8 +16,8 @@
 
 ## Entregas diarias
 - Dos tandas, 3 vídeos cada una (uno por canal): **8:00** y **17:00** hora de Madrid.
-- Tareas programadas que disparan en ESTA sesión: `trig_01MGnUD6SWjgi3Mcnk9triEn` (arranca 7:23) y
-  `trig_01UJ9RQWvtD8f4aydzh9TfQD` (arranca 16:23). Siguen `studio/RUTINA_DIARIA.md`.
+- Tareas programadas que disparan en ESTA sesión: `trig_01MGnUD6SWjgi3Mcnk9triEn` (arranca 6:53) y
+  `trig_01UJ9RQWvtD8f4aydzh9TfQD` (arranca 15:53). Siguen `studio/RUTINA_DIARIA.md`.
 - Cada entrega: los 3 vídeos + por vídeo título, descripción para copiar, etiquetas y si es "contenido para niños".
 - Calendario en `studio/CALENDARIO.md`; estado en `studio/ESTADO.md`; ideas en `channels/*/ideas.md`.
 

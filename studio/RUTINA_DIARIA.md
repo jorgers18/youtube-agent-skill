@@ -1,4 +1,4 @@
-# Rutina diaria (dos tareas programadas: tanda de las 8:00, arranca 7:23; tanda de las 17:00, arranca 16:23; hora de Madrid)
+# Rutina diaria (dos tareas programadas: tanda de las 8:00, arranca 6:53; tanda de las 17:00, arranca 15:53; hora de Madrid)
 
 Objetivo: tener para la hora de la tanda (8:00 o 17:00, Madrid) sus 3 vídeos (uno por canal) y mandárselos al dueño. Nunca publicar.
 
