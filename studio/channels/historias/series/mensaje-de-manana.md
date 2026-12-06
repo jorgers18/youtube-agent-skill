@@ -1,0 +1,49 @@
+# Mensaje de mañana — ficha de la serie
+
+Serie 1 del canal · 7 capítulos · empezada el 6/12/2026 · estado: **capítulo 1 escrito (preview), pendiente de visto bueno**.
+
+## Premisa
+A las 3:03 de la madrugada, Lucía (17 años) recibe un mensaje enviado desde su propio número… con fecha de mañana.
+Los mensajes la llevan al faro abandonado de Punta Gris, donde descubre que su pueblo "olvida" a una persona cada diez
+años, y que ella tuvo un hermano pequeño del que nadie, ni ella misma, se acuerda.
+
+## Personajes
+- **Lucía** (17): protagonista, valiente pero desconfiada. Pelo largo castaño, sudadera morada. Vive con sus padres.
+- **Dani** (17): su mejor amigo, friki de la radio y la electrónica. Pelo rizado, gafas, sudadera verde.
+- **Marcos**: hermano pequeño de Lucía, "olvidado" hace diez años (tenía cinco). Nadie lo recuerda.
+- **La madre (Elena)**: sabe más de lo que dice.
+- **La Lucía del futuro**: la que envía los mensajes desde el faro (se revela en el cap. 4).
+- Lugar: pueblo costero ficticio de **Punta Gris** (no existe; nada de lugares ni personas reales).
+
+## Reglas del misterio (para que todo encaje)
+- Los mensajes siempre llegan a las **3:03** desde el número de Lucía, con fecha del día siguiente.
+- El faro de Punta Gris lleva diez años apagado. Cuando está apagado, el pueblo "olvida".
+- Quien llama **tres veces** a la puerta en el cap. 1 es Marcos intentando volver; el mensaje le dice que no abra porque
+  aún no puede volver (el faro está apagado). Esto no se revela hasta el cap. 7.
+- Nada de violencia: la amenaza es el olvido, no una persona que hace daño.
+
+## Mapa de capítulos (cliffhanger de cada uno)
+1. **El mensaje** — 3:03, mensaje de su propio número con fecha de mañana: "No abras la puerta cuando llamen tres
+   veces". Llaman tres veces; no abre. Cliffhanger: nuevo mensaje, **"Ya está dentro."**
+2. **El sobre** — Lo que "está dentro" es un sobre empapado en el pasillo: una llave antigua y una foto de Lucía de niña
+   ante un faro que no recuerda. Cliffhanger: en la foto, de su mano, va **un niño al que no conoce**.
+3. **El faro** — Lucía y Dani entran en el faro de Punta Gris con la llave. Dentro, decenas de móviles viejos, todos
+   parados en las 3:03. Cliffhanger: **uno empieza a sonar y en la pantalla pone su número.**
+4. **La voz** — Contesta y oye su propia voz, más mayor: "Tienes hasta el amanecer para encontrar a Marcos".
+   Cliffhanger: **Lucía no tiene hermanos… o eso creía.**
+5. **El hueco** — En el desván, dibujos firmados "Marcos" y fotos familiares con un hueco recortado. Sus padres dicen no
+   saber nada. Cliffhanger: Lucía ve a su madre escribir a escondidas: **"Ha empezado a recordar."**
+6. **El olvido** — La madre confiesa lo que sabe: cada diez años, con el faro apagado, Punta Gris olvida a alguien.
+   Hace diez años fue Marcos. Cliffhanger: **el nombre de Dani empieza a borrarse de los contactos de Lucía.**
+7. **La luz** (final) — A las 3:03 Lucía enciende el faro con la llave; vuelven los recuerdos y Dani se salva. Llaman
+   tres veces a la puerta de casa: esta vez abre. Es **Marcos**. Lucía entiende que el mensaje del cap. 1 se lo envió
+   ella misma para que no abriera antes de tiempo, y lo envía para cerrar el bucle. Final cerrado. (Guiño: el faro
+   parpadea una vez más a las 3:03.)
+
+## Qué se ha revelado ya
+- Cap. 1: mensajes a las 3:03 desde su propio número con fecha de mañana; "no abras cuando llamen tres veces"; llamaron
+  tres veces y no abrió; "Ya está dentro". (Aún no se sabe qué o quién está dentro.)
+
+## Arte
+- Lucía: `person()` + pelo largo dibujado detrás (`lucia()` en el `video.py` del cap. 1); reutilizarla igual.
+- Móvil con burbuja de mensaje "Yo" y hora 3:03 (`phone()` en el cap. 1). Paleta nocturna: azules, morados, rosa del canal.
