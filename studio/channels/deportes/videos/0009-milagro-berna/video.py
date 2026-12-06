@@ -77,7 +77,7 @@ def s1(t, a, W, D):  # Hungarian player scores again and again on "golea"; Germa
                   hands=((-170, -100), (170, -100)) if t >= tg else None,
                   tilt=6 * math.sin(t * 20) if t >= tg else 0, **GERP)
     if t >= tg:
-        out += score_card(540, 760, 0.8, f"{n}-3" if n < 8 else "8-3", "#e63946")
+        out += score_card(540, 930, 0.8, f"{n}-3" if n < 8 else "8-3", "#e63946")
     return out
 
 
@@ -106,7 +106,7 @@ def s3(t, a, W, D):  # Germany equalises on "empata"; Rahn shoots on "Ran"/"tres
     shot = t >= tr
     k = ease((t - tr) / 0.5) if shot else 0
     bx, by = 380 + 520 * k, 1560 - 340 * math.sin(k * math.pi / 2)
-    out = goal + score_card(540, 520, 0.75, score, "#ffd60a")
+    out = goal + score_card(540, 860, 0.75, score, "#ffd60a")
     out += player(240, 1300 + 6 * math.sin(t * 6), 0.85, face="joy" if shot else "smile",
                   mouth=a if a > 0.05 else None, tilt=10 if shot and t < tr + 0.5 else 0,
                   legs=None, **RAHN)
