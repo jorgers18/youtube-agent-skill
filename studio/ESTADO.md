@@ -40,5 +40,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - **6/12** pilotos entregados: curiosidades/0001-pulpo-tres-corazones, historias/0001-mensaje-de-manana-cap1 (serie "Mensaje de mañana", 7 capítulos). Pendientes del visto bueno.
 
+- **6/12 17:00** entregado (4 canales): deportes/0010-jeque-kuwait, gta6/0010-cartel-calzoncillos, curiosidades/0002-venus-dia-ano, historias/0002 cap 2.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6

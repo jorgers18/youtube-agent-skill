@@ -21,7 +21,8 @@ con al menos 2 días (4 tandas) planificados por delante. Nunca repetir tema ent
 
 | Fecha | Tanda | Deportes | GTA 6 | Curiosidades | Historias | Estado |
 |-------|-------|----------|-------|--------------|-----------|--------|
-| 2026-12-06 | 17:00 | 0010 (idea nueva) | 0010 (Easter egg o viral) | 0002 (nueva) | 0002 mensaje-de-manana cap 2 | planificado |
+| 2026-12-06 | 17:00 | 0010-jeque-kuwait | 0010-cartel-calzoncillos | 0002-venus-dia-ano | 0002 mensaje-de-manana cap 2 | entregado |
 | 2026-12-07 | 8:00 | 0011 (idea nueva) | 0011 (Easter egg o viral) | 0003 (nueva) | 0003 cap 3 | planificado |
 | 2026-12-07 | 17:00 | 0012 (idea nueva) | 0012 (Easter egg o viral) | 0004 (nueva) | 0004 cap 4 | planificado |
 | 2026-12-08 | 8:00 | 0013 (idea nueva) | 0013 (Easter egg o viral) | 0005 (nueva) | 0005 cap 5 | planificado |
+| 2026-12-08 | 17:00 | 0014 (idea nueva) | 0014 (Easter egg o viral) | 0006 (nueva) | 0006 cap 6 | planificado |

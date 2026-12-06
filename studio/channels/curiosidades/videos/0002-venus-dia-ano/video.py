@@ -190,7 +190,7 @@ def s4(t, a, W, D):  # en la superficie: el Sol asoma por la derecha (OESTE); fl
     out = sun(900, 1560 - 380 * rise, 0.75, t, face=True)
     out += '<path d="M0 1560 L150 1470 L300 1530 L470 1430 L640 1520 L820 1450 L1080 1540 V1920 H0Z" fill="#8c4a1c"/>'
     out += person(330, 1640, 0.5, face="shock" if t >= to else "smile", shirt="#e5e5e5", mouth=a if a > 0.05 and t < to else None,
-                  hands="up" if t >= to else None)
+                  hands=((-160, -130), (160, -130)) if t >= to else None)
     if t >= tr:
         out += arrow_arc(540, 1050, 150, 330, 30, "#ff006e", 14, rev=True)
         out += f'<g transform="translate(540,1050) rotate({-60 * (t - tr):.0f})"><circle r="40" fill="#f4b942" stroke="#8a5a00" stroke-width="6"/></g>'
