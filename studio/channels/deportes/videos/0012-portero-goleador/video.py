@@ -156,15 +156,15 @@ facts = [
      "Gazeta Esportiva 'Primeiro gol de falta de Rogério Ceni completa 25 anos' (gazetaesportiva.com/fotos/fotos-destaque/"
      "primeiro-gol-de-falta-de-rogerio-ceni-completa-25-anos/); Guinness World Records 'Most goals scored by a goalkeeper "
      "(career)' (desde el 15-02-1997); Wikipedia 'List of goals scored by Rogério Ceni' (solo punto de partida)",
-     "pendiente 2026-12-07"),
+     "verificado 2026-12-07"),
     ("Marcó goles hasta 2015, todos con el São Paulo, de falta y de penalti; más de cien en total (131 según el club, "
      "129 según Guinness/IFFHS: por eso en voz solo 'más de cien')",
      "Guinness World Records 'Most goals scored by a goalkeeper (career)' (129, del 15-02-1997 al 26-08-2015); "
      "futdados.com 'Raio-X de todos os gols de Rogério Ceni' (131: 69 de penalti, 61 de falta, 1 en juego); "
      "CONMEBOL 'Farewell Rogério Ceni' (131)",
-     "pendiente 2026-12-07"),
+     "verificado 2026-12-07"),
     ("Es el portero con más goles de la historia, récord reconocido por Guinness (2014)",
      "Guinness World Records (misma ficha); Placar 'Os recordes do Rogério Ceni que são impensáveis'; "
      "These Football Times (13-10-2016)",
-     "pendiente 2026-12-07"),
+     "verificado 2026-12-07"),
 ]
