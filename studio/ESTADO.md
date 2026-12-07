@@ -42,5 +42,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - **6/12 17:00** entregado (4 canales): deportes/0010-jeque-kuwait, gta6/0010-cartel-calzoncillos, curiosidades/0002-venus-dia-ano, historias/0002 cap 2.
 
+- **7/12 8:00** entregado: deportes/0011-149-a-cero, gta6/0011-phil-trailer2, curiosidades/0003-bebe-300-huesos, historias/0003 cap 3.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
