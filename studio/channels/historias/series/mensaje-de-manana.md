@@ -1,6 +1,6 @@
 # Mensaje de mañana — ficha de la serie
 
-Serie 1 del canal · 7 capítulos · empezada el 6/12/2026 · estado: **capítulos 1 y 2 escritos (preview), pendientes de visto bueno**.
+Serie 1 del canal · 7 capítulos · empezada el 6/12/2026 · estado: **capítulos 1, 2 y 3 escritos (preview), pendientes de visto bueno**.
 
 ## Premisa
 A las 3:03 de la madrugada, Lucía (17 años) recibe un mensaje enviado desde su propio número… con fecha de mañana.
@@ -47,6 +47,11 @@ años, y que ella tuvo un hermano pequeño del que nadie, ni ella misma, se acue
   llave antigua oxidada y una foto doblada por la mitad, con "Punta Gris" escrito abajo: Lucía de niña ante un faro
   rojo y blanco que no recuerda. Al desdoblarla, de su mano va un niño al que no ha visto nunca. (Aún NO se dice que se
   llama Marcos ni que es su hermano; tampoco quién dejó el sobre.)
+- Cap. 3: Lucía se lo cuenta a Dani (mejor amigo, primera aparición) en el paseo marítimo y él propone ir al faro de
+  Punta Gris. El faro lleva diez años apagado; la llave del sobre abre su puerta de hierro a la primera. Dentro (escalera
+  de caracol, estanterías) hay decenas de móviles viejos de teclas cubiertos de polvo; Dani enciende varios y todos
+  marcan las 3:03. Uno empieza a sonar: llamada entrante de "Yo", el número de Lucía. (Aún NO contesta ni se oye la voz;
+  no se explica de dónde salen los móviles.)
 
 ## Arte
 - Lucía: `person()` + pelo largo dibujado detrás (`lucia()` en el `video.py` del cap. 1); reutilizarla igual.
@@ -54,4 +59,9 @@ años, y que ella tuvo un hermano pequeño del que nadie, ni ella misma, se acue
   pantalón `#264653` (`MARCOS` en el cap. 2). Reutilizar este aspecto en caps. 5 y 7.
 - Faro de Punta Gris: blanco con franjas rojas, linterna dorada (`lighthouse()` en el cap. 2). El cap. 2 importa
   `lucia()`, `phone()`, `rain()` y fondos del `video.py` del cap. 1 (no renombrar esa carpeta).
+- Dani (cap. 3): `dani()` en el `video.py` del cap. 3 = `person()` piel `tan`, pelo rizado `#2b1d14`, sudadera verde
+  `#52b788`, pantalón `#1d3557`, gafas de montura (dibujadas en `dani()`, NO `glasses=True`, que salen como gafas de sol).
+- Cap. 3 añade `old_phone()` (móvil de teclas, pantalla 3:03 o llamada de "Yo"), `big_caller()`, `flashlight()`,
+  `door()` y fondos `bg_promenade`, `bg_lighthouse_base`, `bg_lighthouse_inside`, `bg_silence`. Importa los caps. 1 y 2
+  por ruta (no renombrar esas carpetas). Para el cap. 4, reutilizar `big_caller()` como arranque.
 - Móvil con burbuja de mensaje "Yo" y hora 3:03 (`phone()` en el cap. 1). Paleta nocturna: azules, morados, rosa del canal.
