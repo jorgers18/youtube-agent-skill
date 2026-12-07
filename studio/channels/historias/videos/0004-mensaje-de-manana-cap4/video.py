@@ -197,12 +197,12 @@ def s1(t, a, W, D):  # she answers: phone to the ear; static and sea waves on "m
     return "".join(o)
 
 
-def s2(t, a, W, D):  # "una voz": the waveform wakes up; the ghostly older Lucía appears on "mayor"
-    tv, tp, tm = wt(W, "voz", D * 0.1), wt(W, "propia", D * 0.35), wt(W, "mayor", D * 0.65)
+def s2(t, a, W, D):  # "una voz": the waveform wakes up; the ghostly older Lucía fades in on "propia"
+    tv, tp = wt(W, "voz", D * 0.1), wt(W, "propia", D * 0.45)
     amp = ease((t - tv) / 0.4) if t >= tv else 0
-    fk = ease((t - tm) / 0.8) if t >= tm else 0
-    o = [waveform(540, 520, t, amp=amp, width=880)]
-    o.append(lucia(290, 1580, 0.6, face="shock" if t >= tp else "sad", hands=((-140, 160), (150, 40))))
+    fk = ease((t - tp) / 0.8) if t >= tp else 0
+    o = [waveform(540, 760, t, amp=amp, width=880)]
+    o.append(lucia(290, 1580, 0.6, face="shock" if t >= tv else "sad", hands=((-140, 160), (150, 40))))
     if fk:
         o.append(future_lucia(790, 1580, 0.6, k=fk, t=t, face="sad", flip=True, hands=((-140, 160), (150, 160))))
     else:
@@ -217,7 +217,7 @@ def s3(t, a, W, D):  # "Soy tú" pops; the dark lighthouse; a date chip flips to
     if t >= tf:
         for k in range(4):
             ph = ((t - tf) * 0.8 + k / 4) % 1
-            o.append(f'<circle cx="540" cy="1060" r="{60 + 420 * ph:.0f}" fill="none" stroke="{CYAN}" stroke-width="8" opacity="{0.5 * (1 - ph):.2f}"/>')
+            o.append(f'<circle cx="540" cy="1100" r="{60 + 420 * ph:.0f}" fill="none" stroke="{CYAN}" stroke-width="8" opacity="{0.5 * (1 - ph):.2f}"/>')
     if t >= ty:
         o.append(text_pop("«SOY TÚ»", 540, 620, ease((t - ty) / 0.4), size=130, fill=CYAN))
     if t >= tm:
@@ -250,8 +250,8 @@ def s5(t, a, W, D):  # cliffhanger: Lucía holds the photo; the boy glows; red p
     tn, tc = wt(W, "no", D * 0.2), wt(W, "creía", D * 0.8)
     glow = (0.6 + 0.4 * math.sin(t * 6)) if t >= tc else 0.0
     k = ease((t - tn) / 0.8) if t >= tn else 0
-    o = [photo(560, 960, 0.85 + 0.12 * k, dev=1.0, unfold=1.0, rot=4, reveal_glow=glow),
-         lucia(540, 1880, 0.55, face="sad" if t < tc else "shock", hands=((-160, -40), (160, -40)))]
+    o = [photo(560, 930, 0.8 + 0.1 * k, dev=1.0, unfold=1.0, rot=4, reveal_glow=glow),
+         lucia(540, 1660, 0.55, face="sad" if t < tc else "shock", hands=((-160, -40), (160, -40)))]
     if t >= tc:
         o.append(f'<rect width="1080" height="1920" fill="{RED}" opacity="{max(0, 0.35 - (t - tc) * 0.8):.2f}"/>')
         o.append(text_pop("¿HERMANO?", 540, 430, ease((t - tc) / 0.4), size=120, fill=PINK))
@@ -271,8 +271,8 @@ SCENES = [
     dict(bg=c3.bg_silence(), fn=s0, h="En el capítulo anterior...", sub="Llamada de: YO"),
     dict(bg=bg_interference(), fn=s1, h="Lucía contesta", sub="...solo se oye el mar"),
     dict(bg=bg_mirror(), fn=s2, h="Su propia voz", sub="...pero más mayor"),
-    dict(bg=bg_lantern_tomorrow(), fn=s3, h="«Soy tú»"),
-    dict(bg=bg_dawn_sea(), fn=s4, h="Hasta el amanecer"),
+    dict(bg=bg_lantern_tomorrow(), fn=s3, h="Desde este mismo faro"),
+    dict(bg=bg_dawn_sea(), fn=s4, h="Una cuenta atrás"),
     dict(bg=c2.bg_photo_red(), fn=s5, h="Lucía no tiene hermanos...", sub="...¿o sí?"),
     dict(bg=bg_cliff_predawn(), fn=s6, h="Mensaje de mañana", sub="Capítulo 5, muy pronto"),
 ]
