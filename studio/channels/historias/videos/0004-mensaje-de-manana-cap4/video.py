@@ -85,7 +85,6 @@ def future_lucia(x, y, s=1.0, k=1.0, t=0.0, **kw):
     return (f'<g opacity="{0.55 * k * flick:.2f}">'
             f'<ellipse cx="{x}" cy="{y - 150 * s:.0f}" rx="{330 * s:.0f}" ry="{520 * s:.0f}" fill="{CYAN}" opacity=".18"/>'
             + lucia(x, y, s, shirt="#3c096c", pants="#14142b", **kw) + streak
-            + f'<rect x="{x - 260 * s:.0f}" y="{y - 420 * s:.0f}" width="{520 * s:.0f}" height="{880 * s:.0f}" fill="{CYAN}" opacity=".12"/>'
             '</g>')
 
 
@@ -219,11 +218,11 @@ def s3(t, a, W, D):  # "Soy tú" pops; the dark lighthouse; a date chip flips to
             ph = ((t - tf) * 0.8 + k / 4) % 1
             o.append(f'<circle cx="540" cy="1100" r="{60 + 420 * ph:.0f}" fill="none" stroke="{CYAN}" stroke-width="8" opacity="{0.5 * (1 - ph):.2f}"/>')
     if t >= ty:
-        o.append(text_pop("«SOY TÚ»", 540, 620, ease((t - ty) / 0.4), size=130, fill=CYAN))
+        o.append(text_pop("«SOY TÚ»", 540, 730, ease((t - ty) / 0.4), size=130, fill=CYAN))
     if t >= tm:
         k = ease((t - tm) / 0.4)
         on = math.sin(t * 9) > -0.3
-        o.append(f'<g transform="translate(540,820) scale({0.6 + 0.4 * k:.2f})" opacity="{k:.2f}">'
+        o.append(f'<g transform="translate(540,900) scale({0.6 + 0.4 * k:.2f})" opacity="{k:.2f}">'
                  f'<rect x="-230" y="-55" width="460" height="90" rx="45" fill="{RED}" opacity="{0.95 if on else 0.4}"/>'
                  f'<text x="0" y="12" {FONT} font-size="50" fill="#fff" text-anchor="middle">DESDE MAÑANA</text></g>')
     return "".join(o)
