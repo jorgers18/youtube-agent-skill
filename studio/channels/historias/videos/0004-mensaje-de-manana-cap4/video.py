@@ -85,7 +85,7 @@ def future_lucia(x, y, s=1.0, k=1.0, t=0.0, **kw):
     return (f'<g opacity="{0.55 * k * flick:.2f}">'
             f'<ellipse cx="{x}" cy="{y - 150 * s:.0f}" rx="{330 * s:.0f}" ry="{520 * s:.0f}" fill="{CYAN}" opacity=".18"/>'
             + lucia(x, y, s, shirt="#3c096c", pants="#14142b", **kw) + streak
-            '</g>')
+            + '</g>')
 
 
 def ear_phone(x, y, s=1.0, t=0.0):

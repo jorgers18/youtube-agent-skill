@@ -68,7 +68,7 @@ def stamp(x, y, k, txt, col="#e63946", w=720):
 def s0(t, a, W, D):  # "+100" board slams in on "cien"; keeper juggles; shock face on "posible"
     tc, tp = wa(W, ["cien", "100"], D * 0.35), wa(W, ["posible"], D * 0.75)
     k = ease((t - tc) / 0.3) if t >= tc else 0
-    out = board(540, 800, "+100 GOLES", 0.3 + 0.7 * k) if t >= tc else ""
+    out = (board(540, 800, "+100", 0.3 + 0.7 * k) + f'<text x="540" y="950" {FONT} font-size="52" fill="#fff" opacity="{k:.2f}">GOLES</text>') if t >= tc else ""
     shock = t >= tp
     out += player(540, 1300 + 8 * math.sin(t * 6), 1.0, face="shock" if shock else "smile",
                   mouth=None if shock else (a if a > 0.05 else None),
@@ -89,11 +89,11 @@ def s1(t, a, W, D):  # keeper walks in, waves on "Ceni", sets the ball down on "
 
 def s2(t, a, W, D):  # free kick: on "gol" the ball flies into the top corner; keeper celebrates
     tg = wa(W, ["gol"], D * 0.1)
-    out = goal(540, 900, 1.0)
+    out = goal(540, 1000, 1.0)
     if t < tg:
         bx, by, r = 540, 1720, 60
     else:
-        k = ease((t - tg) / 0.6); bx, by, r = 540 + 170 * k, 1720 - 1020 * k + 200 * math.sin(k * math.pi), 60 - 25 * k
+        k = ease((t - tg) / 0.6); bx, by, r = 540 + 170 * k, 1720 - 1020 * k + 100 * k + 200 * math.sin(k * math.pi), 60 - 25 * k
     out += ball_svg(bx, by, r, rot=t * 400)
     cel = t >= tg + 0.5
     ph = math.sin(t * 9)
@@ -133,7 +133,7 @@ def s5(t, a, W, D):  # CTA: bouncing, squashing ball
 SCENES = [
     dict(bg=bg_stadium(seed=5), fn=s0, h="Un portero goleador", sub="¿CÓMO ES POSIBLE?"),
     dict(bg=bg_stadium(seed=17), fn=s1, big="1997", h="Rogério Ceni", sub="Portero del São Paulo"),
-    dict(bg=bg_pitch(), fn=s2, h="¡Gol de falta!", sub="El primero de muchos (1997-2015)"),
+    dict(bg=bg_pitch(), fn=s2, h="¡Gol de falta!", sub="Y no paró hasta 2015"),
     dict(bg=bg_stadium(seed=29), fn=s3, h="Faltas y penaltis", sub="Todos con el São Paulo"),
     dict(bg=bg_trophyroom(), fn=s4, h="Ningún portero marcó más", sub="Récord Guinness"),
     dict(bg=bg_stadium(seed=33), fn=s5, h="¿A que no lo sabías?", sub="Sígueme: una curiosidad cada día"),

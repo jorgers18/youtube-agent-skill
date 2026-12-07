@@ -1,6 +1,6 @@
 # Mensaje de mañana — ficha de la serie
 
-Serie 1 del canal · 7 capítulos · empezada el 6/12/2026 · estado: **capítulos 1, 2 y 3 escritos (preview), pendientes de visto bueno**.
+Serie 1 del canal · 7 capítulos · empezada el 6/12/2026 · estado: **capítulos 1 a 4 escritos (preview), pendientes de visto bueno**.
 
 ## Premisa
 A las 3:03 de la madrugada, Lucía (17 años) recibe un mensaje enviado desde su propio número… con fecha de mañana.
@@ -52,6 +52,12 @@ años, y que ella tuvo un hermano pequeño del que nadie, ni ella misma, se acue
   de caracol, estanterías) hay decenas de móviles viejos de teclas cubiertos de polvo; Dani enciende varios y todos
   marcan las 3:03. Uno empieza a sonar: llamada entrante de "Yo", el número de Lucía. (Aún NO contesta ni se oye la voz;
   no se explica de dónde salen los móviles.)
+- Cap. 4: Lucía contesta; primero interferencias y el mar, luego su propia voz, más mayor y cansada (Dani está a su lado).
+  La voz dice: "Soy tú. Te llamo desde este mismo faro... pero desde mañana. Tienes hasta el amanecer para encontrar a
+  Marcos. A tu hermano." La llamada se corta (pantalla "LLAMADA FINALIZADA", 3:03). Cierre: Lucía no tiene hermanos... o
+  eso creía (mira la foto del niño). Ya se sabe: los mensajes y la llamada son de la Lucía del futuro, el niño se llama
+  Marcos y sería su hermano; el plazo es el amanecer. (Aún NO se explica qué pasa al amanecer, ni el olvido del pueblo,
+  ni por qué nadie recuerda a Marcos, ni el papel de la madre.)
 
 ## Arte
 - Lucía: `person()` + pelo largo dibujado detrás (`lucia()` en el `video.py` del cap. 1); reutilizarla igual.
@@ -64,4 +70,7 @@ años, y que ella tuvo un hermano pequeño del que nadie, ni ella misma, se acue
 - Cap. 3 añade `old_phone()` (móvil de teclas, pantalla 3:03 o llamada de "Yo"), `big_caller()`, `flashlight()`,
   `door()` y fondos `bg_promenade`, `bg_lighthouse_base`, `bg_lighthouse_inside`, `bg_silence`. Importa los caps. 1 y 2
   por ruta (no renombrar esas carpetas). Para el cap. 4, reutilizar `big_caller()` como arranque.
+- Cap. 4 añade `future_lucia()` (Lucía del futuro: mismo diseño, sudadera `#3c096c`, mechón claro, translúcida con
+  halo cian), `waveform()` (voz), `static()`, `sun_rising()` (plazo del amanecer), `call_ended()` y fondos
+  `bg_interference`, `bg_mirror`, `bg_lantern_tomorrow`, `bg_dawn_sea`, `bg_cliff_predawn`. Importa caps. 1-3 por ruta.
 - Móvil con burbuja de mensaje "Yo" y hora 3:03 (`phone()` en el cap. 1). Paleta nocturna: azules, morados, rosa del canal.
