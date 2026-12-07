@@ -44,5 +44,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - **7/12 8:00** entregado: deportes/0011-149-a-cero, gta6/0011-phil-trailer2, curiosidades/0003-bebe-300-huesos, historias/0003 cap 3.
 
+- **7/12 17:00** entregado: deportes/0012-portero-goleador, gta6/0012-leonida-man, curiosidades/0004-ketchup-medicina, historias/0004 cap 4.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
