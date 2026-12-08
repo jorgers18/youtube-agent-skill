@@ -48,5 +48,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - 8/12 8:00: entregados deportes 0013-leicester-5000, gta6 0013-red-dead-billetes, curiosidades 0005-cleopatra-luna-piramides, historias cap 5.
 
+- 8/12 17:00: entregados deportes 0014-gol-de-nayim, gta6 0014-telefonos-trailer, curiosidades 0006-wombat-caca-cubos, historias cap 6.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6

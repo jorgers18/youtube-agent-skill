@@ -25,6 +25,6 @@ con al menos 2 días (4 tandas) planificados por delante. Nunca repetir tema ent
 | 2026-12-07 | 8:00 | 0011-149-a-cero | 0011-phil-trailer2 | 0003-bebe-300-huesos | 0003 cap 3 | entregado |
 | 2026-12-07 | 17:00 | 0012-portero-goleador | 0012-leonida-man | 0004-ketchup-medicina | 0004 cap 4 | entregado |
 | 2026-12-08 | 8:00 | 0013-leicester-5000 | 0013-red-dead-billetes | 0005-cleopatra-luna-piramides | 0005 cap 5 | entregado |
-| 2026-12-08 | 17:00 | 0014 (idea nueva) | 0014 (Easter egg o viral) | 0006 (nueva) | 0006 cap 6 | planificado |
+| 2026-12-08 | 17:00 | 0014-gol-de-nayim | 0014-telefonos-trailer | 0006-wombat-caca-cubos | 0006 cap 6 | entregado |
 | 2026-12-09 | 8:00 | 0015 (idea nueva) | 0015 (Easter egg o viral) | 0007 (nueva) | 0007 cap 7 (final de la serie) | planificado |
 | 2026-12-09 | 17:00 | 0016 (idea nueva) | 0016 (Easter egg o viral) | 0008 (nueva) | 0008 serie nueva, cap 1 | planificado |
