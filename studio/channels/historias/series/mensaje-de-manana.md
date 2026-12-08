@@ -1,6 +1,6 @@
 # Mensaje de mañana — ficha de la serie
 
-Serie 1 del canal · 7 capítulos · empezada el 6/12/2026 · estado: **capítulos 1 a 4 escritos (preview), pendientes de visto bueno**.
+Serie 1 del canal · 7 capítulos · empezada el 6/12/2026 · estado: **capítulos 1 a 5 escritos (preview), pendientes de visto bueno**.
 
 ## Premisa
 A las 3:03 de la madrugada, Lucía (17 años) recibe un mensaje enviado desde su propio número… con fecha de mañana.
@@ -58,6 +58,13 @@ años, y que ella tuvo un hermano pequeño del que nadie, ni ella misma, se acue
   eso creía (mira la foto del niño). Ya se sabe: los mensajes y la llamada son de la Lucía del futuro, el niño se llama
   Marcos y sería su hermano; el plazo es el amanecer. (Aún NO se explica qué pasa al amanecer, ni el olvido del pueblo,
   ni por qué nadie recuerda a Marcos, ni el papel de la madre.)
+- Cap. 5: Lucía vuelve a casa de madrugada y sube al desván (cerrado desde hace años). Tras unas cajas: dibujos de niño
+  a cera (un faro, una casa, dos hermanos de la mano), todos firmados "Marcos". En el álbum familiar, cada foto tiene un
+  hueco recortado del mismo tamaño, siempre junto a Lucía de niña. Despierta a sus padres (primera aparición de Elena y
+  del padre): miran los dibujos y dicen no saber de quién son (la madre, nerviosa). Al volver a su cuarto, Lucía ve a su
+  madre en la cocina a oscuras escribiendo a escondidas a un contacto "Sin nombre": "Ha empezado a recordar." (Aún NO se
+  sabe a quién escribe la madre, quién recortó las fotos, ni se explica el olvido del pueblo: eso es el cap. 6. Dani no
+  sale en este capítulo.)
 
 ## Arte
 - Lucía: `person()` + pelo largo dibujado detrás (`lucia()` en el `video.py` del cap. 1); reutilizarla igual.
@@ -73,4 +80,10 @@ años, y que ella tuvo un hermano pequeño del que nadie, ni ella misma, se acue
 - Cap. 4 añade `future_lucia()` (Lucía del futuro: mismo diseño, sudadera `#3c096c`, mechón claro, translúcida con
   halo cian), `waveform()` (voz), `static()`, `sun_rising()` (plazo del amanecer), `call_ended()` y fondos
   `bg_interference`, `bg_mirror`, `bg_lantern_tomorrow`, `bg_dawn_sea`, `bg_cliff_predawn`. Importa caps. 1-3 por ruta.
+- Cap. 5 añade `madre()` (Elena: rig de Lucía, pelo oscuro `#2b1d14` por los hombros, jersey malva `#6d597a`,
+  pantalón `#3d405b`), `padre()` (pelo corto castaño `#5c4033`, camisa azul `#457b9d`), `drawing()` (dibujo a cera firmado
+  "Marcos": faro / casa / hermanos), `album()` + `album_photo()` (fotos con hueco recortado), `mum_phone()` (móvil de la
+  madre, contacto "Sin nombre", mensaje tecleándose), `ladder()`, `box()` y fondos `bg_attic`, `bg_attic_floor`,
+  `bg_parents_door`, `bg_kitchen_dark`, `bg_house_attic_rain`. Importa caps. 1-4 por ruta. Para el cap. 6, reutilizar
+  `madre()` y `bg_kitchen_dark()`.
 - Móvil con burbuja de mensaje "Yo" y hora 3:03 (`phone()` en el cap. 1). Paleta nocturna: azules, morados, rosa del canal.
