@@ -181,18 +181,18 @@ facts = [
      "Sky Sports 'Premier League 2015/16: How the odds changed as Leicester claimed the title' (03-05-2016); "
      "CBS Sports 'Everything you should know about 5,000-to-1 Premier League champ Leicester'; "
      "FourFourTwo 'On this day in 2016: 5,000-1 outsiders Leicester win Premier League title'",
-     "pendiente (fuentes revisadas 2026-12-08)"),
+     "verificado 2026-12-08"),
     ("En 2014-15 era colista en Navidad y se salvó ganando 7 de sus 9 últimos partidos; terminó 14.º con 41 puntos",
      "Premier League '2014/15 Season Review' (premierleague.com/news/693677); "
      "Sky Sports 'Leicester City Premier League season review 2014/15'; theScore 'Flashback: Leicester City's great escape'",
-     "pendiente (fuentes revisadas 2026-12-08)"),
+     "verificado 2026-12-08"),
     ("Con Claudio Ranieri ganó la Premier 2015-16, su primer título de liga de primera división, con 10 puntos sobre "
      "el Arsenal (81 puntos)",
      "LCFC.com 'In Numbers: The Foxes' First Top-Flight English Title' y 'Leicester's 2015/16 title win in numbers'; "
      "Sky Sports 'Leicester City 2015/16 Premier League season review' (31-05-2016); premierleague.com '2015/16 Season Review'",
-     "pendiente (fuentes revisadas 2026-12-08)"),
+     "verificado 2026-12-08"),
     ("El título se confirmó el 02-05-2016 con el Chelsea 2-2 Tottenham; los jugadores lo vieron en casa de Jamie Vardy",
      "Sports Illustrated '5,000-to-1? Second to none: Leicester City wins Premier League' (02-05-2016); "
      "NPR 'Longshot Leicester City Wins English Premier League Title' (02-05-2016); FourFourTwo (misma pieza)",
-     "pendiente (fuentes revisadas 2026-12-08)"),
+     "verificado 2026-12-08"),
 ]

@@ -265,12 +265,11 @@ def bg_house_attic_rain():
 # ---------------------------------------------------------------- scenes
 def s0(t, a, W, D):  # recap: the future Lucía, the rising sun and MARCOS
     tm = wt(W, "Marcos", D * 0.75)
-    o = [sun_rising(540, 1750, min(1.0, t / D), t)]
-    o.append(f'<rect x="0" y="1750" width="1080" height="170" fill="#0b2545"/>')
-    o.append(future_lucia(540, 1500, 0.65, k=ease(t / 0.8), t=t, face="sad", hands=((-140, 160), (150, 160))))
-    o.append(f'<text x="540" y="700" {FONT} font-size="48" fill="#fff" opacity=".85" text-anchor="middle">HASTA EL AMANECER</text>')
+    o = [sun_rising(540, 1080, min(1.0, t / D), t)]
+    o.append(future_lucia(540, 1700, 0.55, k=ease(t / 0.8), t=t, face="sad", hands=((-140, 160), (150, 160))))
+    o.append(f'<text x="540" y="740" {FONT} font-size="48" fill="#fff" opacity=".85" text-anchor="middle">HASTA EL AMANECER</text>')
     if t >= tm:
-        o.append(text_pop("MARCOS", 540, 860, ease((t - tm) / 0.4), size=160, fill=ORANGE))
+        o.append(text_pop("MARCOS", 540, 930, ease((t - tm) / 0.4), size=160, fill=ORANGE))
     return "".join(o)
 
 
@@ -296,7 +295,7 @@ def s2(t, a, W, D):  # the drawings appear one by one (faro / casa / hermanos); 
             o.append(drawing(x, y, 1.05, rot=r, kind=kind, k=ease((t - ts) / 0.4), sign_glow=sg))
     o.append(box(880, 1650, 260, 200) + box(150, 1700, 220, 160, "#8b5e34"))
     if t >= tm:
-        o.append(text_pop("MARCOS", 540, 1640, ease((t - tm) / 0.4), size=130, fill=ORANGE))
+        o.append(text_pop("MARCOS", 540, 1820, ease((t - tm) / 0.4), size=130, fill=ORANGE))
     return "".join(o)
 
 
@@ -318,7 +317,7 @@ def s4(t, a, W, D):  # the parents in the doorway look at the drawing and shake 
     if t >= tn:  # a tiny nervous drop on the mother
         o.append(f'<path d="M790 1500 q14 24 0 34 q-14 -10 0 -34 Z" fill="{CYAN}" opacity="{ease((t - tn) / 0.4):.2f}"/>')
     o.append(lucia(160, 1820, 0.5, face="sad", hands=((-120, 160), (170, -60))))
-    o.append(drawing(270, 1370, 0.42, rot=-10, kind="hermanos"))
+    o.append(drawing(255, 1730, 0.42, rot=-10, kind="hermanos"))
     if t >= tn:
         o.append(text_pop("«NO SABEMOS NADA»", 540, 820, ease((t - tn) / 0.4), size=80, fill="#fff"))
     return "".join(o)
@@ -349,7 +348,7 @@ def s6(t, a, W, D):  # CTA: the house in the rain; the attic window glows; "CONT
 
 SCENES = [
     dict(bg=c4.bg_dawn_sea(), fn=s0, h="En el capítulo anterior...", sub="Encuentra a Marcos"),
-    dict(bg=bg_attic(), fn=s1, h="El desván", sub="...nadie subía desde hacía años"),
+    dict(bg=bg_attic(), fn=s1, h="El desván", sub="...cerrado desde hace años"),
     dict(bg=bg_attic_floor(), fn=s2, h="Dibujos de niño"),
     dict(bg=c2.bg_photo_red(), fn=s3, h="El álbum familiar", sub="Siempre falta alguien"),
     dict(bg=bg_parents_door(), fn=s4, h="Sus padres no saben nada...", sub="...¿o sí?"),
