@@ -135,7 +135,7 @@ def s2(t, a, W, D):  # zoom on two invented bills -> "PRESIDENTES INVENTADOS" + 
     cards = "".join(f'<g transform="translate({300 + i * 240},{1430 - 30 * c * (i % 2)}) rotate({(i - 1) * 9}) scale({c:.2f})">'
                     f'<rect x="-90" y="-130" width="180" height="260" rx="14" fill="#f4e1b5" stroke="#7f5539" stroke-width="8"/>'
                     + portrait(0, -20, 50, ink="#7f5539") + '</g>' for i in range(3))
-    return (bill(540, 520, 1.25 * k1, rot=-4, label="UÁCSMAN"[:0] + "WAXMAN", value="1")
+    return (bill(540, 520, 1.25 * k1, rot=-4, label="WAXMAN", value="1")
             + bill(540, 960, 1.25 * k2, rot=3, label="HARDIN", value="5")
             + badge(540, 1210, c, "CROMOS DE RED DEAD 2", fs=50, fill=SAND, rot=-3)
             + cards
