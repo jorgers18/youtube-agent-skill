@@ -1,6 +1,6 @@
 # Mensaje de mañana — ficha de la serie
 
-Serie 1 del canal · 7 capítulos · empezada el 6/12/2026 · estado: **capítulos 1 a 5 escritos (preview), pendientes de visto bueno**.
+Serie 1 del canal · 7 capítulos · empezada el 6/12/2026 · estado: **capítulos 1 a 6 escritos (preview), pendientes de visto bueno**.
 
 ## Premisa
 A las 3:03 de la madrugada, Lucía (17 años) recibe un mensaje enviado desde su propio número… con fecha de mañana.
@@ -65,6 +65,18 @@ años, y que ella tuvo un hermano pequeño del que nadie, ni ella misma, se acue
   madre en la cocina a oscuras escribiendo a escondidas a un contacto "Sin nombre": "Ha empezado a recordar." (Aún NO se
   sabe a quién escribe la madre, quién recortó las fotos, ni se explica el olvido del pueblo: eso es el cap. 6. Dani no
   sale en este capítulo.)
+- Cap. 6: Lucía entra en la cocina y le quita el móvil a su madre. El contacto "Sin nombre" es el PROPIO número de
+  Elena: cientos de notas que se escribe a sí misma ("Se llamaba Marcos", "Tenía cinco años", "Camiseta naranja", "Le
+  daba miedo el mar", "No lo olvides"...). "Me escribo para no olvidar", confiesa (eco de los mensajes de Lucía desde su
+  propio número). Revela la regla: cada diez años, mientras el faro está apagado, Punta Gris olvida a alguien. Hace
+  diez años (2016) fue Marcos (la línea temporal insinúa que en 2006 hubo otro olvidado, sin nombre), y esta noche, al
+  amanecer, se cumplen otros diez (2026). Lucía busca a Dani en sus contactos para avisarle y su nombre se está
+  borrando letra a letra (Dani parpadea). Ya está claro: el "Sin nombre" del cap. 5 es la propia madre; quién recortó
+  las fotos queda implícito (el olvido / la madre no lo sabe) — no hace falta resolverlo. (Para el cap. 7: Lucía tiene
+  la llave del faro; el plazo es el amanecer; encender el faro a las 3:03 salva a Dani y devuelve a Marcos.)
+  Ojo continuidad horaria: en el cap. 6 los móviles marcan 5:14 y 5:31 (madrugada); el cap. 7 debe resolver lo de las
+  3:03 (p. ej., la luz se enciende con el "3:03" de los móviles del faro, o el final ocurre a las 3:03 del día siguiente
+  del mensaje: "mañana").
 
 ## Arte
 - Lucía: `person()` + pelo largo dibujado detrás (`lucia()` en el `video.py` del cap. 1); reutilizarla igual.
@@ -86,4 +98,8 @@ años, y que ella tuvo un hermano pequeño del que nadie, ni ella misma, se acue
   madre, contacto "Sin nombre", mensaje tecleándose), `ladder()`, `box()` y fondos `bg_attic`, `bg_attic_floor`,
   `bg_parents_door`, `bg_kitchen_dark`, `bg_house_attic_rain`. Importa caps. 1-4 por ruta. Para el cap. 6, reutilizar
   `madre()` y `bg_kitchen_dark()`.
+- Cap. 6 añade `self_chat()` (móvil de Elena con notas a sí misma; `reveal` cambia "Sin nombre" por "Elena (tú)" +
+  chip "SU PROPIO NÚMERO"), `contacts_phone()` (contactos de Lucía: Abuela, Dani, Mamá, Papá, Yo; `erase` borra "Dani"
+  letra a letra), `marcos_ghost()`, `silhouette()` (olvidado con "?"), `town()` y fondos `bg_kitchen_lamp`,
+  `bg_punta_gris` (pueblo nocturno con el faro apagado), `bg_timeline` (2006 · 2016 · 2026). Importa caps. 1-5 por ruta.
 - Móvil con burbuja de mensaje "Yo" y hora 3:03 (`phone()` en el cap. 1). Paleta nocturna: azules, morados, rosa del canal.
