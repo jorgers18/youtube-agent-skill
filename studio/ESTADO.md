@@ -46,5 +46,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - **7/12 17:00** entregado: deportes/0012-portero-goleador, gta6/0012-leonida-man, curiosidades/0004-ketchup-medicina, historias/0004 cap 4.
 
+- 8/12 8:00: entregados deportes 0013-leicester-5000, gta6 0013-red-dead-billetes, curiosidades 0005-cleopatra-luna-piramides, historias cap 5.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
