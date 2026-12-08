@@ -101,7 +101,7 @@ def s1(t, a, W, D):  # scoreboard lights 1-1 on "uno"; two players face off belo
     tu = wa(W, ["uno", "1"], D * 0.8)
     show = t >= tu
     out = bg_scoreboard("ZARAGOZA", "ARSENAL", "1" if show else "–", "1" if show else "–", "#1d4fa8", "#d62828",
-                        "Final de la Recopa · París")
+                        "10 de mayo · París")
     out += f'<rect width="1080" height="1920" fill="#fff" opacity="{max(0, 0.35 - (t - tu) * 1.5) if show else 0:.2f}"/>'
     out += player(300, 1500 + 6 * math.sin(t * 6), 0.55, face="smile", mouth=m(a), **NAYIM, **ZAR)
     out += player(780, 1500 + 6 * math.sin(t * 6 + 1), 0.55, flip=True, face="shock" if show else "smile", **ARSP)
@@ -143,7 +143,7 @@ def s3(t, a, W, D):  # ball drops into the net on "voló"; trophy + Nayim celebr
     out += ball_svg(bx, by, 48, rot=t * 300)
     if t >= tr:
         kt = ease((t - tr) / 0.35)
-        out += trophy(830, 1690, 0.2 + 0.55 * kt, label="1995")
+        out += trophy(840, 1700, 0.25 + 0.6 * kt, label="1995")
     cel = t >= tr
     ph = math.sin(t * 9)
     out += player(250, 1460 - (abs(math.sin(t * 5)) * 80 if cel else 0), 0.6, pose="celebrate" if cel else "stand",
@@ -200,19 +200,19 @@ facts = [
      "UEFA.com '1994/95: Nayim's bolt from the blue sinks Arsenal'; Wikipedia '1995 UEFA Cup Winners' Cup final' "
      "(punto de partida); Vavel ES '20 aniversario de la Recopa: el gol de Nayim' (08-05-2015); "
      "UEFA.com '1993/94: Arsenal frustrate Parma's double hopes'",
-     "pendiente"),
+     "verificado"),
     ("Empate 1-1 al final del tiempo reglamentario (Hartson empató para el Arsenal) y se fue a la prórroga",
      "UEFA.com '1994/95: Nayim's bolt from the blue sinks Arsenal'; Libertad Digital 'Zaragoza-Arsenal 1995: la "
      "noche mágica de un equipo de ensueño' (08-05-2020)",
-     "pendiente"),
+     "verificado"),
     ("En el último minuto de la prórroga Nayim vio adelantado a Seaman y le marcó por encima desde unos 40 metros, "
      "cerca de la banda derecha (fuentes: 40 m UEFA; 40-45 yardas otras)",
      "UEFA.com (misma pieza: 'astonishing lob from the right-hand touchline', 'some 40 metres'); FourFourTwo 'The "
      "Greatest Goal I Ever Saw... Nayim from the halfway line, 1995'; Vavel ES (minuto 119); UEFA.com 'Nayim was "
      "looking at Seaman the whole night'",
-     "pendiente"),
+     "verificado"),
     ("Nayim había jugado antes en el Tottenham Hotspur, el gran rival del Arsenal (derbi del norte de Londres)",
      "UEFA.com ('a former Tottenham Hotspur FC player'); The National (23-01-2026) 'Nayim on that goal v Arsenal'; "
      "FourFourTwo (misma pieza)",
-     "pendiente"),
+     "verificado"),
 ]
