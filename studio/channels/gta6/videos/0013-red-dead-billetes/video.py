@@ -61,7 +61,7 @@ def bill(x, y, s, rot=0.0, label="", value="1"):
     """Our own generic banknote (green, invented design)."""
     if s <= 0:
         return ""
-    lab = f'<text y="150" {FONT} font-size="44" text-anchor="middle" fill="#1b4332">{label}</text>' if label else ""
+    lab = f'<text y="125" {FONT} font-size="40" text-anchor="middle" fill="#1b4332">{label}</text>' if label else ""
     return (f'<g transform="translate({x},{y}) rotate({rot:.1f}) scale({s:.2f})">'
             f'<rect x="-300" y="-140" width="600" height="280" rx="18" fill="#b7e4c7" stroke="#1b4332" stroke-width="10"/>'
             f'<rect x="-270" y="-110" width="540" height="220" rx="10" fill="none" stroke="#2d6a4f" stroke-width="5"/>'
@@ -103,11 +103,11 @@ def cactus(x, y, s):
 
 def s0(t, a, W, D):  # hook: neon street, hosts, "¿OTRO JUEGO?" badge and a western hat dropping in
     k = ease((t - wt(W, "guiños", D * 0.4)) / 0.5)
-    hat = (f'<g transform="translate(540,{820 - 300 * (1 - k):.0f}) scale({1.4 * k:.2f}) rotate({8 * math.sin(t * 3):.1f})">'
+    hat = (f'<g transform="translate(540,{1060 - 300 * (1 - k):.0f}) scale({1.4 * k:.2f}) rotate({8 * math.sin(t * 3):.1f})">'
            f'<ellipse cy="40" rx="260" ry="50" fill="#7f5539"/><path d="M-140 40 Q-150 -150 0 -130 Q150 -150 140 40 Z" fill="#9c6644"/>'
            f'<rect x="-140" y="-10" width="280" height="30" fill="#3d2b1f"/></g>') if k > 0 else ""
     return (hat
-            + badge(540, 520, ease((t - wt(W, "otro", D * 0.75)) / 0.3), "¿OTRO JUEGO?", fill=RED, ink="#fff", rot=-6)
+            + badge(540, 1380, ease((t - wt(W, "otro", D * 0.75)) / 0.3), "¿OTRO JUEGO?", fill=RED, ink="#fff", rot=-6)
             + person(250, 1720, 0.42, face="shock" if k > 0.5 else "smile", mouth=a if a > 0.05 else None, **GUY)
             + person(830, 1720, 0.42, flip=True, face="smile", **GIRL))
 
@@ -132,14 +132,14 @@ def s2(t, a, W, D):  # zoom on two invented bills -> "PRESIDENTES INVENTADOS" + 
     k1 = ease(t / 0.4)
     k2 = ease((t - wt(W, "járdin", D * 0.25)) / 0.4)
     c = ease((t - wt(W, "cromos", D * 0.7)) / 0.4)
-    cards = "".join(f'<g transform="translate({300 + i * 240},{1430 - 30 * c * (i % 2)}) rotate({(i - 1) * 9}) scale({c:.2f})">'
+    cards = "".join(f'<g transform="translate({300 + i * 240},{1640 - 30 * c * (i % 2)}) rotate({(i - 1) * 9}) scale({c:.2f})">'
                     f'<rect x="-90" y="-130" width="180" height="260" rx="14" fill="#f4e1b5" stroke="#7f5539" stroke-width="8"/>'
                     + portrait(0, -20, 50, ink="#7f5539") + '</g>' for i in range(3))
-    return (bill(540, 520, 1.25 * k1, rot=-4, label="WAXMAN", value="1")
-            + bill(540, 960, 1.25 * k2, rot=3, label="HARDIN", value="5")
-            + badge(540, 1210, c, "CROMOS DE RED DEAD 2", fs=50, fill=SAND, rot=-3)
+    return (bill(540, 760, 1.15 * k1, rot=-4, label="WAXMAN", value="1")
+            + bill(540, 1150, 1.15 * k2, rot=3, label="HARDIN", value="5")
+            + badge(540, 1400, c, "CROMOS DE RED DEAD 2", fs=50, fill=SAND, rot=-3)
             + cards
-            + person(900, 1820, 0.28, flip=True, face="shock", mouth=a if a > 0.05 else None, **GIRL))
+            + person(960, 1840, 0.24, flip=True, face="shock", mouth=a if a > 0.05 else None, **GIRL))
 
 
 def s3(t, a, W, D):  # shop door: sticker pops, then the old-west "SE BUSCA" poster slides in beside it
@@ -150,7 +150,7 @@ def s3(t, a, W, D):  # shop door: sticker pops, then the old-west "SE BUSCA" pos
             + door(330, 1000, 0.8 * k, sticker=st)
             + wanted(1180 - 400 * w, 900, 0.85, rot=5)
             + (f'<text x="590" y="900" {FONT} font-size="120" text-anchor="middle" fill="{GOLD}" opacity="{w:.2f}">=?</text>' if w > 0 else "")
-            + badge(540, 360, st, "PRIMER TRÁILER", fill=CYAN, fs=58, rot=-4)
+            + badge(540, 1620, st, "PRIMER TRÁILER", fill=CYAN, fs=58, rot=-4)
             + person(860, 1830, 0.28, flip=True, face="joy" if w > 0.5 else "smile", mouth=a if a > 0.05 else None, **GUY))
 
 
