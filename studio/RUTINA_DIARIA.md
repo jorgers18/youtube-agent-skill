@@ -1,6 +1,6 @@
-# Rutina diaria (dos tareas programadas: tanda de las 8:00, arranca 6:53; tanda de las 17:00, arranca 15:53; hora de Madrid)
+# Rutina diaria (desde el 9/12/2026: UNA tanda al día, arranca 13:53 y se entrega a las 15:00, hora de Madrid)
 
-Objetivo: tener para la hora de la tanda (8:00 o 17:00, Madrid) sus 3 vídeos (uno por canal) y mandárselos al dueño. Nunca publicar.
+Objetivo: tener a las 15:00 (Madrid) los 4 vídeos del día (uno por canal activo) y mandárselos al dueño. Nunca publicar.
 
 1. **Preparar**: las tareas se ejecutan en la sesión principal del estudio (desde el 3/12/2026), que ya tiene acceso de
    escritura al repositorio y el entorno instalado en `STUDIO_HOME`. Rama `claude/youtube-agent-skill-plugin-wkqwx6` actualizada; `bash studio/setup.sh` (STUDIO_HOME por

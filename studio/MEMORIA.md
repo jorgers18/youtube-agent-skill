@@ -15,9 +15,9 @@
 - Fútbol: CTA "¿A que no lo sabías? Sígueme…" (Kokoro dice mal "¿Lo sabías?").
 
 ## Entregas diarias
-- Dos tandas, 3 vídeos cada una (uno por canal): **8:00** y **17:00** hora de Madrid.
-- Tareas programadas que disparan en ESTA sesión: `trig_01MGnUD6SWjgi3Mcnk9triEn` (arranca 6:53) y
-  `trig_01UJ9RQWvtD8f4aydzh9TfQD` (arranca 15:53). Siguen `studio/RUTINA_DIARIA.md`.
+- **Desde el 9/12/2026: UNA sola tanda al día** (la antigua de las 17:00), entregada a las **15:00** hora de Madrid, 4 vídeos (uno por canal activo).
+- Tarea programada que dispara en ESTA sesión: `trig_01UJ9RQWvtD8f4aydzh9TfQD` (arranca 13:53). La de las 8:00 (`trig_01MGnUD6SWjgi3Mcnk9triEn`) está DESACTIVADA. Siguen `studio/RUTINA_DIARIA.md`.
+- Entregas: `zips/entregas/AAAA-MM-DD_15h_<Canal>.mp4`.
 - Cada entrega: los 3 vídeos + por vídeo título, descripción para copiar, etiquetas y si es "contenido para niños".
 - Calendario en `studio/CALENDARIO.md`; estado en `studio/ESTADO.md`; ideas en `channels/*/ideas.md`.
 
