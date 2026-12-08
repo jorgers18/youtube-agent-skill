@@ -25,10 +25,11 @@ graves y presencia; ver `fx` en `channel.json`). Decisión del dueño, 30/11/202
   "Vice City" la voz dice "cara" y "Bisse City" (piloto 0001, 30/11/2026). En pantalla y en `META`, bien escritas.
 - Apunta a 25-35 s: con 6 frases cortas el piloto se quedó en 19,8 s; usa frases de 60-90 caracteres.
 
-## Tema actual (orden del dueño, 5/12/2026)
-**Los siguientes vídeos son sobre Easter eggs de GTA 6** (secretos, guiños y referencias escondidas en los tráileres, la web oficial o el juego) **o sobre temas con potencial viral** (lo que más se comenta esa semana, mirar con `/yt-viral`). El productor elige cada día lo que más pueda enganchar.
-- Chip `EASTER EGG` o `VIRAL` según el tema. Cada uno con **dos fuentes de prensa seria** que lo muestren; decir en voz quién lo descubrió ("los fans encontraron…") si no lo confirma Rockstar.
-- Nada de filtraciones, dataminado de builds robadas ni rumores presentados como hechos.
+## Tema actual (orden del dueño, 8/12/2026)
+**Easter eggs DENTRO DEL JUEGO, nada de tráileres.** Secretos, guiños, referencias escondidas, lugares ocultos, misterios y detalles curiosos que los jugadores encuentran en GTA 6. Ya no se hacen vídeos sobre tráileres (ni teléfonos, ni carteles, ni fotogramas de tráiler).
+- Chip `EASTER EGG`. Cada uno con **dos fuentes de prensa seria** que lo muestren; decir en voz quién lo descubrió ("los jugadores encontraron…") si no lo confirma Rockstar.
+- Antes de escribir, comprobar en prensa que el juego ya ha salido y que el Easter egg sale en el juego publicado. Si no se puede confirmar, avisar en el informe en vez de inventar.
+- Nada de filtraciones, dataminado de builds robadas ni rumores presentados como hechos. Sin spoilers fuertes del final de la historia.
 - Arte propio: recrear el guiño con dibujos genéricos, nunca capturas.
 
 ## Reglas
