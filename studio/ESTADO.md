@@ -50,5 +50,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - 8/12 17:00: entregados deportes 0014-gol-de-nayim, gta6 0014-telefonos-trailer, curiosidades 0006-wombat-caca-cubos, historias cap 6.
 
+- 9/12 15:00: entregados deportes 0015-cuello-roto, gta6 0015-portal-vice-city, curiosidades 0007-rayo-mas-caliente-que-sol, historias cap 7 (final de "Mensaje de mañana").
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
