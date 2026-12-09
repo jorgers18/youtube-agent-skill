@@ -200,11 +200,11 @@ def s3(t, a, W, D):  # memories back: Dani's name rewrites itself, the photo hol
     if t >= td:
         o.append(f'<g opacity="{ease((t - td) / 0.6):.2f}">' + c3.dani(270, 1790, 0.36, face="joy",
                                                                         hands=((-140, -60), (150, 160))) + '</g>')
-    for i, (px, py, r) in enumerate(((790, 560, -4), (800, 960, 3), (780, 1360, -2))):
+    for i, (px, py, r) in enumerate(((790, 660, -4), (800, 1040, 3), (780, 1420, -2))):
         fk = max(0.0, min(1.0, fill * 3 - i))
         o.append(filled_photo(px, py, 1.05, rot=r, fill=fk, scene=i, glow=fk * (0.5 + 0.5 * math.sin(t * 5))))
     if fill >= 1:
-        o.append(text_pop("MARCOS", 790, 1720, ease((t - th - 1.2) / 0.4), size=96, fill=ORANGE))
+        o.append(text_pop("MARCOS", 760, 1760, ease((t - th - 1.2) / 0.4), size=96, fill=ORANGE))
     return "".join(o)
 
 
@@ -221,7 +221,7 @@ def s4(t, a, W, D):  # next night, 3:03: three knocks; she opens; warm light; it
         k = ease((t - tm) / 0.5)
         o.append(f'<g opacity="{k:.2f}">' + person(540, 1500, 0.42, face="joy", hands=((-150, 120), (150, -60)), **MARCOS)
                  + '</g>')
-        o.append(text_pop("ERA MARCOS", 540, 1760, k, size=96, fill=ORANGE))
+        o.append(text_pop("ERA MARCOS", 540, 1250, k, size=96, fill=ORANGE))
     o.append(lucia(170, 1800, 0.5, face="joy" if t >= tm else "shock", hands=((-120, 160), (170, -60))))
     return "".join(o)
 

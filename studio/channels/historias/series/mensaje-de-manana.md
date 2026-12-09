@@ -1,6 +1,6 @@
 # Mensaje de mañana — ficha de la serie
 
-Serie 1 del canal · 7 capítulos · empezada el 6/12/2026 · estado: **capítulos 1 a 6 escritos (preview), pendientes de visto bueno**.
+Serie 1 del canal · 7 capítulos · empezada el 6/12/2026 · estado: **COMPLETA: capítulos 1 a 7 escritos (preview), pendientes de visto bueno**.
 
 ## Premisa
 A las 3:03 de la madrugada, Lucía (17 años) recibe un mensaje enviado desde su propio número… con fecha de mañana.
@@ -78,6 +78,18 @@ años, y que ella tuvo un hermano pequeño del que nadie, ni ella misma, se acue
   3:03 (p. ej., la luz se enciende con el "3:03" de los móviles del faro, o el final ocurre a las 3:03 del día siguiente
   del mensaje: "mañana").
 
+- Cap. 7 (FINAL, «La luz»): Lucía corre sola al faro. Resuelve las horas: fuera amanece (su móvil marca 5:4x), pero
+  DENTRO del faro todos los móviles siguen en las 3:03, la hora en que se apagó hace diez años: el faro vive parado en
+  esa hora, así que lo enciende "a las 3:03". En la linterna gira la vieja llave en una cerradura de latón y el faro se
+  enciende. Vuelven los recuerdos: "Dani" se reescribe en sus contactos (Dani se salva) y los huecos recortados de las
+  fotos se llenan con Marcos (camiseta naranja). A la noche siguiente (el "mañana" del primer mensaje), a las 3:03,
+  llaman tres veces: esta vez abre y es Marcos (vuelve con el aspecto de niño de cinco años). Lucía entiende el bucle y
+  escribe a su propio número "No abras la puerta cuando llamen tres veces" (llega "ayer", la noche del cap. 1).
+  Último gancho (abierto a propósito, NO resuelto): en el álbum queda un hueco sin llenar en una foto de 2006 ante el
+  faro (un adulto recortado: el olvidado de 2006). Guiño: el faro parpadea una vez. CTA: "Fin… ¡Sígueme: mañana empieza
+  una historia nueva!". Sin explicar: la llamada de la Lucía del futuro (cap. 4) ni el sobre (cap. 2) — se asume que
+  también los envió ella; posible spin-off sobre el olvidado de 2006.
+
 ## Arte
 - Lucía: `person()` + pelo largo dibujado detrás (`lucia()` en el `video.py` del cap. 1); reutilizarla igual.
 - Marcos de niño (cap. 2, en la foto): `person()` pelo rizado castaño `#6b4226`, camiseta naranja `#f4a261`,
@@ -103,3 +115,7 @@ años, y que ella tuvo un hermano pequeño del que nadie, ni ella misma, se acue
   letra a letra), `marcos_ghost()`, `silhouette()` (olvidado con "?"), `town()` y fondos `bg_kitchen_lamp`,
   `bg_punta_gris` (pueblo nocturno con el faro apagado), `bg_timeline` (2006 · 2016 · 2026). Importa caps. 1-5 por ruta.
 - Móvil con burbuja de mensaje "Yo" y hora 3:03 (`phone()` en el cap. 1). Paleta nocturna: azules, morados, rosa del canal.
+- Cap. 7 añade `clock_chip()` (FUERA 5:4x / DENTRO 3:03), `lock()` (cerradura de la linterna), `filled_photo()` (foto
+  del cap. 5 con el hueco llenándose de Marcos), `photo_2006()` (foto amarillenta con adulto recortado), `front_door()`
+  (puerta del pasillo del cap. 1 abriéndose a luz cálida), `sent_chip()` y fondos `bg_lantern_room`, `bg_lit_night`.
+  Importa caps. 1-6 por ruta.
