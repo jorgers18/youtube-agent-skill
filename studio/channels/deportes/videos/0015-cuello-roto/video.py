@@ -200,19 +200,19 @@ facts = [
     ("Final de la FA Cup 1956: 05-05-1956, Wembley, Manchester City 3-1 Birmingham City",
      "Wikipedia '1956 FA Cup final' (punto de partida); mancity.com 'FA Cup legends: Bert Trautmann' (2013); "
      "History UK 'This day in history 05 May: Bert Trautmann breaks neck during FA Cup Final'",
-     "pendiente"),
+     "verificado"),
     ("Bert Trautmann, portero alemán del City, chocó con Peter Murphy (rodilla contra el cuello) a falta de 16-17 "
      "minutos (min. 73 o 75 según la fuente) y quedó inconsciente",
      "Flashscore 'FA Cup Flashback: the incredible story of Trautmann's broken neck'; Irish Times 'Manchester City "
      "goalkeeping icon Bert Trautmann dies' (2013); RNZ 'Death of FA Cup hero who played with broken neck' (20-07-2013)",
-     "pendiente"),
+     "verificado"),
     ("No se permitían sustituciones, así que siguió jugando hasta el final y el City ganó",
      "Flashscore (misma pieza); NBC Sports 'The life of Bert Trautmann: broken neck, prisoner of war, Man City legend'; "
      "SBS/AAP 'FA Cup hero Trautmann dies aged 89'",
-     "pendiente"),
+     "verificado"),
     ("Días después (tres, según varias fuentes) una radiografía mostró el cuello roto (vértebras desplazadas, una "
      "partida en dos)",
      "Flashscore (misma pieza); History UK (misma pieza); Medium/What a Howler 'When Bert Trautmann won the FA Cup "
      "with a broken neck'",
-     "pendiente"),
+     "verificado"),
 ]
