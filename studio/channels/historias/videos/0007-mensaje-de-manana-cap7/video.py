@@ -164,16 +164,16 @@ def s0(t, a, W, D):  # recap: Dani's contact almost gone, the sun climbing
 def s1(t, a, W, D):  # inside the lighthouse: shelves of old phones; outside clock ticks, inside stays 3:03
     tf, tt = wt(W, "Fuera", D * 0.25), wt(W, "tres", D * 0.6)
     o = []
-    for i, y in enumerate((1060, 1320, 1580)):
+    for i, y in enumerate((1060, 1320, 1580)):  # chapter 3 shelves
         for c in range(8):
             o.append(old_phone(140 + c * 115, y - 135, 0.55, lit=t >= tt, dust=True, rot=(c * 7 + i * 3) % 5 - 2))
-    o.append(lucia(200, 1900, 0.42, face="shock" if t >= tt else "sad", hands=((-120, 160), (170, -20))))
+    o.append(lucia(200, 1800, 0.42, face="shock" if t >= tt else "sad", hands=((-120, 160), (170, -20))))
     o.append(flashlight(330, 1640, 0.6, ang=-35))
     if t >= tf:
         mins = 40 + min(9, int((t - tf) * 3))
-        o.append(clock_chip(290, 470, "FUERA", f"5:{mins}", ORANGE, ease((t - tf) / 0.4), 0.95))
+        o.append(clock_chip(290, 700, "FUERA", f"5:{mins}", ORANGE, ease((t - tf) / 0.4), 0.95))
     if t >= tt:
-        o.append(clock_chip(790, 470, "DENTRO", "3:03", CYAN, ease((t - tt) / 0.4), 0.95))
+        o.append(clock_chip(790, 700, "DENTRO", "3:03", CYAN, ease((t - tt) / 0.4), 0.95))
     return "".join(o)
 
 
@@ -183,12 +183,12 @@ def s2(t, a, W, D):  # the key turns in the lantern lock; on "encenderse" a whit
         turn = ease((t - tg) / 0.8) if t >= tg else 0
         return (lock(540, 1150, 1.1, glow=turn) + key(560 + 380 * (1 - min(1, t / 0.8)), 1120, 0.9, rot=90 * turn,
                                                        glint=turn)
-                + lucia(860, 1900, 0.4, face="sad", flip=True, hands=((-120, 160), (170, -30))))
+                + lucia(860, 1800, 0.4, face="sad", flip=True, hands=((-120, 160), (170, -30))))
     k = ease((t - te) / 0.5)
     o = [f'<rect width="1080" height="1920" fill="#10002b" opacity="{0.6 * k:.2f}"/>',
          lighthouse(540, 1600, 1.5, beam=k, lit=True),
          f'<rect width="1080" height="1920" fill="#fff" opacity="{max(0, 0.9 - (t - te) * 1.5):.2f}"/>']
-    o.append(text_pop("LA LUZ", 540, 420, k, size=130, fill=GOLD))
+    o.append(text_pop("LA LUZ", 540, 640, k, size=130, fill=GOLD))
     return "".join(o)
 
 
@@ -198,7 +198,7 @@ def s3(t, a, W, D):  # memories back: Dani's name rewrites itself, the photo hol
     fill = min(1.0, (t - th) / 1.2) if t >= th else 0.0
     o = [contacts_phone(270, 760, 0.72, erase=back, t=t, glitch=0.0)]
     if t >= td:
-        o.append(f'<g opacity="{ease((t - td) / 0.6):.2f}">' + c3.dani(270, 1880, 0.36, face="joy",
+        o.append(f'<g opacity="{ease((t - td) / 0.6):.2f}">' + c3.dani(270, 1790, 0.36, face="joy",
                                                                         hands=((-140, -60), (150, 160))) + '</g>')
     for i, (px, py, r) in enumerate(((790, 560, -4), (800, 960, 3), (780, 1360, -2))):
         fk = max(0.0, min(1.0, fill * 3 - i))
@@ -210,7 +210,7 @@ def s3(t, a, W, D):  # memories back: Dani's name rewrites itself, the photo hol
 
 def s4(t, a, W, D):  # next night, 3:03: three knocks; she opens; warm light; it's Marcos
     tl, tab, tm = wt(W, "llamaron", D * 0.3), wt(W, "abrió", D * 0.7), wt(W, "Marcos", D * 0.85)
-    o = [text_pop("3:03", 540, 330, ease(t / 0.4), size=110, fill=CYAN)]
+    o = [text_pop("3:03", 540, 640, ease(t / 0.4), size=110, fill=CYAN)]
     op = min(1.0, (t - tab) / 0.7) if t >= tab else 0.0
     o.append(front_door(op, t))
     if tl <= t < tab:
@@ -222,7 +222,7 @@ def s4(t, a, W, D):  # next night, 3:03: three knocks; she opens; warm light; it
         o.append(f'<g opacity="{k:.2f}">' + person(540, 1500, 0.42, face="joy", hands=((-150, 120), (150, -60)), **MARCOS)
                  + '</g>')
         o.append(text_pop("ERA MARCOS", 540, 1760, k, size=96, fill=ORANGE))
-    o.append(lucia(170, 1920, 0.5, face="joy" if t >= tm else "shock", hands=((-120, 160), (170, -60))))
+    o.append(lucia(170, 1800, 0.5, face="joy" if t >= tm else "shock", hands=((-120, 160), (170, -60))))
     return "".join(o)
 
 
@@ -231,7 +231,7 @@ def s5(t, a, W, D):  # she types the chapter-1 message to her own number and sen
     msg = ("No abras la", "puerta cuando", "llamen tres", "veces.")
     n = 0 if t < tw else min(len(msg), 1 + int((t - tw) / 0.55))
     o = [phone(600, 900, 1.15, msg=msg[:n], date="" if t < te else "Enviado a: Yo · AYER", glow=1.0, t=t, blink=False)]
-    o.append(lucia(200, 1900, 0.45, face="sad", hands=((-120, 160), (170, -60))))
+    o.append(lucia(200, 1800, 0.45, face="sad", hands=((-120, 160), (170, -60))))
     if t >= te:
         o.append(sent_chip(600, 1480, ease((t - te) / 0.35)))
         o.append(text_pop("EL BUCLE SE CIERRA", 540, 1680, ease((t - te) / 0.4), size=72, fill=PINK))
@@ -242,9 +242,9 @@ def s6(t, a, W, D):  # final: lit lighthouse, the 2006 photo with a hole still e
     th, tn = wt(W, "hueco", D * 0.2), wt(W, "Sígueme", D * 0.6)
     lit = not (2.2 < (t % 3.03) < 2.4)  # the lighthouse blinks once every 3.03 s (the wink)
     o = [lighthouse(760, 1200, 1.1, beam=1.0, lit=lit), rain(t, 21, 40, 0.18)]
-    o.append(text_pop("FIN", 540, 360, ease(t / 0.4), size=150, fill=GOLD))
+    o.append(text_pop("FIN", 540, 640, ease(t / 0.4), size=150, fill=GOLD))
     if t >= th:
-        o.append(photo_2006(320, 860, 1.15, rot=-5, mark=0.6 + 0.4 * math.sin(t * 6)))
+        o.append(photo_2006(300, 1000, 1.15, rot=-5, mark=0.6 + 0.4 * math.sin(t * 6)))
     if t >= tn:
         k = ease((t - tn) / 0.4)
         o.append(text_pop("MAÑANA:", 540, 1600, k, size=80, fill="#fff")
