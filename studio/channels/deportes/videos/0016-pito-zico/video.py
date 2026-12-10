@@ -178,11 +178,11 @@ facts = [
     ("Brasil 1-1 Suecia, 03-06-1978, Mundial de Argentina, Mar del Plata (fase de grupos)",
      "DFB Datencenter 'FIFA World Cup 1978 in Argentina, Group 3'; Irish Times 'World Cup moments: Clive Thomas calls "
      "time on Zico and Brazil'; La Capital (Mar del Plata) 'Un gol que llegó décimas de segundo tarde'",
-     "pendiente"),
+     "verificado"),
     ("Con 1-1 y en el descuento, córner para Brasil; el árbitro galés Clive Thomas pitó el final con el balón en el aire",
      "Irish Times (misma pieza); FourFourTwo '10 World Cup scandals that shocked planet football'; La Capital (misma pieza)",
-     "pendiente"),
+     "verificado"),
     ("Zico remató de cabeza a la red después del pitido; el gol fue anulado y el partido acabó 1-1",
      "Irish Times (misma pieza); FourFourTwo (misma pieza); DFB Datencenter (misma pieza)",
-     "pendiente"),
+     "verificado"),
 ]
