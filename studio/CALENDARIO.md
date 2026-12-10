@@ -27,6 +27,7 @@ con al menos 2 días (4 tandas) planificados por delante. Nunca repetir tema ent
 | 2026-12-08 | 8:00 | 0013-leicester-5000 | 0013-red-dead-billetes | 0005-cleopatra-luna-piramides | 0005 cap 5 | entregado |
 | 2026-12-08 | 17:00 | 0014-gol-de-nayim | 0014-telefonos-trailer | 0006-wombat-caca-cubos | 0006 cap 6 | entregado |
 | 2026-12-09 | 15:00 | 0015-cuello-roto | 0015-portal-vice-city | 0007-rayo-mas-caliente-que-sol | 0007 cap 7 (final) | entregado |
-| 2026-12-10 | 15:00 | 0016 (idea nueva) | 0016 (Easter egg del juego) | 0008 (nueva) | 0008 serie nueva, cap 1 | planificado |
+| 2026-12-10 | 15:00 | 0016-pito-zico | 0016-bigfoot-pantano | 0008-platano-baya-fresa-no | 0008 Planta 13 cap 1 | entregado |
+| 2026-12-11 | 15:00 | 0017 (idea nueva) | 0017 (Easter egg del juego) | 0009 (nueva) | 0009 Planta 13 cap 2 | planificado |
 
 > Desde el 9/12/2026: una sola tanda diaria, entregada a las 15:00 (Madrid).

@@ -52,5 +52,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - 9/12 15:00: entregados deportes 0015-cuello-roto, gta6 0015-portal-vice-city, curiosidades 0007-rayo-mas-caliente-que-sol, historias cap 7 (final de "Mensaje de mañana").
 
+- 10/12 15:00: entregados deportes 0016-pito-zico, gta6 0016-bigfoot-pantano, curiosidades 0008-platano-baya-fresa-no, historias "Planta 13" cap 1 (serie nueva).
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
