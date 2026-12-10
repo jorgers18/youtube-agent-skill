@@ -80,14 +80,14 @@ def panel(x, y, s=1.0, show13=0.0, lit13=False, scratch=0.0, glow=0.0):
          '<rect x="-130" y="-450" width="260" height="900" rx="18" fill="#ced4da"/>']
     for i in range(13):
         col, row = i % 2, i // 2
-        o.append(button(-62 + col * 124, 400 - row * 118, i, r=44))
+        o.append(button(-62 + col * 124, 380 - row * 112, i, r=44))
     if show13 > 0:
-        o.append(button(0, -390, 13, r=52, lit=lit13, ghost=show13, glow=glow))
+        o.append(button(62, -292, 13, r=46, lit=lit13, ghost=show13, glow=glow))
     if scratch > 0:
         txt = "NO LO PULSES SOLO"
         n = int(len(txt) * min(1.0, scratch))
-        o.append(f'<text x="0" y="-300" font-family="DejaVu Sans" font-style="italic" font-size="30" fill="#f8f9fa" '
-                 f'stroke="#495057" stroke-width="2" text-anchor="middle" transform="rotate(-6 0 -300)">{txt[:n]}</text>')
+        o.append(f'<text x="0" y="-395" font-family="DejaVu Sans" font-style="italic" font-size="27" fill="#212529" '
+                 f'stroke="#f8f9fa" stroke-width="1" text-anchor="middle" transform="rotate(-5 0 -395)">{txt[:n]}</text>')
     o.append('</g>')
     return "".join(o)
 
@@ -219,28 +219,28 @@ def bg_lobby_bw():
 def s0(t, a, W, D):  # the building: 12 floors... then a 13th grows on top on "trece"
     tt = wt(W, "trece", D * 0.7)
     o = [floor13(ease((t - tt) / 0.6) if t >= tt else 0, t)]
-    o.append(text_pop("12 PLANTAS", 540, 300, ease(t / 0.4), size=96, fill="#fff"))
+    o.append(text_pop("12", 540, 1150, ease(t / 0.4) * (0 if t >= tt else 1), size=260, fill="#fff"))
     if t >= tt:
-        o.append(text_pop("13", 540, 430, ease((t - tt) / 0.4), size=150, fill=RED))
+        o.append(text_pop("13", 540, 1150, ease((t - tt) / 0.4), size=300, fill=RED))
     return "".join(o)
 
 
 def s1(t, a, W, D):  # inside the lift, 00:13; a button 13 fades in above 12
     tb = wt(W, "botón", D * 0.6)
     show = min(1.0, (t - tb) / 0.8) if t >= tb else 0.0
-    o = [clock(540, 420, "00:13", ease(t / 0.4), 0.9),
+    o = [clock(540, 640, "00:13", ease(t / 0.4), 0.9),
          panel(800, 1050, 0.75, show13=show, glow=show)]
-    o.append(hugo(330, 1800, 0.5, face="shock" if t >= tb else "smile", hands=((-150, 140), (160, 150))))
-    o.append(trash_bag(520, 1790, 0.9))
+    o.append(hugo(330, 1420, 0.62, face="shock" if t >= tb else "smile", hands=((-150, 140), (160, 150))))
+    o.append(trash_bag(560, 1720, 1.1))
     return "".join(o)
 
 
 def s2(t, a, W, D):  # close-up of the panel: the scratched warning writes itself
     tr = wt(W, "rayado", D * 0.3)
     sc = (t - tr) / 1.6 if t >= tr else 0.0
-    o = [panel(540, 1000, 1.45, show13=1.0, glow=0.5 + 0.5 * math.sin(t * 4), scratch=sc)]
+    o = [panel(540, 1140, 1.3, show13=1.0, glow=0.5 + 0.5 * math.sin(t * 4), scratch=sc)]
     if sc >= 1:
-        o.append(text_pop("¿SOLO?", 540, 1780, ease((sc - 1) * 2), size=110, fill=RED))
+        o.append(text_pop("¿SOLO?", 540, 1860, ease((sc - 1) * 2), size=90, fill=RED))
     return "".join(o)
 
 
@@ -249,11 +249,11 @@ def s3(t, a, W, D):  # Hugo alone looks around... and presses it
     pressed = t >= tp
     look = math.sin(t * 5) * 12 if tm <= t < tp else 0
     o = [panel(830, 1000, 0.7, show13=1.0, lit13=pressed, glow=1.0 if pressed else 0.4)]
-    o.append(hugo(420, 1800, 0.55, face="shock" if pressed else "sad", tilt=look,
+    o.append(hugo(400, 1400, 0.65, face="shock" if pressed else "sad", tilt=look,
                   hands=((-150, 140), (230, -170) if pressed else (160, 150))))
-    o.append(text_pop("SOLO", 330, 560, ease(t / 0.4), size=120, fill="#fff"))
+    o.append(text_pop("SOLO", 330, 640, ease(t / 0.4), size=120, fill="#fff"))
     if pressed:
-        o.append(text_pop("CLIC", 830, 520, ease((t - tp) / 0.3), size=110, fill=RED))
+        o.append(text_pop("CLIC", 830, 600, ease((t - tp) / 0.3), size=110, fill=RED))
     return "".join(o)
 
 
@@ -266,8 +266,8 @@ def s4(t, a, W, D):  # the indicator climbs past 12: 13... ?? ; lights flicker
     for i in range(6):  # rushing shaft lines
         y = (t * 1600 + i * 330) % 1920
         o.append(f'<rect x="300" y="{y:.0f}" width="480" height="10" fill="#adb5bd" opacity=".35"/>')
-    o.append(indicator(540, 560, txt, 1.3, col=RED if txt in ("13", "??") else AMBER, t=t))
-    o.append(hugo(540, 1800, 0.55, face="shock", hands=((-160, -40), (160, -40))))
+    o.append(indicator(540, 660, txt, 1.3, col=RED if txt in ("13", "??") else AMBER, t=t))
+    o.append(hugo(540, 1420, 0.65, face="shock", hands=((-160, -40), (160, -40))))
     if t >= tl:
         o.append(flicker(t, 0.9))
     return "".join(o)
@@ -278,10 +278,11 @@ def s5(t, a, W, D):  # doors open onto the black-and-white corridor; the grey gi
     op = min(1.0, t / 1.2)
     inner = bw_corridor()
     if t >= tc:
-        inner += irene(540, 1560, 0.42, k=ease((t - tc) / 0.8), face="smile", hands=((-140, 160), (150, 160)))
+        inner += f'<ellipse cx="540" cy="1250" rx="200" ry="260" fill="#fff" opacity="{0.25 * ease((t - tc) / 0.8):.2f}"/>'
+        inner += irene(540, 1300, 0.6, k=ease((t - tc) / 0.8), face="smile", hands=((-140, 160), (150, 160)))
     o = [lift_doors(op, inner)]
-    if t >= tb:
-        o.append(text_pop("BLANCO Y NEGRO", 540, 360, ease((t - tb) / 0.4), size=78, fill="#fff"))
+    if tb <= t < tt:
+        o.append(text_pop("BLANCO Y NEGRO", 540, 1790, ease((t - tb) / 0.4), size=78, fill="#fff"))
     if t >= tt:
         k = ease((t - tt) / 0.4)
         o.append(text_pop("LLEVO 30 AÑOS", 540, 1760, k, size=92, fill=RED)
@@ -291,7 +292,7 @@ def s5(t, a, W, D):  # doors open onto the black-and-white corridor; the grey gi
 
 def s6(t, a, W, D):  # CTA: the building with the 13th floor blinking red, "CONTINUARÁ..."
     k = ease(t / 0.5)
-    return (floor13(1.0, t, blink=True) + text_pop("PLANTA 13", 540, 330, k, size=120, fill=RED)
+    return (floor13(1.0, t, blink=True) + text_pop("PLANTA 13", 540, 1150, k, size=150, fill=RED)
             + text_pop("CONTINUARÁ...", 540, 1700, k, size=96, fill=PINK))
 
 
