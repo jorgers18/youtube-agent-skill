@@ -121,7 +121,7 @@ def s3(t, a, W, D):  # Zico jumps and heads it in on "cabeza"/"mete"; whistle re
     tc, tm, ts = wa(W, ["cabeza"], D * 0.25), wa(W, ["mete"], D * 0.4), wa(W, ["silbato"], D * 0.7)
     out = goal(540, 1120, 0.95)
     jump = -150 * math.sin(math.pi * min(1, max(0, (t - tc + 0.3) / 0.8))) if t >= tc - 0.3 else 0
-    out += player(400, 1450 + jump, 0.7, face="joy" if t >= tm else "smile", mouth=m(a),
+    out += player(400, 1450 + jump, 0.7, face=("shock" if t >= ts else "joy") if t >= tm else "smile", mouth=m(a),
                   hands=((-185, -120), (185, -120)) if t >= tm else None, **ZICO)
     out += player(820, 1470, 0.62, flip=True, face="shock" if t >= tm else "smile", **SUE)
     if t < tm:
