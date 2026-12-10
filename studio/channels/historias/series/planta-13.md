@@ -1,0 +1,36 @@
+# Planta 13 — ficha de la serie
+
+Serie 2 del canal · 7 capítulos · empezada el 10/12/2026 · estado: **capítulo 1 escrito (preview)**.
+
+## Premisa
+El edificio de Hugo tiene doce plantas. Pero a las 00:13, en el ascensor aparece un botón 13 que no existe. Quien lo
+pulsa **solo** sube a una planta fuera del tiempo, en blanco y negro, donde una chica lleva treinta años esperando.
+
+## Personajes
+- **Hugo** (15): protagonista, recién mudado al 7ºA, curioso y algo cabezota. Pelo corto negro, sudadera turquesa, piel morena (`tan`).
+- **Irene** (15 para siempre): desapareció en el ascensor en 1996. Vive en la planta 13, en blanco y negro (dibujada en grises). Pelo largo, cazadora vaquera, coletero rojo (lo único con color).
+- **Vega** (15): vecina del 4ºB, mejor amiga de Hugo en el edificio; obsesionada con los archivos y planos. Pelo rizado, gafas, chaqueta amarilla (aparece en el cap. 3).
+- **Sole** (40 y pico): la portera del edificio. Es la hermana pequeña de Irene; tenía 10 años en 1996. Pañuelo verde.
+- Lugar: **Edificio Alba**, calle del Relojero 13, en la ciudad ficticia de **Valdeniebla** (no existe; nada de lugares ni personas reales).
+
+## Reglas del misterio (para que todo encaje)
+- El botón 13 solo aparece a las **00:13** y solo si en el ascensor hay **una persona sola**.
+- La planta 13 es una copia del edificio parada en la noche del **13 de diciembre de 1996**, en blanco y negro. Allí no pasa el tiempo.
+- Quien sube solo puede volver, pero **deja allí su reflejo** como prenda: no sale en ningún espejo hasta que alguien lo libere.
+- Para sacar a alguien de la planta 13 hay que pulsar el 13 **dos personas a la vez, una a cada lado** (una dentro de la planta, otra en el ascensor de verdad).
+- Nada de violencia: la amenaza es quedarse atrapado fuera del tiempo, no alguien que haga daño.
+
+## Mapa de capítulos (cliffhanger de cada uno)
+1. **El botón 13** — 00:13: Hugo baja la basura y ve un botón 13 nuevo con un aviso rayado: "No lo pulses solo". Está solo y lo pulsa. El ascensor sube más de la cuenta. Las puertas se abren a su pasillo, pero en blanco y negro. Cliffhanger: una chica le dice **"Por fin. Llevo treinta años esperándote."**
+2. **La planta 13** — Irene le enseña la planta: relojes parados en 1996, calendario del 13/12/1996. Le dice que se vaya antes de que las puertas se cierren. Hugo vuelve corriendo al ascensor y baja. Cliffhanger: **en el espejo del ascensor, su reflejo no ha vuelto con él.**
+3. **El reflejo** — Hugo no sale en ningún espejo. Se lo cuenta a Vega, que no le cree hasta que lo ve. La portera Sole lo ve pasar ante el espejo del portal y se queda blanca. Cliffhanger: Sole: **"A mi hermana le pasó lo mismo. En 1996."**
+4. **Irene** — Sole cuenta que Irene desapareció en el ascensor la noche del 13/12/1996; en la reforma de 1997 "quitaron" la planta 13 de los planos. Vega encuentra el plano original en el archivo municipal. Cliffhanger: **en el plano de 1996, el buzón del 13B lleva un nombre: "Hugo".**
+5. **El cuaderno** — Hugo descubre que el 13B era el piso de su abuelo Hugo, que se mudó tras la desaparición (y nunca habló de ello). En una caja del abuelo, el cuaderno de Irene: "Si alguien me encuentra, que no venga solo." Cliffhanger: **a plena luz del día, el botón 13 se enciende solo: algo baja desde la planta 13.**
+6. **Dos a la vez** — El ascensor llega vacío; en el espejo empañado alguien ha escrito "DOS A LA VEZ". Entienden la regla: uno a cada lado. Sole se ofrece a ir con Hugo esa noche. Cliffhanger: a las 00:13 el ascensor pasa de largo ante ellos… **y dentro va Vega, sola, pulsando el 13.**
+7. **La vuelta** (final) — Hugo sube y encuentra a Vega e Irene; desde dentro, Hugo e Irene pulsan el 13 a la vez que Sole lo pulsa en el ascensor real. Vuelven los tres; Hugo recupera su reflejo; Sole abraza a su hermana, que sigue teniendo 15 años. El botón 13 desaparece para siempre. Final cerrado con último gancho: **en el panel aparece un botón "-1" que nunca había estado ahí.**
+
+## Qué se ha revelado ya
+- Cap. 1: el edificio tiene 12 plantas; a las 00:13 aparece un botón 13 con "No lo pulses solo" rayado al lado; Hugo
+  estaba solo y lo pulsó; el ascensor subió más de lo normal y parpadearon las luces; se abrió a un pasillo igual que el
+  suyo pero en blanco y negro; una chica (Irene, aún SIN nombre) dice "Por fin. Llevo treinta años esperándote".
+  (Aún no se sabe quién es, ni lo del reflejo, ni el año 1996.)
