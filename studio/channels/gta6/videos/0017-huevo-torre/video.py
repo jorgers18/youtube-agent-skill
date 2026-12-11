@@ -108,8 +108,8 @@ def s0(t, a, W, D):  # hook: giant egg pops in the neon city
 def s1(t, a, W, D):  # tower + nest at the top
     k = ease((t - wt(W, "torre", D * 0.35)) / 0.5)
     f = ease((t - wt(W, "nido", D * 0.65)) / 0.4)
-    return (tower(700, 520 + 300 * (1 - k), 1500, k=k)
-            + nest(700, 480 + 300 * (1 - k), 0.8 * f, t=t)
+    return (tower(700, 720 + 300 * (1 - k), 1500, k=k)
+            + nest(700, 680 + 300 * (1 - k), 0.8 * f, t=t)
             + badge(700, 1620, f, "NIDO EN LA TORRE", fill=CYAN, fs=52, rot=-3)
             + person(220, 1840, 0.32, face="smile", mouth=a if a > 0.05 else None,
                      hands=((-150, 240), (170, -160)), **GIRL))
@@ -125,7 +125,7 @@ def s2(t, a, W, D):  # climb, grab, throw
             + person(600, 1700 - 980 * c, 0.3, face="joy" if g > 0.5 else "smile", mouth=a if a > 0.05 else None,
                      hands=((-185, -110), (185, -110)), **GUY)
             + egg(ex, ey, 0.6 * g, GOLD, rot=360 * th)
-            + badge(540, 360, th, "¡AL VACÍO!", fill=PINK, ink="#fff", fs=62, rot=3))
+            + badge(540, 1500, th, "¡AL VACÍO!", fill=PINK, ink="#fff", fs=62, rot=3))
 
 
 def s3(t, a, W, D):  # secret cutscene: egg falls onto a car
@@ -136,10 +136,10 @@ def s3(t, a, W, D):  # secret cutscene: egg falls onto a car
     return ('<rect x="0" y="1500" width="1080" height="420" fill="#495057"/>'
             '<path d="M0 1710 H1080" stroke="#fff" stroke-width="10" stroke-dasharray="70 50"/>'
             + car(cx, 1600, 0.9, color=CYAN, wheel_rot=-t * 600)
-            + (egg(cx + 40, 200 + 1250 * f * f, 0.5, GOLD, rot=720 * f) if sp <= 0 else "")
+            + (egg(cx + 40, 520 + 930 * f * f, 0.5, GOLD, rot=720 * f) if sp <= 0 else "")
             + splat(cx + 40, 1460, 1.2 * sp)
-            + badge(540, 400, ease(t / 0.4), "ESCENA SECRETA", fill="#fff", fs=60, rot=-2)
-            + badge(540, 600, sp, "¡PLAF!", fill=GOLD, fs=90, rot=4))
+            + badge(540, 680, ease(t / 0.4), "ESCENA SECRETA", fill="#fff", fs=60, rot=-2)
+            + badge(540, 880, sp, "¡PLAF!", fill=GOLD, fs=90, rot=4))
 
 
 def s4(t, a, W, D):  # Vice City 2002 nod: chocolate egg on a pedestal
@@ -148,10 +148,8 @@ def s4(t, a, W, D):  # Vice City 2002 nod: chocolate egg on a pedestal
     return ('<rect x="340" y="1020" width="400" height="80" fill="#dee2e6" stroke="#111" stroke-width="6"/>'
             '<rect x="400" y="1100" width="280" height="260" fill="#ced4da" stroke="#111" stroke-width="6"/>'
             + egg(540, 860, 2.0 * k, "#6f3b1d", choc=True)
-            + badge(540, 520, k, "GUIÑO A 2002", fill=PINK, ink="#fff", fs=60, rot=-3)
-            + badge(540, 1480, r, "ROCKSTAR NO LO COMENTA", fill="#fff", fs=46, rot=2)
-            + person(860, 1840, 0.32, flip=True, face="smile", mouth=a if a > 0.05 else None,
-                     hands=((-185, -110), (185, -110)), **GIRL))
+            + badge(540, 1500, k, "GUIÑO A 2002", fill=PINK, ink="#fff", fs=60, rot=-3)
+            + badge(540, 1680, r, "ROCKSTAR NO LO COMENTA", fill="#fff", fs=46, rot=2))
 
 
 def s5(t, a, W, D):  # beach CTA
