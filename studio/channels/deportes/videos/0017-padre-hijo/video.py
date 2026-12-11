@@ -83,7 +83,7 @@ def s0(t, a, W, D):  # father and son side by side, separated by a wall that sla
 def s1(t, a, W, D):  # scoreboard Estonia-Iceland; father walks on as starter on "titular"
     tt = wa(W, ["titular"], D * 0.8)
     t34 = wa(W, ["treinta", "34"], D * 0.6)
-    out = bg_scoreboard("ESTONIA", "ISLANDIA", "", "", "#4891d9", "#0048a0", "Amistoso · Tallin")
+    out = bg_scoreboard("ESTONIA", "ISLANDIA", "0", "0", "#4891d9", "#0048a0", "Amistoso · Tallin")
     out += player(540, 1450 + 6 * math.sin(t * 6), 0.66, face="joy" if t >= tt else "smile", mouth=m(a),
                   hands=UP if t >= tt else None, **PADRE)
     if t >= t34:
@@ -110,7 +110,7 @@ def s2(t, a, W, D):  # substitution board lifts on "cambio"; son jogs in on "hij
 def s3(t, a, W, D):  # handshake on the touchline: father out (left), son in (right); stamp on "nunca"
     tn = wa(W, ["nunca"], D * 0.55)
     k = ease(min(1, t / 0.8))
-    out = player(330 - 260 * ease((t - tn) / 1.0) if t >= tn else 330, 1450, 0.62, face="smile", mouth=None,
+    out = player(330 - 200 * ease((t - tn) / 1.0) if t >= tn else 330, 1450, 0.62, face="smile", mouth=None,
                  hands=((-150, 240), (170, 60)), **PADRE)
     out += player(750, 1450, 0.62, flip=True, face="joy", mouth=m(a), hands=((-150, 240), (170, 60)), **HIJO)
     if t < tn:
@@ -162,13 +162,13 @@ facts = [
     ("Amistoso Estonia-Islandia en Tallin, 24-04-1996; Arnór Gudjohnsen (34 años) titular con Islandia",
      "Flashscore/Soccerway 'Flashback: The story of the Gudjohnsen family' (EN y ES); UEFA.com 'Gudjohnsen calls time "
      "on Iceland career'; 11v11 'Iceland youngest players 1996' (solo vía buscador)",
-     "pendiente"),
+     "verificado"),
     ("Su hijo Eiður (17 años) entró en la segunda parte sustituyéndole: mismo partido, nunca juntos en el campo",
      "Flashscore/Soccerway (misma pieza); Guinness World Records 'First father and son to play for their national "
      "football team in the same match' (n.º 477909); The42.ie (solo vía buscador)",
-     "pendiente"),
+     "verificado"),
     ("Iban a jugar juntos en un partido posterior, pero Eiður se lesionó y nunca llegaron a coincidir",
      "Soccerway (misma pieza: 'due to start the following international game together... broke his ankle'); "
      "Newstalk (entrevista a Arnór sobre su hijo, solo vía buscador)",
-     "pendiente"),
+     "verificado"),
 ]

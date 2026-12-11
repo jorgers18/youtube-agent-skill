@@ -138,7 +138,7 @@ def s3(t, a, W, D):  # secret cutscene: egg falls onto a car
             + car(cx, 1600, 0.9, color=CYAN, wheel_rot=-t * 600)
             + (egg(cx + 40, 520 + 930 * f * f, 0.5, GOLD, rot=720 * f) if sp <= 0 else "")
             + splat(cx + 40, 1460, 1.2 * sp)
-            + badge(540, 680, ease(t / 0.4), "ESCENA SECRETA", fill="#fff", fs=60, rot=-2)
+            + badge(540, 680, ease(t / 0.4), "EL HUEVO CAE...", fill="#fff", fs=60, rot=-2)
             + badge(540, 880, sp, "¡PLAF!", fill=GOLD, fs=90, rot=4))
 
 
