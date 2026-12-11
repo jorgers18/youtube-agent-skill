@@ -1,6 +1,6 @@
 # Planta 13 — ficha de la serie
 
-Serie 2 del canal · 7 capítulos · empezada el 10/12/2026 · estado: **capítulo 1 escrito (preview)**.
+Serie 2 del canal · 7 capítulos · empezada el 10/12/2026 · estado: **capítulos 1 y 2 escritos (preview)**.
 
 ## Premisa
 El edificio de Hugo tiene doce plantas. Pero a las 00:13, en el ascensor aparece un botón 13 que no existe. Quien lo
@@ -34,3 +34,9 @@ pulsa **solo** sube a una planta fuera del tiempo, en blanco y negro, donde una 
   estaba solo y lo pulsó; el ascensor subió más de lo normal y parpadearon las luces; se abrió a un pasillo igual que el
   suyo pero en blanco y negro; una chica (Irene, aún SIN nombre) dice "Por fin. Llevo treinta años esperándote".
   (Aún no se sabe quién es, ni lo del reflejo, ni el año 1996.)
+- Cap. 2: la chica se llama **Irene**; todo allí es gris salvo su coletero rojo; en el pasillo de la planta 13 (puertas
+  13A y 13B) los relojes están parados y un calendario marca el **13 de diciembre de 1996**; Irene se asusta al ver el
+  ascensor y le dice "Vete ya. Si las puertas se cierran, te quedarás aquí, como yo"; Hugo se cuela en el ascensor en el
+  último segundo y baja a su planta (7ª); en el espejo del ascensor **su reflejo no ha vuelto con él**.
+  (Aún no se sabe: por qué le esperaba a él, quién es Irene ni que desapareció en 1996, la regla del reflejo como prenda,
+  ni la de "dos a la vez". Vega y Sole aún no han salido.)

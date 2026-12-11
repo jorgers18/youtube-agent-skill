@@ -3,4 +3,4 @@
 | # | Idea | Gancho | Estado |
 |---|------|--------|--------|
 | 1 | Serie «Mensaje de mañana» (7 capítulos, ficha en `series/mensaje-de-manana.md`) | "Recibió un mensaje de su propio número… enviado mañana" | **serie completa**: caps. 1 a 7 escritos (0001-…-cap1 … 0007-…-cap7, final), **pendientes del visto bueno**. Siguiente: serie nueva «Planta 13» (empezada el 10/12/2026). Hilo suelto para un posible spin-off: el olvidado de 2006 |
-| 2 | Serie «Planta 13» (7 capítulos, ficha en `series/planta-13.md`) | "Su edificio tiene 12 plantas… y el ascensor marcó la 13" | cap. 1 escrito (0008-planta-13-cap1, preview OK, 10/12/2026), pendiente de producción. Siguiente: cap. 2 «La planta 13» |
+| 2 | Serie «Planta 13» (7 capítulos, ficha en `series/planta-13.md`) | "Su edificio tiene 12 plantas… y el ascensor marcó la 13" | caps. 1 y 2 escritos (0008-planta-13-cap1 10/12, 0009-planta-13-cap2 11/12/2026, preview OK), pendientes de producción. Siguiente: cap. 3 «El reflejo» |
