@@ -201,7 +201,7 @@ facts = [
      "City')", "consultado 2026-12-11 por resúmenes de búsqueda"),
     ("Lo encontraron los jugadores (difundido hacia el 18-11-2026, post de xGarbett en X según un resumen); Rockstar no "
      "lo ha comentado", "resúmenes de búsqueda", "consultado 2026-12-11; fecha y descubridor NO usados en voz"),
-    ("NO usados: ubicación exacta (Bluegrass/Hamlet según Dexterto; IBTimes: no establecida), qué coche y conductor "
+    ("NO usados: ubicación exacta (Bluegrass/Hamlet según Dexerto; IBTimes: no establecida), qué coche y conductor "
      "(parabrisas de descapotable según Gfinity), si da premio, paracaídas extra (IGGM), tiempo de subida",
      "prensa", "descartado: difiere entre medios"),
 ]
