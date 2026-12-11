@@ -54,5 +54,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - 10/12 15:00: entregados deportes 0016-pito-zico, gta6 0016-bigfoot-pantano, curiosidades 0008-platano-baya-fresa-no, historias "Planta 13" cap 1 (serie nueva).
 
+- 11/12 15:00: entregados deportes 0017-padre-hijo, gta6 0017-huevo-torre, curiosidades 0009-astronautas-crecen-espacio, historias "Planta 13" cap 2.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
