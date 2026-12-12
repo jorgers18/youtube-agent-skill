@@ -1,0 +1,533 @@
+"""PLANTA 13 · CAPÍTULO 3 — "El reflejo".
+
+Serie original de ficción (ficha: studio/channels/historias/series/planta-13.md). Resumen del cap. 2 (el reflejo no
+volvió); Hugo no sale en ningún espejo; se lo cuenta a Vega (4ºB), que no le cree hasta que lo ve en el cristal del
+portal; la portera Sole lo ve ante el espejo del portal y se queda blanca. Cliffhanger: "A mi hermana le pasó lo mismo.
+En 1996." Misterio sin violencia.
+
+Helpers (personajes, ascensor, espejo, fondos) copiados del cap. 2 para que el archivo sea autónomo; dibujos nuevos de
+este capítulo: Vega, Sole (pañuelo verde), espejo de baño, escaparate, móvil en modo selfie, portal con buzones y
+espejo grande, escoba, foto antigua en blanco y negro.
+"""
+import math
+import random
+from art import person
+from core import ease, wt
+
+TAG = "CAPÍTULO 3"
+
+LINES = [
+    "En el capítulo anterior, Hugo escapó de la planta trece... pero en el espejo del ascensor, su reflejo no volvió con él.",
+    "A la mañana siguiente lo comprobó en el baño, en el escaparate de la panadería y en la cámara del móvil. Nada. Hugo no salía en ningún reflejo.",
+    "Se lo contó a Vega, su vecina del cuarto B. Vega se echó a reír: eso es imposible, Hugo.",
+    "Hasta que se pusieron juntos delante del cristal del portal. Allí estaba el reflejo de Vega... y a su lado, nada.",
+    "En ese momento pasó Sole, la portera. Miró el gran espejo del portal, miró a Hugo... y se quedó blanca.",
+    "Soltó la escoba y, con la voz temblando, susurró: a mi hermana le pasó lo mismo. En mil novecientos noventa y seis.",
+    "Continuará... ¡Sígueme para no perderte el capítulo cuatro!",
+]
+
+TEAL, RED, GOLD, CYAN, PINK, AMBER = "#2a9d8f", "#e63946", "#ffd166", "#4cc9f0", "#f72585", "#ff9f1c"
+FONT = 'font-family="DejaVu Sans" font-weight="bold"'
+HUGO = dict(skin="tan", hair="short", haircol="#111", shirt=TEAL, pants="#22223b", shoes="#111")
+IRENE_HAIR = "#3a3a3a"
+IRENE = dict(skin="light", hair="short", haircol=IRENE_HAIR, shirt="#6c757d", pants="#495057", shoes="#212529")
+
+
+# ---------------------------------------------------------------- characters
+def hugo(x, y, s=1.0, **kw):
+    return person(x, y, s, **{**HUGO, **kw})
+
+
+def irene(x, y, s=1.0, flip=False, tilt=0, k=1.0, **kw):
+    """Irene: grey (she lives in black and white), long hair, red scrunchie (the only colour on her)."""
+    tr = f'translate({x},{y}) rotate({tilt}) scale({-s if flip else s},{s})'
+    back = (f'<g transform="{tr}"><path d="M-128 -110 Q-150 60 -112 130 L112 130 Q150 60 128 -110 Z" fill="{IRENE_HAIR}"/>'
+            f'<rect x="88" y="-150" width="46" height="28" rx="12" fill="{RED}"/></g>')
+    body = person(x, y, s, flip=flip, tilt=tilt, **{**IRENE, **kw})
+    return (f'<g opacity="{k:.2f}" style="filter:grayscale(1)">' + back + body + '</g>'
+            + f'<g opacity="{k:.2f}" transform="{tr}"><rect x="88" y="-150" width="46" height="28" rx="12" fill="{RED}"/></g>')
+
+
+# ---------------------------------------------------------------- props
+def text_pop(txt, x, y, k, size=120, fill=PINK):
+    return (f'<g transform="translate({x},{y}) scale({0.6 + 0.4 * k:.2f})" opacity="{k:.2f}">'
+            f'<text x="0" y="0" {FONT} font-size="{size}" fill="{fill}" stroke="#111" stroke-width="9" '
+            f'paint-order="stroke" text-anchor="middle">{txt}</text></g>')
+
+
+def clock(x, y, txt, k=1.0, s=1.0, col=RED):
+    """Digital clock (LED digits)."""
+    return (f'<g transform="translate({x},{y}) scale({s})" opacity="{k:.2f}">'
+            f'<rect x="-170" y="-70" width="340" height="140" rx="22" fill="#0b0b0f" stroke="#333" stroke-width="6"/>'
+            f'<text x="0" y="38" font-family="DejaVu Sans Mono" font-weight="bold" font-size="96" fill="{col}" '
+            f'text-anchor="middle">{txt}</text></g>')
+
+
+def button(x, y, n, r=46, lit=False, ghost=1.0, glow=0.0):
+    o = []
+    if glow > 0:
+        o.append(f'<circle cx="{x}" cy="{y}" r="{r * 2.2:.0f}" fill="{RED}" opacity="{0.25 * glow:.2f}"/>')
+    o.append(f'<g opacity="{ghost:.2f}"><circle cx="{x}" cy="{y}" r="{r}" fill="{"#ffe1e1" if lit else "#c9ccd1"}" '
+             f'stroke="{RED if lit else "#6c757d"}" stroke-width="{r * 0.14:.0f}"/>'
+             f'<text x="{x}" y="{y + r * 0.36:.0f}" {FONT} font-size="{r * 0.95:.0f}" fill="{RED if lit else "#343a40"}" '
+             f'text-anchor="middle">{n}</text></g>')
+    return "".join(o)
+
+
+def panel(x, y, s=1.0, show13=0.0, lit13=False, scratch=0.0, glow=0.0):
+    """Brushed-steel lift panel: buttons 0..12 in two columns, 13 on top fading in; scratched warning beside it."""
+    o = [f'<g transform="translate({x},{y}) scale({s})">',
+         '<rect x="-150" y="-470" width="300" height="940" rx="24" fill="#adb5bd" stroke="#6c757d" stroke-width="8"/>',
+         '<rect x="-130" y="-450" width="260" height="900" rx="18" fill="#ced4da"/>']
+    for i in range(13):
+        col, row = i % 2, i // 2
+        o.append(button(-62 + col * 124, 380 - row * 112, i, r=44))
+    if show13 > 0:
+        o.append(button(62, -292, 13, r=46, lit=lit13, ghost=show13, glow=glow))
+    if scratch > 0:
+        txt = "NO LO PULSES SOLO"
+        n = int(len(txt) * min(1.0, scratch))
+        o.append(f'<text x="0" y="-395" font-family="DejaVu Sans" font-style="italic" font-size="27" fill="#212529" '
+                 f'stroke="#f8f9fa" stroke-width="1" text-anchor="middle" transform="rotate(-5 0 -395)">{txt[:n]}</text>')
+    o.append('</g>')
+    return "".join(o)
+
+
+def indicator(x, y, txt, s=1.0, col=AMBER, arrow=True, t=0.0):
+    o = [f'<g transform="translate({x},{y}) scale({s})">',
+         '<rect x="-200" y="-90" width="400" height="180" rx="20" fill="#0b0b0f" stroke="#495057" stroke-width="8"/>']
+    if arrow:
+        dy = (t * 120) % 40
+        o.append(f'<path d="M-140 {30 - dy:.0f} l40 -50 l40 50 z" fill="{col}"/>')
+    o.append(f'<text x="50" y="42" font-family="DejaVu Sans Mono" font-weight="bold" font-size="120" fill="{col}" '
+             f'text-anchor="middle">{txt}</text></g>')
+    return "".join(o)
+
+
+def trash_bag(x, y, s=1.0):
+    return (f'<g transform="translate({x},{y}) scale({s})"><path d="M-70 0 Q-90 -110 -20 -130 L-30 -160 L30 -160 '
+            f'L20 -130 Q90 -110 70 0 Z" fill="#212529"/><path d="M-40 -100 Q0 -80 40 -100" stroke="#495057" '
+            f'stroke-width="6" fill="none"/></g>')
+
+
+def lift_doors(open_=0.0, inner=""):
+    """The lift doors filling the frame (240..840 x 520..1640) sliding open over `inner` (svg drawn behind)."""
+    k = ease(open_)
+    w = 300 * (1 - k)
+    o = ['<rect x="230" y="510" width="620" height="1140" fill="#212529"/>']
+    if k > 0:
+        o.append(f'<svg x="240" y="520" width="600" height="1120" viewBox="240 520 600 1120">{inner}</svg>')
+    o.append(f'<rect x="240" y="520" width="{w:.0f}" height="1120" fill="#adb5bd" stroke="#6c757d" stroke-width="4"/>'
+             f'<rect x="{840 - w:.0f}" y="520" width="{w:.0f}" height="1120" fill="#adb5bd" stroke="#6c757d" stroke-width="4"/>')
+    return "".join(o)
+
+
+def flicker(t, strength=1.0):
+    on = math.sin(t * 23) + math.sin(t * 7.3) > 0.4
+    return f'<rect width="1080" height="1920" fill="#000" opacity="{0.75 * strength if on else 0:.2f}"/>'
+
+
+# ---------------------------------------------------------------- backgrounds
+def bg_building_night(seed=4):
+    """Edificio Alba at night: 12 floors of windows, sky with fog."""
+    random.seed(seed)
+    o = ['<defs><linearGradient id="sky13" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#03045e"/>'
+         '<stop offset="1" stop-color="#240046"/></linearGradient></defs>',
+         '<rect width="1080" height="1920" fill="url(#sky13)"/>']
+    for _ in range(40):
+        o.append(f'<circle cx="{random.randint(0, 1080)}" cy="{random.randint(0, 600)}" r="{random.choice((2, 3))}" '
+                 f'fill="#fff" opacity=".6"/>')
+    o.append('<rect x="260" y="560" width="560" height="1360" fill="#1b1b2f"/>'
+             '<rect x="240" y="540" width="600" height="30" fill="#2b2d42"/>')
+    for f in range(12):
+        y = 1800 - (f + 1) * 100
+        for c in range(4):
+            lit = random.random() < 0.18
+            o.append(f'<rect x="{300 + c * 130}" y="{y}" width="90" height="60" fill="{GOLD if lit else "#0d0d1a"}" '
+                     f'opacity="{0.9 if lit else 1}"/>')
+    o.append('<rect x="0" y="1830" width="1080" height="90" fill="#111"/>'
+             '<rect x="0" y="1300" width="1080" height="620" fill="#7b2cbf" opacity=".08"/>')
+    return "".join(o)
+
+
+def floor13(k, t, blink=False):
+    """A 13th floor of red windows growing on top of the building (y 500..560)."""
+    if k <= 0:
+        return ""
+    on = (not blink) or math.sin(t * 4) > -0.2
+    o = [f'<g opacity="{k:.2f}"><rect x="260" y="{560 - 100 * k:.0f}" width="560" height="{100 * k:.0f}" fill="#2b0a12"/>']
+    for c in range(4):
+        o.append(f'<rect x="{300 + c * 130}" y="{480 + 100 * (1 - k):.0f}" width="90" height="{60 * k:.0f}" '
+                 f'fill="{RED if on else "#3a0d14"}"/>')
+    if on:
+        o.append(f'<ellipse cx="540" cy="510" rx="420" ry="120" fill="{RED}" opacity=".15"/>')
+    o.append('</g>')
+    return "".join(o)
+
+
+def bg_lift(light="#fff3c4"):
+    """Inside the lift: steel walls, a mirror on the back, a ceiling lamp, handrail."""
+    return ('<rect width="1080" height="1920" fill="#495057"/>'
+            '<path d="M0 0 L220 260 L860 260 L1080 0 Z" fill="#343a40"/>'
+            f'<rect x="420" y="160" width="240" height="40" rx="20" fill="{light}"/>'
+            f'<ellipse cx="540" cy="200" rx="380" ry="140" fill="{light}" opacity=".08"/>'
+            '<rect x="220" y="260" width="640" height="1320" fill="#6c757d"/>'
+            '<rect x="300" y="340" width="480" height="900" rx="10" fill="#8ecae6" opacity=".25" stroke="#adb5bd" stroke-width="10"/>'
+            '<path d="M0 0 L220 260 L220 1580 L0 1920 Z" fill="#5c636a"/>'
+            '<path d="M1080 0 L860 260 L860 1580 L1080 1920 Z" fill="#5c636a"/>'
+            '<path d="M0 1920 L220 1580 L860 1580 L1080 1920 Z" fill="#2b2d42"/>'
+            '<rect x="220" y="1250" width="640" height="18" rx="9" fill="#ced4da"/>')
+
+
+def bg_steel():
+    return ('<rect width="1080" height="1920" fill="#343a40"/>'
+            + "".join(f'<line x1="0" y1="{y}" x2="1080" y2="{y + 30}" stroke="#495057" stroke-width="3" opacity=".6"/>'
+                      for y in range(0, 1920, 22)))
+
+
+def bg_shaft():
+    """The lift shaft seen from inside: cables and rails rushing down."""
+    o = ['<rect width="1080" height="1920" fill="#0b0b12"/>']
+    for x in (180, 900):
+        o.append(f'<rect x="{x - 20}" y="0" width="40" height="1920" fill="#2b2d42"/>')
+    for x in (470, 540, 610):
+        o.append(f'<line x1="{x}" y1="0" x2="{x}" y2="1920" stroke="#6c757d" stroke-width="6"/>')
+    return "".join(o)
+
+
+def bw_corridor():
+    """Hugo's own corridor, but black and white (the 13th floor). Drawn as an svg fragment for lift_doors()."""
+    o = ['<rect x="0" y="0" width="1080" height="1920" fill="#5a5a5a"/>',
+         '<path d="M240 520 L460 900 L620 900 L840 520 Z" fill="#3c3c3c"/>',
+         '<path d="M240 1640 L460 1300 L620 1300 L840 1640 Z" fill="#2a2a2a"/>',
+         '<path d="M240 520 L460 900 L460 1300 L240 1640 Z" fill="#6e6e6e"/>',
+         '<path d="M840 520 L620 900 L620 1300 L840 1640 Z" fill="#4a4a4a"/>',
+         '<rect x="490" y="980" width="100" height="320" fill="#1e1e1e"/>',
+         '<text x="540" y="960" font-family="DejaVu Sans" font-weight="bold" font-size="40" fill="#ddd" text-anchor="middle">13</text>',
+         '<circle cx="540" cy="820" r="16" fill="#eee"/><circle cx="540" cy="820" r="60" fill="#eee" opacity=".12"/>']
+    return "".join(o)
+
+
+def bg_lobby_bw():
+    return ('<rect width="1080" height="1920" fill="#2a2a2a"/>'
+            '<rect x="0" y="1660" width="1080" height="260" fill="#1a1a1a"/>'
+            + "".join(f'<rect x="{x}" y="1660" width="120" height="260" fill="#333" opacity="{.6 if (x // 120) % 2 else 0}"/>'
+                      for x in range(0, 1080, 120))
+            + '<rect x="200" y="470" width="680" height="1210" fill="#3a3a3a" stroke="#555" stroke-width="12"/>')
+
+
+
+def wall_clock(x, y, r=110, h=3.2, m=0.0, k=1.0):
+    """Grey analogue wall clock, stopped (hands fixed)."""
+    ah, am = math.radians(h * 30 + m * 0.5 - 90), math.radians(m * 6 - 90)
+    o = [f'<g opacity="{k:.2f}"><circle cx="{x}" cy="{y}" r="{r}" fill="#d9d9d9" stroke="#222" stroke-width="{r * 0.1:.0f}"/>']
+    for i in range(12):
+        a_ = math.radians(i * 30)
+        o.append(f'<line x1="{x + math.cos(a_) * r * 0.78:.0f}" y1="{y + math.sin(a_) * r * 0.78:.0f}" '
+                 f'x2="{x + math.cos(a_) * r * 0.9:.0f}" y2="{y + math.sin(a_) * r * 0.9:.0f}" stroke="#222" stroke-width="6"/>')
+    o.append(f'<line x1="{x}" y1="{y}" x2="{x + math.cos(ah) * r * 0.5:.0f}" y2="{y + math.sin(ah) * r * 0.5:.0f}" '
+             f'stroke="#111" stroke-width="{r * 0.09:.0f}" stroke-linecap="round"/>'
+             f'<line x1="{x}" y1="{y}" x2="{x + math.cos(am) * r * 0.75:.0f}" y2="{y + math.sin(am) * r * 0.75:.0f}" '
+             f'stroke="#111" stroke-width="{r * 0.05:.0f}" stroke-linecap="round"/>'
+             f'<circle cx="{x}" cy="{y}" r="{r * 0.07:.0f}" fill="#111"/></g>')
+    return "".join(o)
+
+
+def calendar(x, y, k=1.0, s=1.0, ring=0.0):
+    """Tear-off wall calendar: 13 DICIEMBRE 1996, the 13 circled in red as `ring` grows."""
+    o = [f'<g transform="translate({x},{y}) scale({s * (0.7 + 0.3 * k):.2f})" opacity="{k:.2f}">',
+         '<rect x="-190" y="-250" width="380" height="500" rx="14" fill="#efefef" stroke="#222" stroke-width="8"/>',
+         '<rect x="-190" y="-250" width="380" height="110" rx="14" fill="#444"/>',
+         '<circle cx="-90" cy="-250" r="14" fill="#222"/><circle cx="90" cy="-250" r="14" fill="#222"/>',
+         f'<text x="0" y="-175" {FONT} font-size="54" fill="#eee" text-anchor="middle">DICIEMBRE</text>',
+         f'<text x="0" y="90" {FONT} font-size="240" fill="#222" text-anchor="middle">13</text>',
+         f'<text x="0" y="200" {FONT} font-size="80" fill="#444" text-anchor="middle">1996</text>']
+    if ring > 0:
+        L = 900
+        o.append(f'<ellipse cx="0" cy="10" rx="160" ry="120" fill="none" stroke="{RED}" stroke-width="14" '
+                 f'stroke-dasharray="{L}" stroke-dashoffset="{L * (1 - min(1.0, ring)):.0f}" transform="rotate(-8)"/>')
+    o.append('</g>')
+    return "".join(o)
+
+
+def mirror(x, y, w=480, h=900, inner="", fog=0.0):
+    """Lift mirror (steel frame) with optional reflection drawn inside."""
+    return (f'<rect x="{x - w / 2 - 14}" y="{y - h / 2 - 14}" width="{w + 28}" height="{h + 28}" rx="16" fill="#adb5bd"/>'
+            f'<svg x="{x - w / 2}" y="{y - h / 2}" width="{w}" height="{h}" viewBox="{x - w / 2} {y - h / 2} {w} {h}">'
+            f'<rect x="{x - w / 2}" y="{y - h / 2}" width="{w}" height="{h}" fill="#5e7f93"/>'
+            f'<path d="M{x - w / 2} {y + h / 2} L{x - w / 2 + 120} {y + h / 2 - 180} L{x + w / 2 - 120} {y + h / 2 - 180} '
+            f'L{x + w / 2} {y + h / 2} Z" fill="#40576a"/>{inner}'
+            f'<path d="M{x - w / 2 + 40} {y - h / 2} L{x - w / 2 + 140} {y - h / 2} L{x - w / 2 + 20} {y + h / 2} '
+            f'L{x - w / 2 - 80} {y + h / 2} Z" fill="#fff" opacity=".12"/>'
+            f'<rect x="{x - w / 2}" y="{y - h / 2}" width="{w}" height="{h}" fill="#fff" opacity="{0.5 * fog:.2f}"/></svg>')
+
+
+def bg_bw_hall():
+    """The 13th-floor corridor, full screen, black and white: doors 13A / 13B, stopped clocks on the wall."""
+    o = ['<rect width="1080" height="1920" fill="#4a4a4a"/>',
+         '<path d="M0 0 L380 620 L700 620 L1080 0 Z" fill="#2e2e2e"/>',
+         '<path d="M0 1920 L380 1300 L700 1300 L1080 1920 Z" fill="#262626"/>',
+         '<path d="M0 0 L380 620 L380 1300 L0 1920 Z" fill="#5c5c5c"/>',
+         '<path d="M1080 0 L700 620 L700 1300 L1080 1920 Z" fill="#3c3c3c"/>',
+         '<rect x="380" y="620" width="320" height="680" fill="#3a3a3a"/>',
+         '<path d="M110 700 L250 760 L250 1360 L110 1480 Z" fill="#2a2a2a"/>',
+         '<path d="M970 700 L830 760 L830 1360 L970 1480 Z" fill="#202020"/>',
+         f'<text x="180" y="690" {FONT} font-size="44" fill="#ccc" text-anchor="middle">13A</text>',
+         f'<text x="900" y="690" {FONT} font-size="44" fill="#ccc" text-anchor="middle">13B</text>',
+         '<circle cx="540" cy="700" r="14" fill="#eee"/><circle cx="540" cy="700" r="70" fill="#eee" opacity=".1"/>']
+    for i in range(14):  # dust in the air
+        o.append(f'<circle cx="{(i * 173) % 1080}" cy="{300 + (i * 311) % 1300}" r="3" fill="#ddd" opacity=".35"/>')
+    return "".join(o)
+
+
+def bg_grey_wall():
+    return ('<rect width="1080" height="1920" fill="#5a5a5a"/>'
+            + "".join(f'<rect x="0" y="{y}" width="1080" height="4" fill="#4c4c4c"/>' for y in range(0, 1920, 90))
+            + '<rect x="0" y="1640" width="1080" height="280" fill="#3a3a3a"/>')
+
+
+
+# ---------------------------------------------------------------- new characters (cap. 3)
+VEGA = dict(skin="light", hair="curly", haircol="#5a3825", shirt=GOLD, pants="#3d405b", shoes="#222", glasses=True)
+SOLE = dict(skin="light", hair="buzz", haircol="#6b5b4b", shirt="#1d3557", pants="#2b2d42", shoes="#111")
+SCARF = "#2d6a4f"
+
+
+def vega(x, y, s=1.0, **kw):
+    return person(x, y, s, **{**VEGA, **kw})
+
+
+def sole(x, y, s=1.0, flip=False, tilt=0, pale=0.0, **kw):
+    """Sole, the porter: green headscarf knotted at the side. `pale` drains her colour (she goes white)."""
+    tr = f'translate({x},{y}) rotate({tilt}) scale({-s if flip else s},{s})'
+    body = person(x, y, s, flip=flip, tilt=tilt, **{**SOLE, **kw})
+    scarf = (f'<g transform="{tr}"><path d="M-130 -92 Q-136 -240 0 -234 Q136 -240 130 -92 Q104 -168 0 -172 '
+             f'Q-104 -168 -130 -92z" fill="{SCARF}"/><circle cx="128" cy="-96" r="22" fill="{SCARF}"/>'
+             f'<path d="M135 -90 l30 60 l-34 -8 z" fill="{SCARF}"/></g>')
+    g = body + scarf
+    if pale > 0:
+        g = f'<g style="filter:grayscale({min(1.0, pale):.2f}) brightness({1 + 0.35 * pale:.2f})">{g}</g>'
+    return g
+
+
+# ---------------------------------------------------------------- new props (cap. 3)
+def cross(x, y, r=70, k=1.0):
+    return (f'<g opacity="{k:.2f}" stroke="{RED}" stroke-width="22" stroke-linecap="round">'
+            f'<line x1="{x - r}" y1="{y - r}" x2="{x + r}" y2="{y + r}"/>'
+            f'<line x1="{x + r}" y1="{y - r}" x2="{x - r}" y2="{y + r}"/></g>')
+
+
+def bath_mirror(x, y, k=1.0):
+    """Round bathroom mirror over a sink, empty."""
+    return (f'<g opacity="{k:.2f}"><circle cx="{x}" cy="{y}" r="150" fill="#dee2e6"/>'
+            f'<circle cx="{x}" cy="{y}" r="132" fill="#a9c7d8"/>'
+            f'<path d="M{x - 80} {y - 90} L{x - 30} {y - 110} L{x - 110} {y + 40} Z" fill="#fff" opacity=".35"/>'
+            f'<rect x="{x - 130}" y="{y + 175}" width="260" height="60" rx="26" fill="#f8f9fa"/>'
+            f'<rect x="{x - 8}" y="{y + 150}" width="16" height="34" fill="#adb5bd"/></g>')
+
+
+def shop_window(x, y, k=1.0):
+    """Bakery window: awning, loaves behind the glass, no Hugo."""
+    o = [f'<g opacity="{k:.2f}"><rect x="{x - 160}" y="{y - 150}" width="320" height="300" fill="#ffe8cc" stroke="#7f5539" stroke-width="10"/>']
+    for i in range(5):
+        o.append(f'<path d="M{x - 160 + i * 64} {y - 150} h64 l-10 -50 h-44 z" fill="{RED if i % 2 else "#fff"}"/>')
+    for i in range(3):
+        o.append(f'<ellipse cx="{x - 90 + i * 90}" cy="{y + 90}" rx="40" ry="22" fill="#d4a373"/>')
+    o.append(f'<path d="M{x - 130} {y - 130} L{x - 70} {y - 130} L{x - 140} {y + 120} Z" fill="#fff" opacity=".4"/>'
+             f'<text x="{x}" y="{y - 20}" {FONT} font-size="36" fill="#7f5539" text-anchor="middle">PANADERÍA</text></g>')
+    return "".join(o)
+
+
+def selfie_phone(x, y, k=1.0, t=0.0):
+    """Phone in selfie mode: the room behind is shown, nobody in it."""
+    blink = 1.0 if math.sin(t * 6) > 0 else 0.3
+    return (f'<g opacity="{k:.2f}"><rect x="{x - 120}" y="{y - 220}" width="240" height="440" rx="34" fill="#111"/>'
+            f'<rect x="{x - 104}" y="{y - 190}" width="208" height="370" rx="10" fill="#9bb1c4"/>'
+            f'<rect x="{x - 104}" y="{y + 60}" width="208" height="120" fill="#6d7f91"/>'
+            f'<rect x="{x - 60}" y="{y - 120}" width="70" height="110" fill="#c0ced9"/>'
+            f'<circle cx="{x}" cy="{y + 150}" r="22" fill="#fff" stroke="#adb5bd" stroke-width="5"/>'
+            f'<circle cx="{x + 80}" cy="{y - 172}" r="8" fill="{RED}" opacity="{blink:.2f}"/></g>')
+
+
+def bg_morning():
+    """Morning light: soft blue wall with a window."""
+    return ('<rect width="1080" height="1920" fill="#cfe3f0"/>'
+            '<rect x="0" y="1500" width="1080" height="420" fill="#9fb8c8"/>'
+            '<rect x="760" y="160" width="240" height="300" fill="#fff8e1" stroke="#fff" stroke-width="14"/>'
+            '<line x1="880" y1="160" x2="880" y2="460" stroke="#fff" stroke-width="10"/>'
+            '<ellipse cx="880" cy="320" rx="360" ry="260" fill="#fff8e1" opacity=".25"/>')
+
+
+def bg_room():
+    """Hugo's room: posters, bed edge, desk lamp."""
+    return ('<rect width="1080" height="1920" fill="#3d5a80"/>'
+            '<rect x="0" y="1560" width="1080" height="360" fill="#293241"/>'
+            f'<rect x="90" y="300" width="220" height="300" fill="{TEAL}" transform="rotate(-4 200 450)"/>'
+            f'<text x="200" y="470" {FONT} font-size="90" fill="#fff" text-anchor="middle" transform="rotate(-4 200 450)">7ºA</text>'
+            '<rect x="770" y="260" width="200" height="260" fill="#ee6c4d" transform="rotate(5 870 390)"/>'
+            '<ellipse cx="540" cy="200" rx="420" ry="160" fill="#fff" opacity=".06"/>')
+
+
+def portal_mirror(x=540, y=860, w=620, h=1000, inner="", k=1.0):
+    """Big gilt-framed mirror of the lobby."""
+    return (f'<g opacity="{k:.2f}"><rect x="{x - w / 2 - 34}" y="{y - h / 2 - 34}" width="{w + 68}" height="{h + 68}" rx="30" '
+            f'fill="#b08d57" stroke="#7f5539" stroke-width="10"/>'
+            f'<svg x="{x - w / 2}" y="{y - h / 2}" width="{w}" height="{h}" viewBox="{x - w / 2} {y - h / 2} {w} {h}">'
+            f'<rect x="{x - w / 2}" y="{y - h / 2}" width="{w}" height="{h}" fill="#7d9aa8"/>'
+            f'<rect x="{x - w / 2}" y="{y + h / 2 - 220}" width="{w}" height="220" fill="#5d7480"/>'
+            f'{inner}<path d="M{x - w / 2 + 50} {y - h / 2} L{x - w / 2 + 170} {y - h / 2} L{x - w / 2 + 20} {y + h / 2} '
+            f'L{x - w / 2 - 100} {y + h / 2} Z" fill="#fff" opacity=".14"/></svg></g>')
+
+
+def bg_portal():
+    """Lobby of Edificio Alba: tiled floor, mailboxes on the left wall, warm light."""
+    o = ['<rect width="1080" height="1920" fill="#6b4f3a"/>',
+         '<rect x="0" y="1560" width="1080" height="360" fill="#2b2118"/>']
+    for i in range(9):
+        for j in range(3):
+            if (i + j) % 2:
+                o.append(f'<rect x="{i * 120}" y="{1560 + j * 120}" width="120" height="120" fill="#e9e1d4" opacity=".25"/>')
+    o.append('<ellipse cx="540" cy="400" rx="460" ry="120" fill="#ffd166" opacity=".12"/>'
+             '<text x="540" y="420" font-family="DejaVu Serif" font-weight="bold" font-size="54" fill="#e9c46a" '
+             'text-anchor="middle">EDIFICIO ALBA</text>')
+    return "".join(o)
+
+
+def broom(x, y, tilt=0, k=1.0):
+    return (f'<g opacity="{k:.2f}" transform="translate({x},{y}) rotate({tilt})">'
+            f'<rect x="-9" y="-520" width="18" height="520" rx="9" fill="#9c6644"/>'
+            f'<path d="M-70 0 L70 0 L95 120 L-95 120 Z" fill="#e9c46a"/>'
+            + "".join(f'<line x1="{-80 + i * 20}" y1="30" x2="{-90 + i * 22}" y2="118" stroke="#b08d57" stroke-width="5"/>'
+                      for i in range(9)) + '</g>')
+
+
+def old_photo(x, y, k=1.0, s=1.0, tilt=-6):
+    """Old black-and-white photo: a girl (Irene, unnamed here) with a red scrunchie; date written underneath."""
+    inner = irene(0, 40, 0.55, k=1.0, face="smile", hands=((-150, 150), (150, 150)))
+    return (f'<g opacity="{k:.2f}" transform="translate({x},{y}) rotate({tilt}) scale({s * (0.8 + 0.2 * k):.2f})">'
+            f'<rect x="-210" y="-260" width="420" height="520" fill="#f1ece0" stroke="#999" stroke-width="4"/>'
+            f'<rect x="-180" y="-230" width="360" height="380" fill="#777"/>'
+            f'<svg x="-180" y="-230" width="360" height="380" viewBox="-180 -230 360 380">{inner}</svg>'
+            f'<text x="0" y="220" font-family="DejaVu Sans" font-style="italic" font-size="40" fill="#333" '
+            f'text-anchor="middle">diciembre 1996</text></g>')
+
+
+# ---------------------------------------------------------------- scenes
+def s0(t, a, W, D):  # recap: lift mirror, Hugo in front, reflection missing
+    te = wt(W, "espejo", D * 0.5)
+    inner = hugo(540, 1080, 0.5, flip=True, face="smile", hands=((-150, 140), (150, 140))) if t < te else ""
+    o = [mirror(540, 900, 520, 980, inner=inner),
+         hugo(540, 1620, 0.7, face="shock" if t >= te else "smile", hands=((-160, -40), (160, -40)))]
+    if t >= te:
+        o.append(flicker(t, 0.3))
+        o.append(text_pop("SIN REFLEJO", 540, 1880, ease((t - te) / 0.4), size=110, fill=RED))
+    return "".join(o)
+
+
+def s1(t, a, W, D):  # bathroom, bakery window, selfie: nothing
+    tb, te, tm, tn = (wt(W, "baño", D * 0.15), wt(W, "escaparate", D * 0.3), wt(W, "móvil", D * 0.5),
+                      wt(W, "ningún", D * 0.75))
+    o = []
+    for (x, y, tk, fn) in ((270, 520, tb, bath_mirror), (810, 560, te, shop_window), (540, 1060, tm, None)):
+        if t >= tk:
+            k = ease((t - tk) / 0.4)
+            o.append(selfie_phone(x, y, k, t) if fn is None else fn(x, y, k))
+            if t >= tk + 0.7:
+                o.append(cross(x, y, 60, ease((t - tk - 0.7) / 0.3)))
+    o.append(hugo(540, 1560, 0.55, face="shock" if t >= tn else "sad", hands=((-160, -60), (160, -60))))
+    if t >= tn:
+        o.append(text_pop("NI UN REFLEJO", 540, 1860, ease((t - tn) / 0.4), size=96, fill=RED))
+    return "".join(o)
+
+
+def s2(t, a, W, D):  # Vega laughs: "imposible"
+    tv, ti = wt(W, "Vega", D * 0.25), wt(W, "imposible", D * 0.7)
+    o = [hugo(280, 1400, 0.72, face="sad", hands=((-150, 140), (200, -40)))]
+    if t >= tv:
+        dx = 400 * (1 - ease((t - tv) / 0.5))
+        o.append(vega(790 + dx, 1400, 0.75, flip=True, face="joy" if t >= ti - 0.6 else "smile",
+                      hands=((-170, 60), (170, 60))))
+        o.append(text_pop("VEGA · 4ºB", 790, 600, ease((t - tv) / 0.4), size=90, fill=GOLD))
+    if t >= ti:
+        o.append(text_pop("¡IMPOSIBLE!", 540, 1830, ease((t - ti) / 0.3), size=120, fill=GOLD))
+    return "".join(o)
+
+
+def s3(t, a, W, D):  # lobby glass: only Vega's reflection
+    tn = wt(W, "nada", D * 0.8)
+    inner = vega(400, 1100, 0.55, face="smile" if t < tn else "shock", hands=((-150, 140), (150, 140)))
+    o = [portal_mirror(540, 840, 600, 960, inner=inner),
+         vega(330, 1640, 0.62, face="smile" if t < tn else "shock", hands=((-150, 140), (150, 140))),
+         hugo(750, 1640, 0.62, face="sad", hands=((-150, 140), (150, 140)))]
+    if t >= tn:
+        k = ease((t - tn) / 0.4)
+        o.append(f'<ellipse cx="700" cy="1260" rx="120" ry="200" fill="none" stroke="{RED}" stroke-width="10" '
+                 f'stroke-dasharray="20 16" transform="translate(0 -160)" opacity="{k:.2f}"/>')
+        o.append(text_pop("¿Y HUGO?", 540, 1880, k, size=120, fill=RED))
+    return "".join(o)
+
+
+def s4(t, a, W, D):  # Sole passes, looks at the mirror and goes white
+    ts, tb = wt(W, "Sole", D * 0.15), wt(W, "blanca", D * 0.8)
+    pale = max(0.0, min(1.0, (t - tb + 0.3) / 0.8))
+    inner = sole(380, 1100, 0.55, face="smile" if t < tb else "shock", pale=pale, hands=((-150, 140), (150, 140)))
+    o = [portal_mirror(540, 840, 600, 960, inner=inner),
+         sole(260, 1640, 0.62, face="smile" if t < tb else "shock", pale=pale, hands=((-150, 140), (210, 40))),
+         broom(400, 1700, tilt=8),
+         hugo(800, 1640, 0.6, flip=True, face="sad", hands=((-150, 140), (150, 140)))]
+    if t >= ts:
+        o.append(text_pop("SOLE · PORTERA", 540, 470, ease((t - ts) / 0.4), size=84, fill="#95d5b2"))
+    if t >= tb:
+        o.append(f'<rect width="1080" height="1920" fill="#fff" opacity="{0.25 * pale:.2f}"/>')
+        o.append(text_pop("SE QUEDÓ BLANCA", 540, 1870, ease((t - tb) / 0.4), size=88, fill="#fff"))
+    return "".join(o)
+
+
+def s5(t, a, W, D):  # the broom falls; "my sister... 1996" + old photo
+    th, ty = wt(W, "hermana", D * 0.5), wt(W, "noventa", D * 0.85)
+    fall = ease(min(1.0, t / 0.8))
+    o = [broom(780, 1760, tilt=8 + 70 * fall),
+         sole(420, 1380, 0.95, pale=1.0, face="sad", hands=((-120, -40), (120, -40)))]
+    if t >= th:
+        o.append(old_photo(800, 700, ease((t - th) / 0.6), 0.85))
+        o.append(text_pop("MI HERMANA", 540, 480, ease((t - th) / 0.4), size=110, fill="#fff"))
+    if t >= ty:
+        o.append(flicker(t, 0.25))
+        o.append(text_pop("1996", 540, 1840, ease((t - ty) / 0.3), size=170, fill=RED))
+    return "".join(o)
+
+
+def s6(t, a, W, D):  # CTA
+    k = ease(t / 0.5)
+    return (old_photo(540, 820, k, 1.1, tilt=-4) + text_pop("PLANTA 13", 540, 1550, k, size=140, fill=RED)
+            + text_pop("CONTINUARÁ...", 540, 1720, k, size=96, fill=PINK))
+
+
+SCENES = [
+    dict(bg=bg_lift(), fn=s0, h="En el capítulo 2..."),
+    dict(bg=bg_morning(), fn=s1, h="Ningún reflejo"),
+    dict(bg=bg_room(), fn=s2, h="Vega no le cree"),
+    dict(bg=bg_portal(), fn=s3, h="El cristal del portal"),
+    dict(bg=bg_portal(), fn=s4, h="Sole, la portera"),
+    dict(bg=bg_lobby_bw(), fn=s5, h="Su hermana"),
+    dict(bg=bg_building_night(13), fn=s6, h="Planta 13", sub="Capítulo 4, muy pronto"),
+]
+
+META = dict(
+    title="Planta 13 · Capítulo 3: Ya no sale en los espejos… y la portera sabe por qué",
+    thumb="NO SALE EN LOS ESPEJOS",
+    description="Hugo volvió de la planta 13, pero su reflejo se quedó allí. No aparece en el espejo del baño, ni en "
+                "el escaparate, ni en la cámara del móvil. Vega, su vecina del 4ºB, no le cree… hasta que lo ve con "
+                "sus propios ojos. Y cuando Sole, la portera, lo ve pasar ante el espejo del portal, se queda blanca: "
+                "«A mi hermana le pasó lo mismo. En 1996.» Capítulo 3 de «Planta 13», una historia original de "
+                "misterio por entregas. ¡Sígueme para no perderte el capítulo 4! "
+                "#shorts #misterio #historias #suspense #historiaporcapitulos",
+    tags=["misterio", "historias", "historia de misterio", "suspense", "serie", "capítulo 3", "planta 13",
+          "reflejo", "espejo", "portera", "1996", "historias cortas", "ficción", "shorts"],
+    made_for_kids=False,
+)
+
+facts = [
+    ("Ficción original: personajes, edificio y ciudad (Valdeniebla) inventados; sin personas ni casos reales", "—",
+     "no requiere verificación de datos"),
+]
