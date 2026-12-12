@@ -456,7 +456,7 @@ def s2(t, a, W, D):  # Vega laughs: "imposible"
 def s3(t, a, W, D):  # lobby glass: only Vega's reflection
     tn = wt(W, "nada", D * 0.8)
     inner = vega(400, 1100, 0.55, face="smile" if t < tn else "shock", hands=((-150, 140), (150, 140)))
-    o = [portal_mirror(540, 840, 600, 960, inner=inner),
+    o = [portal_mirror(540, 920, 600, 880, inner=inner),
          vega(330, 1640, 0.62, face="smile" if t < tn else "shock", hands=((-150, 140), (150, 140))),
          hugo(750, 1640, 0.62, face="sad", hands=((-150, 140), (150, 140)))]
     if t >= tn:
@@ -471,12 +471,12 @@ def s4(t, a, W, D):  # Sole passes, looks at the mirror and goes white
     ts, tb = wt(W, "Sole", D * 0.15), wt(W, "blanca", D * 0.8)
     pale = max(0.0, min(1.0, (t - tb + 0.3) / 0.8))
     inner = sole(380, 1100, 0.55, face="smile" if t < tb else "shock", pale=pale, hands=((-150, 140), (150, 140)))
-    o = [portal_mirror(540, 840, 600, 960, inner=inner),
+    o = [portal_mirror(540, 920, 600, 880, inner=inner),
          sole(260, 1640, 0.62, face="smile" if t < tb else "shock", pale=pale, hands=((-150, 140), (210, 40))),
          broom(400, 1700, tilt=8),
          hugo(800, 1640, 0.6, flip=True, face="sad", hands=((-150, 140), (150, 140)))]
     if t >= ts:
-        o.append(text_pop("SOLE · PORTERA", 540, 470, ease((t - ts) / 0.4), size=84, fill="#95d5b2"))
+        o.append(text_pop("SOLE · PORTERA", 540, 580, ease((t - ts) / 0.4), size=84, fill="#95d5b2"))
     if t >= tb:
         o.append(f'<rect width="1080" height="1920" fill="#fff" opacity="{0.25 * pale:.2f}"/>')
         o.append(text_pop("SE QUEDÓ BLANCA", 540, 1870, ease((t - tb) / 0.4), size=88, fill="#fff"))
@@ -489,7 +489,7 @@ def s5(t, a, W, D):  # the broom falls; "my sister... 1996" + old photo
     o = [broom(780, 1760, tilt=8 + 70 * fall),
          sole(420, 1380, 0.95, pale=1.0, face="sad", hands=((-120, -40), (120, -40)))]
     if t >= th:
-        o.append(old_photo(800, 700, ease((t - th) / 0.6), 0.85))
+        o.append(old_photo(780, 840, ease((t - th) / 0.6), 0.85))
         o.append(text_pop("MI HERMANA", 540, 480, ease((t - th) / 0.4), size=110, fill="#fff"))
     if t >= ty:
         o.append(flicker(t, 0.25))
