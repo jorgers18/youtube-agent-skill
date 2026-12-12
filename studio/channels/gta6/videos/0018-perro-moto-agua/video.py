@@ -24,8 +24,7 @@ LINES = [
     "Lo descubrieron los jugadores: si nadas demasiado lejos, mar adentro, al rato empiezas a oír ladridos.",
     "Y aparece él: un perro con gafas y chaleco salvavidas, pilotando una moto de agua.",
     "Te sube y te lleva hasta una isla pequeñita. Los jugadores ya lo llaman Cool Dog, el perro guay.",
-    "La prensa lo compara con un perro real de Florida que se hizo viral montando en moto de agua. "
-    "Rocstar no ha dicho nada.",
+    "Rocstar no ha dicho nada oficial... pero ya es uno de los secretos favoritos de los jugadores.",
     "¿A ti ya te ha rescatado? Cuéntamelo en comentarios. ¡Sígueme para más secretos de Leonida!",
 ]
 
@@ -156,7 +155,7 @@ def s3(t, a, W, D):  # ride to a small island
 
 
 def s4(t, a, W, D):  # press comparison with a real viral dog (no likeness), Rockstar silent
-    k = ease((t - wt(W, "real", D * 0.3)) / 0.4)
+    k = ease((t - wt(W, "secretos", D * 0.3)) / 0.4)
     r = ease((t - wt(W, "Rocstar", D * 0.8)) / 0.3)
     phone = ('<rect x="330" y="560" width="420" height="700" rx="50" fill="#111"/>'
              '<rect x="355" y="620" width="370" height="580" rx="20" fill="#48cae4"/>'
@@ -183,7 +182,7 @@ SCENES = [
     dict(bg='<rect width="1080" height="1920" fill="#48cae4"/>', fn=s1, h="Mar adentro", sub="Lo hallaron los jugadores"),
     dict(bg='<rect width="1080" height="1920" fill="#90e0ef"/>', fn=s2, h="Gafas y chaleco", sub="En moto de agua"),
     dict(bg='<rect width="1080" height="1920" fill="#ade8f4"/>', fn=s3, h="A una isla", sub="El perro guay"),
-    dict(bg='<rect width="1080" height="1920" fill="#240046"/>', fn=s4, h="¿Un perro real?", sub="Lo dice la prensa"),
+    dict(bg='<rect width="1080" height="1920" fill="#240046"/>', fn=s4, h="¿Lo has visto?", sub="Rockstar no dice nada"),
     dict(bg=bg_beach_sunset(), fn=s5, h="¿Te ha rescatado?", sub="Sígueme: más de Leonida"),
 ]
 
@@ -192,8 +191,7 @@ META = dict(
     thumb="¡TE RESCATA UN PERRO!",
     description="Los jugadores de Grand Theft Auto VI han descubierto que si nadas demasiado lejos mar adentro, "
                 "aparece un perro con gafas y chaleco salvavidas pilotando una moto de agua que te lleva a una isla "
-                "pequeña. Ya lo llaman «Cool Dog». La prensa lo compara con un perro real de Florida que se hizo viral "
-                "montando en moto de agua; Rockstar Games no lo ha comentado. Lo cuentan medios como Video Games "
+                "pequeña. Ya lo llaman «Cool Dog». Rockstar Games no lo ha comentado. Lo cuentan medios como Video Games "
                 "Chronicle y Game Informer. Sin spoilers. Arte propio, sin capturas ni personajes del juego. "
                 "#gta6 #gtavi #eastereggs #secretos #leonida",
     tags=["GTA 6", "GTA VI", "GTA 6 easter egg", "GTA 6 perro", "GTA 6 cool dog", "GTA 6 moto de agua",

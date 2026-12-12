@@ -387,9 +387,7 @@ def bg_portal():
         for j in range(3):
             if (i + j) % 2:
                 o.append(f'<rect x="{i * 120}" y="{1560 + j * 120}" width="120" height="120" fill="#e9e1d4" opacity=".25"/>')
-    o.append('<ellipse cx="540" cy="400" rx="460" ry="120" fill="#ffd166" opacity=".12"/>'
-             '<text x="540" y="1540" font-family="DejaVu Serif" font-weight="bold" font-size="44" fill="#e9c46a" '
-             'text-anchor="middle">EDIFICIO ALBA</text>')
+    o.append('<ellipse cx="540" cy="400" rx="460" ry="120" fill="#ffd166" opacity=".12"/>')
     return "".join(o)
 
 

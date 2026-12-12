@@ -1,6 +1,6 @@
 # Planta 13 — ficha de la serie
 
-Serie 2 del canal · 7 capítulos · empezada el 10/12/2026 · estado: **capítulos 1 y 2 escritos (preview)**.
+Serie 2 del canal · 7 capítulos · empezada el 10/12/2026 · estado: **capítulos 1 a 3 escritos (preview)**.
 
 ## Premisa
 El edificio de Hugo tiene doce plantas. Pero a las 00:13, en el ascensor aparece un botón 13 que no existe. Quien lo
@@ -40,3 +40,10 @@ pulsa **solo** sube a una planta fuera del tiempo, en blanco y negro, donde una 
   último segundo y baja a su planta (7ª); en el espejo del ascensor **su reflejo no ha vuelto con él**.
   (Aún no se sabe: por qué le esperaba a él, quién es Irene ni que desapareció en 1996, la regla del reflejo como prenda,
   ni la de "dos a la vez". Vega y Sole aún no han salido.)
+- Cap. 3: Hugo no sale en **ningún** reflejo (espejo del baño, escaparate de la panadería, cámara del móvil). Aparece
+  **Vega** (4ºB, rizos, gafas, chaqueta amarilla): se ríe ("imposible") hasta que en el cristal/espejo del portal solo
+  sale el reflejo de ella. Aparece **Sole**, la portera (pañuelo verde): ve a Hugo ante el espejo del portal y se queda
+  blanca; suelta la escoba y dice **"A mi hermana le pasó lo mismo. En 1996."** En pantalla se ve una foto antigua en
+  blanco y negro de una chica con coletero rojo ("diciembre 1996"), sin decir aún que es Irene.
+  (Aún no se sabe: que la hermana es Irene ni cómo desapareció, la reforma de 1997, el plano, el abuelo, ni la regla de
+  "dos a la vez".)
