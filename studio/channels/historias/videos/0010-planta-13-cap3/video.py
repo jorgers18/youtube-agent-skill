@@ -388,7 +388,7 @@ def bg_portal():
             if (i + j) % 2:
                 o.append(f'<rect x="{i * 120}" y="{1560 + j * 120}" width="120" height="120" fill="#e9e1d4" opacity=".25"/>')
     o.append('<ellipse cx="540" cy="400" rx="460" ry="120" fill="#ffd166" opacity=".12"/>'
-             '<text x="540" y="420" font-family="DejaVu Serif" font-weight="bold" font-size="54" fill="#e9c46a" '
+             '<text x="540" y="1540" font-family="DejaVu Serif" font-weight="bold" font-size="44" fill="#e9c46a" '
              'text-anchor="middle">EDIFICIO ALBA</text>')
     return "".join(o)
 
@@ -428,7 +428,7 @@ def s1(t, a, W, D):  # bathroom, bakery window, selfie: nothing
     tb, te, tm, tn = (wt(W, "baño", D * 0.15), wt(W, "escaparate", D * 0.3), wt(W, "móvil", D * 0.5),
                       wt(W, "ningún", D * 0.75))
     o = []
-    for (x, y, tk, fn) in ((270, 520, tb, bath_mirror), (810, 560, te, shop_window), (540, 1060, tm, None)):
+    for (x, y, tk, fn) in ((270, 660, tb, bath_mirror), (810, 700, te, shop_window), (540, 1120, tm, None)):
         if t >= tk:
             k = ease((t - tk) / 0.4)
             o.append(selfie_phone(x, y, k, t) if fn is None else fn(x, y, k))
@@ -490,7 +490,7 @@ def s5(t, a, W, D):  # the broom falls; "my sister... 1996" + old photo
          sole(420, 1380, 0.95, pale=1.0, face="sad", hands=((-120, -40), (120, -40)))]
     if t >= th:
         o.append(old_photo(780, 840, ease((t - th) / 0.6), 0.85))
-        o.append(text_pop("MI HERMANA", 540, 480, ease((t - th) / 0.4), size=110, fill="#fff"))
+        o.append(text_pop("MI HERMANA", 540, 1680, ease((t - th) / 0.4), size=110, fill="#fff"))
     if t >= ty:
         o.append(flicker(t, 0.25))
         o.append(text_pop("1996", 540, 1840, ease((t - ty) / 0.3), size=170, fill=RED))

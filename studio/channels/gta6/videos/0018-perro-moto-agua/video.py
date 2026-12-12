@@ -114,7 +114,7 @@ def s0(t, a, W, D):  # hook: neon city, dog on jet ski bursts in
             + dog(x - 60, 1130, 0.55 * (k > 0), t=t)
             + spray(x - 240, 1390, 1.2 * k, t)
             + badge(540, 700, ease((t - wt(W, "rescata", D * 0.5)) / 0.4), "¡TE RESCATA UN PERRO!", fs=58, rot=-4)
-            + person(880, 1640, 0.35, flip=True, face="shock" if k > 0.5 else "smile",
+            + person(900, 1240, 0.3, flip=True, face="shock" if k > 0.5 else "smile",
                      mouth=a if a > 0.05 else None, **GIRL))
 
 

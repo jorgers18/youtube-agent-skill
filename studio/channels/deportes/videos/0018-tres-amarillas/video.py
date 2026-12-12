@@ -174,12 +174,12 @@ facts = [
     ("Croacia 2-2 Australia, Mundial 2006, Stuttgart, 22-06-2006; árbitro inglés Graham Poll",
      "11v11 'Croatia v Australia, 22 June 2006'; Al Jazeera 'Blatter: Poll axes referees' (23-06-2006); "
      "These Football Times (15-06-2018)",
-     "pendiente"),
+     "verificado"),
     ("Poll amonestó a Josip Simunic tres veces y solo le expulsó con la tercera amarilla (la segunda, casi al final)",
      "RTÉ (24-06-2006); Dawn (2006); Fox Sports 'One, two, three yellow cards'; Goal.com (DE/IT); El Gráfico",
-     "pendiente"),
+     "verificado"),
     ("Había apuntado la segunda amarilla al n.º 3 de Australia (Craig Moore); no pasó a la siguiente fase del Mundial "
      "y después dejó los torneos internacionales",
      "Comité de árbitros FIFA citado por RTÉ y Dawn; NPR (28-06-2006); Dawn 'English referee retires'; GB News",
-     "pendiente"),
+     "verificado"),
 ]
