@@ -56,5 +56,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - 11/12 15:00: entregados deportes 0017-padre-hijo, gta6 0017-huevo-torre, curiosidades 0009-astronautas-crecen-espacio, historias "Planta 13" cap 2.
 
+- 12/12 15:00: entregados deportes 0018-tres-amarillas, gta6 0018-perro-moto-agua, curiosidades 0010-microondas-chocolatina, historias "Planta 13" cap 3.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
