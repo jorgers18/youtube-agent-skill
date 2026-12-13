@@ -1,6 +1,6 @@
 # Planta 13 — ficha de la serie
 
-Serie 2 del canal · 7 capítulos · empezada el 10/12/2026 · estado: **capítulos 1 a 3 escritos (preview)**.
+Serie 2 del canal · 7 capítulos · empezada el 10/12/2026 · estado: **capítulos 1 a 4 escritos (preview)**.
 
 ## Premisa
 El edificio de Hugo tiene doce plantas. Pero a las 00:13, en el ascensor aparece un botón 13 que no existe. Quien lo
@@ -47,3 +47,10 @@ pulsa **solo** sube a una planta fuera del tiempo, en blanco y negro, donde una 
   blanco y negro de una chica con coletero rojo ("diciembre 1996"), sin decir aún que es Irene.
   (Aún no se sabe: que la hermana es Irene ni cómo desapareció, la reforma de 1997, el plano, el abuelo, ni la regla de
   "dos a la vez".)
+- Cap. 4: Sole confirma que su hermana es **Irene**: la noche del **13/12/1996** subió sola al ascensor y nunca volvió.
+  En la foto (pelo largo, cazadora vaquera, coletero rojo) Hugo reconoce a la chica de la planta 13. En la **reforma de
+  1997** la planta 13 desapareció de todos los planos. Vega encuentra en el **archivo municipal de Valdeniebla** (caja
+  "ALBA 1996") el plano original: 13 plantas, pisos 13A y 13B; en el dibujo de los buzones, junto al 13B, un nombre
+  escrito a mano: **"Hugo"** (cliffhanger).
+  (Aún no se sabe: que el 13B era del abuelo Hugo, el cuaderno de Irene, la regla de "dos a la vez", ni por qué Irene
+  esperaba precisamente a Hugo.)

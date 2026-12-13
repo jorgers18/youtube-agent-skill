@@ -118,10 +118,10 @@ def s3(t, a, W, D):  # silent stadium; three names pop on "Sinatra", "Papa", "yo
     if ty < tp:
         ty = D * 0.9
     out = player(540, 1470, 0.62, face="smile", mouth=m(a), hands=SHH if t >= ty else None, **GHI)
-    out += f'<text x="540" y="560" {FONT} font-size="72" fill="#ffffff" stroke="#111" stroke-width="3">CALLARON EL MARACANÁ:</text>'
+    out += f'<text x="540" y="660" {FONT} font-size="62" fill="#ffffff" stroke="#111" stroke-width="3">CALLARON EL MARACANÁ:</text>'
     for i, (ti, txt) in enumerate([(ts, "SINATRA"), (tp, "EL PAPA"), (ty, "YO")]):
         if t >= ti:
-            out += board(540, 720 + 190 * i, txt, 0.3 + 0.45 * ease((t - ti) / 0.3),
+            out += board(540, 800 + 190 * i, txt, 0.3 + 0.45 * ease((t - ti) / 0.3),
                          col="#5cb8e6" if i == 2 else "#ffd60a", w=760, fs=110)
     return out
 
@@ -133,7 +133,7 @@ def s4(t, a, W, D):  # two calendars, same day; "65 AÑOS" on "sesenta"
         out += calendar(290, 820, 0.5 + 0.35 * ease((t - tj) / 0.35), "16", "JULIO", "1950")
         out += calendar(790, 820, 0.5 + 0.35 * ease((t - tj - 0.4) / 0.35) if t >= tj + 0.4 else 0.5, "16", "JULIO", "2015", col="#111") if t >= tj + 0.4 else ""
     if t >= ts:
-        out += board(540, 1150, "65 AÑOS DESPUÉS", 0.3 + 0.6 * ease((t - ts) / 0.3), col="#5cb8e6", w=960, fs=96)
+        out += board(540, 1150, "65 AÑOS DESPUÉS", 0.3 + 0.6 * ease((t - ts) / 0.3), col="#5cb8e6", w=960, fs=80)
     out += player(540, 1500, 0.55, face="smile", mouth=None, **GHI_OLD)
     return out
 
