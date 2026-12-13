@@ -58,5 +58,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - 12/12 15:00: entregados deportes 0018-tres-amarillas, gta6 0018-perro-moto-agua, curiosidades 0010-microondas-chocolatina, historias "Planta 13" cap 3.
 
+- 13/12 15:00: entregados deportes 0019-maracanazo, gta6 0019-tortugas-alcantarilla, curiosidades 0011-tiburones-mas-antiguos-que-arboles, historias "Planta 13" cap 4.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
