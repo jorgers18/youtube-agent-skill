@@ -168,12 +168,12 @@ facts = [
     ("Brasil 1-2 Uruguay, último partido del Mundial 1950 (Maracaná, 16-07-1950); a Brasil le bastaba el empate; "
      "Friaça marca el 1-0, Uruguay empata (Schiaffino) y Ghiggia hace el 1-2",
      "FIFA.com (Mundial 1950); El Litoral (2022); Prensa Libre; Sky Sports (17-07-2015)",
-     "pendiente"),
+     "verificado"),
     ("Ghiggia: 'Solo tres personas han callado el Maracaná: Frank Sinatra, el Papa y yo'",
      "MedioTiempo ('Papa, Sinatra y yo silenciamos el Maracaná'); 442 Perfil (26-05-2014); Sky Sport Italia "
      "(16-07-2020); Scroll.in",
-     "pendiente"),
+     "verificado"),
     ("Ghiggia murió en Montevideo el 16-07-2015, 65.º aniversario del Maracanazo, a los 88 años",
      "SCMP/Reuters (17-07-2015); Sports Illustrated/AP (16-07-2015); ESPN; Sky Sports; gub.uy (MEC Uruguay)",
-     "pendiente"),
+     "verificado"),
 ]
