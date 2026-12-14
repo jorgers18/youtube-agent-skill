@@ -709,14 +709,14 @@ def s1(t, a, W, D):  # the phone call: "13B was your grandfather's flat"
         o.append(phone_call(800, 820, ease(t / 0.4), t))
         o.append(hugo(420, 1640, 0.7, face="sad", hands=((-150, 140), (230, -150))))
         if t >= ts:
-            o.append(speech(540, 470, "…", ease((t - ts) / 0.4), w=260, size=90))
+            o.append(speech(540, 560, "…", ease((t - ts) / 0.4), w=260, size=90))
     else:
         k = ease((t - ta) / 0.5)
-        o.append(grandpa_portrait(540, 820, k, 1.1))
+        o.append(grandpa_portrait(540, 1000, k, 1.0))
         o.append(hugo(540, 1660, 0.6, face="shock" if t >= tc else "sad", hands=((-150, 140), (150, 140))))
-        o.append(speech(540, 300, "TU ABUELO VIVÍA EN EL 13B", k, w=900, size=52))
+        o.append(speech(540, 560, "TU ABUELO VIVÍA EN EL 13B", k, w=900, size=52))
         if t >= tc:
-            o.append(text_pop("SE LLAMABA HUGO", 540, 1300, ease((t - tc) / 0.3), size=100, fill=GOLD))
+            o.append(text_pop("SE LLAMABA HUGO", 540, 1420, ease((t - tc) / 0.3), size=100, fill=GOLD))
     return "".join(o)
 
 
@@ -756,9 +756,9 @@ def s4(t, a, W, D):  # first page: "Irene · 13A"
     o = [notebook_open(540, 900, 1.0, 1.1, left=left)]
     o.append(hugo(540, 1680, 0.55, face="sad", hands=((-150, -40), (150, -40))))
     if t >= ti + 1.0:
-        o.append(text_pop("EL CUADERNO DE IRENE", 540, 330, ease((t - ti - 1.0) / 0.4), size=78, fill=RED))
+        o.append(text_pop("EL CUADERNO DE IRENE", 540, 1360, ease((t - ti - 1.0) / 0.4), size=78, fill=RED))
     if t >= tg:
-        o.append(clock(540, 1340, "30 AÑOS", ease((t - tg) / 0.4), 0.8, col=GOLD))
+        o.append(clock(540, 500, "30 AÑOS", ease((t - tg) / 0.4), 0.8, col=GOLD))
     return "".join(o)
 
 
@@ -787,20 +787,20 @@ def s6(t, a, W, D):  # 5 p.m., daylight: the 13 lights up by itself, something c
         o.append(hugo(330, 1660, 0.6, face="sad", hands=((-150, 140), (150, 140))))
         o.append(vega(760, 1660, 0.6, flip=True, face="sad", hands=((-150, 140), (150, 140))))
         if t >= tc:
-            o.append(clock(540, 420, "17:00", ease((t - tc) / 0.4), 1.0, col=GOLD))
+            o.append(clock(540, 620, "17:00", ease((t - tc) / 0.4), 1.0, col=GOLD))
             o.append(text_pop("A PLENA LUZ DEL DÍA", 540, 1180, ease((t - tc) / 0.4), size=80, fill="#fff"))
     else:
         g = 0.6 + 0.4 * math.sin(t * 6)
-        o.append(panel(540, 900, 1.0, show13=1.0, lit13=True, glow=g))
-        o.append(hugo(260, 1700, 0.5, face="shock", hands=((-160, -60), (160, -60))))
-        o.append(vega(830, 1700, 0.5, flip=True, face="shock", hands=((-160, -60), (160, -60))))
+        o.append(panel(540, 1060, 0.85, show13=1.0, lit13=True, glow=g))
+        o.append(hugo(170, 1700, 0.5, face="shock", hands=((-160, -60), (160, -60))))
+        o.append(vega(910, 1700, 0.5, flip=True, face="shock", hands=((-160, -60), (160, -60))))
         if t >= ta:
             floors = ("13", "12", "11", "10", "9", "8")
             fl = floors[min(len(floors) - 1, int((t - ta) / 0.45))]
-            o.append(indicator(540, 280, fl, 0.9, col=RED, arrow=False))
-            o.append(f'<path d="M680 250 l40 50 l40 -50 z" fill="{RED}" transform="translate(0,{(t * 120) % 40:.0f})"/>')
+            o.append(indicator(540, 530, fl, 0.8, col=RED, arrow=False))
+            o.append(f'<path d="M660 500 l36 46 l36 -46 z" fill="{RED}" transform="translate(0,{(t * 120) % 40:.0f})"/>')
             o.append(flicker(t, 0.25))
-            o.append(text_pop("ALGO BAJA…", 540, 1480, ease((t - ta) / 0.3), size=130, fill=RED))
+            o.append(text_pop("ALGO BAJA…", 540, 1530, ease((t - ta) / 0.3), size=130, fill=RED))
     return "".join(o)
 
 
@@ -819,7 +819,7 @@ SCENES = [
     dict(bg=bg_storage(0.4), fn=s3, h="La caja del abuelo"),
     dict(bg=bg_morning(), fn=s4, h="El cuaderno"),
     dict(bg=bg_grey_wall(), fn=s5, h="La última página"),
-    dict(bg=bg_lobby_day(), fn=s6, h="Las cinco de la tarde"),
+    dict(bg=bg_lobby_day(), fn=s6, h="A las cinco"),
     dict(bg=bg_building_night(13), fn=s7, h="Planta 13", sub="Capítulo 6, muy pronto"),
 ]
 
