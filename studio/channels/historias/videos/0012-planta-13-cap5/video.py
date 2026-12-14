@@ -536,3 +536,308 @@ def magnifier(x, y, r=170, k=1.0, inner="", tilt=0):
             f'fill="#7f5539"/></g></g>')
 
 
+
+# ---------------------------------------------------------------- new props (cap. 5)
+GRANDPA = dict(skin="tan", hair="buzz", haircol="#d9d9d9", shirt="#7f5539", pants="#3d405b", shoes="#222", glasses=True)
+NOTE_BLUE = "#264b8c"
+
+
+def phone_call(x, y, k=1.0, t=0.0, label="MAMÁ"):
+    """Phone held up, calling; sound rings pulse beside it."""
+    o = [f'<g opacity="{k:.2f}" transform="translate({x},{y})">',
+         '<rect x="-80" y="-150" width="160" height="300" rx="26" fill="#111"/>',
+         '<rect x="-66" y="-130" width="132" height="250" rx="12" fill="#2b2d42"/>',
+         f'<text x="0" y="-60" {FONT} font-size="30" fill="#fff" text-anchor="middle">{label}</text>',
+         '<circle cx="0" cy="20" r="34" fill="#2a9d8f"/>',
+         '<path d="M-14 8 q14 -14 28 0 l-6 10 q-8 -6 -16 0 z" fill="#fff"/>']
+    for i in range(3):
+        r = 120 + ((t * 90 + i * 50) % 150)
+        o.append(f'<path d="M{r * 0.7:.0f} {-r * 0.7:.0f} A{r:.0f} {r:.0f} 0 0 1 {r * 0.7:.0f} {r * 0.7:.0f}" fill="none" '
+                 f'stroke="#fff" stroke-width="6" opacity="{max(0.0, 0.5 - (r - 120) / 300):.2f}"/>')
+    o.append('</g>')
+    return "".join(o)
+
+
+def speech(x, y, txt, k=1.0, w=720, size=54, fill="#fff", ink="#111"):
+    return (f'<g opacity="{k:.2f}" transform="translate({x},{y}) scale({0.7 + 0.3 * k:.2f})">'
+            f'<rect x="{-w / 2}" y="-70" width="{w}" height="140" rx="40" fill="{fill}" stroke="#111" stroke-width="6"/>'
+            f'<path d="M-40 66 L-90 130 L10 66 Z" fill="{fill}" stroke="#111" stroke-width="6"/>'
+            f'<rect x="-48" y="58" width="60" height="14" fill="{fill}"/>'
+            f'<text x="0" y="{size * 0.36:.0f}" {FONT} font-size="{size}" fill="{ink}" text-anchor="middle">{txt}</text></g>')
+
+
+def grandpa_portrait(x, y, k=1.0, s=1.0, tilt=4, fade=0.0):
+    """Framed portrait of grandpa Hugo (grey hair, glasses, brown jumper); plaque '13B'."""
+    inner = person(0, 60, 0.62, face="smile", hands=((-150, 150), (150, 150)), **GRANDPA)
+    flt = f' style="filter:sepia({fade:.2f})"' if fade else ""
+    return (f'<g opacity="{k:.2f}" transform="translate({x},{y}) rotate({tilt}) scale({s * (0.85 + 0.15 * k):.2f})">'
+            f'<rect x="-230" y="-280" width="460" height="540" rx="10" fill="#7f5539" stroke="#5c4033" stroke-width="10"/>'
+            f'<rect x="-195" y="-245" width="390" height="410" fill="#e9d8a6"/>'
+            f'<g{flt}><svg x="-195" y="-245" width="390" height="410" viewBox="-195 -245 390 410">{inner}</svg></g>'
+            f'<rect x="-110" y="185" width="220" height="56" rx="8" fill="#d4a373"/>'
+            f'<text x="0" y="228" {FONT} font-size="40" fill="#3a2a1a" text-anchor="middle">HUGO · 13B</text></g>')
+
+
+def moving_box(x, y, w=240, h=170, txt="", k=1.0):
+    return (f'<g opacity="{k:.2f}"><rect x="{x - w / 2}" y="{y - h}" width="{w}" height="{h}" fill="#c69c6d" '
+            f'stroke="#8b6f47" stroke-width="6"/><rect x="{x - 14}" y="{y - h}" width="28" height="{h}" fill="#e9c46a" opacity=".6"/>'
+            + (f'<text x="{x}" y="{y - h / 2 + 14}" font-family="DejaVu Sans Mono" font-weight="bold" font-size="34" '
+               f'fill="#3a2a1a" text-anchor="middle">{txt}</text>' if txt else "") + '</g>')
+
+
+def bg_storage(swing=0.0):
+    """Storage room (trastero): bare bulb, cardboard boxes stacked, old bicycle wheel, concrete floor."""
+    bx = 540 + 40 * math.sin(swing)
+    o = ['<rect width="1080" height="1920" fill="#3a3a40"/>',
+         '<rect x="0" y="1560" width="1080" height="360" fill="#25252a"/>',
+         f'<line x1="540" y1="0" x2="{bx:.0f}" y2="240" stroke="#111" stroke-width="5"/>',
+         f'<circle cx="{bx:.0f}" cy="270" r="34" fill="#fff3c4"/>',
+         f'<ellipse cx="{bx:.0f}" cy="600" rx="520" ry="520" fill="#fff3c4" opacity=".07"/>',
+         '<circle cx="900" cy="1180" r="130" fill="none" stroke="#6c757d" stroke-width="12"/>',
+         '<line x1="900" y1="1050" x2="900" y2="1310" stroke="#6c757d" stroke-width="4"/>',
+         '<line x1="770" y1="1180" x2="1030" y2="1180" stroke="#6c757d" stroke-width="4"/>']
+    random.seed(21)
+    for i in range(6):
+        x, y = 60 + i * 170, 1560 - (i % 2) * 40
+        o.append(f'<rect x="{x}" y="{y - 160}" width="150" height="160" fill="{random.choice(("#8b6f47", "#a68a64"))}" opacity=".7"/>')
+    return "".join(o)
+
+
+def grandpa_box(x, y, k=1.0, lid=0.0):
+    """Cardboard box labelled ABUELO; lid opens; inside: old photos and a stopped pocket watch."""
+    o = [f'<g opacity="{k:.2f}" transform="translate({x},{y})">']
+    if lid > 0:
+        o.append('<rect x="-150" y="-200" width="150" height="110" fill="#f1ece0" transform="rotate(-12 -75 -145)"/>'
+                 '<rect x="-135" y="-185" width="120" height="70" fill="#888" transform="rotate(-12 -75 -145)"/>'
+                 '<circle cx="90" cy="-160" r="56" fill="#d4a373" stroke="#8b6f47" stroke-width="8"/>'
+                 '<circle cx="90" cy="-160" r="42" fill="#fdf6e3"/>'
+                 '<line x1="90" y1="-160" x2="90" y2="-192" stroke="#222" stroke-width="5"/>'
+                 '<line x1="90" y1="-160" x2="112" y2="-150" stroke="#222" stroke-width="4"/>'
+                 '<circle cx="90" cy="-224" r="10" fill="none" stroke="#8b6f47" stroke-width="5"/>')
+    o.append('<rect x="-230" y="-130" width="460" height="260" fill="#b08d57" stroke="#7f5539" stroke-width="8"/>'
+             '<rect x="-130" y="-60" width="260" height="80" fill="#efe6d0"/>'
+             '<text x="0" y="0" font-family="DejaVu Sans" font-style="italic" font-weight="bold" font-size="48" '
+             'fill="#333" text-anchor="middle">Abuelo</text>')
+    o.append(f'<g transform="translate(-230,-130) rotate({-70 * lid:.1f})"><rect x="0" y="-26" width="230" height="30" '
+             f'fill="#8b6f47"/></g><g transform="translate(230,-130) rotate({70 * lid:.1f})"><rect x="-230" y="-26" '
+             f'width="230" height="30" fill="#8b6f47"/></g></g>')
+    return "".join(o)
+
+
+def notebook_closed(x, y, k=1.0, s=1.0, tilt=-6, glow=0.0):
+    o = [f'<g opacity="{k:.2f}" transform="translate({x},{y}) rotate({tilt}) scale({s})">']
+    if glow:
+        o.append(f'<ellipse cx="0" cy="0" rx="300" ry="360" fill="{GOLD}" opacity="{0.18 * glow:.2f}"/>')
+    o.append(f'<rect x="-190" y="-250" width="380" height="500" rx="16" fill="{NOTE_BLUE}" stroke="#14284d" stroke-width="8"/>'
+             '<rect x="-190" y="-250" width="40" height="500" fill="#14284d"/>'
+             '<rect x="-100" y="-160" width="240" height="90" rx="8" fill="#efe6d0"/>'
+             '<text x="20" y="-100" font-family="DejaVu Sans" font-style="italic" font-size="44" fill="#333" '
+             'text-anchor="middle">1996</text>'
+             f'<rect x="120" y="140" width="46" height="26" rx="12" fill="{RED}"/></g>')
+    return "".join(o)
+
+
+def notebook_open(x, y, k=1.0, s=1.0, left="", right="", rev=1.0, shake=0.0):
+    """Open notebook: two lined pages; `left`/`right` are svg fragments (page coords: -400..0 / 0..400, -270..270)."""
+    o = [f'<g opacity="{k:.2f}" transform="translate({x},{y}) scale({s})">',
+         f'<rect x="-430" y="-300" width="860" height="600" rx="18" fill="{NOTE_BLUE}"/>',
+         '<rect x="-410" y="-280" width="405" height="560" fill="#fbf7ea"/>',
+         '<rect x="5" y="-280" width="405" height="560" fill="#fbf7ea"/>',
+         '<line x1="0" y1="-290" x2="0" y2="290" stroke="#14284d" stroke-width="10"/>']
+    for i in range(10):
+        yy = -220 + i * 52
+        o.append(f'<line x1="-390" y1="{yy}" x2="-25" y2="{yy}" stroke="#a8c5e0" stroke-width="2"/>'
+                 f'<line x1="25" y1="{yy}" x2="390" y2="{yy}" stroke="#a8c5e0" stroke-width="2"/>')
+    o.append(left)
+    if shake:
+        o.append(f'<g transform="translate({2 * math.sin(shake * 40):.1f},0)">{right}</g>')
+    else:
+        o.append(right)
+    o.append('</g>')
+    return "".join(o)
+
+
+def hand(txt, x, y, size=40, n=None, col="#1d3557", rot=-2, anchor="middle"):
+    s = txt if n is None else txt[:max(0, n)]
+    return (f'<text x="{x}" y="{y}" font-family="DejaVu Sans" font-style="italic" font-size="{size}" fill="{col}" '
+            f'text-anchor="{anchor}" transform="rotate({rot} {x} {y})">{s}</text>')
+
+
+def sketch_lift():
+    """Pencil sketch of the lift panel with the 13 circled (left page)."""
+    return ('<g stroke="#495057" stroke-width="4" fill="none">'
+            '<rect x="-330" y="-230" width="140" height="300" rx="10"/>'
+            + "".join(f'<circle cx="{-290 + (i % 2) * 60}" cy="{40 - (i // 2) * 50}" r="16"/>' for i in range(6))
+            + '</g><text x="-230" y="-155" font-family="DejaVu Sans" font-weight="bold" font-size="34" fill="#e63946" '
+              'text-anchor="middle">13</text>'
+              '<circle cx="-230" cy="-167" r="34" fill="none" stroke="#e63946" stroke-width="5"/>'
+              '<path d="M-160 -170 q60 -40 120 10" stroke="#495057" stroke-width="4" fill="none"/>'
+            + hand("00:13", -110, -180, 40, col="#495057", rot=-6)
+            + '<g stroke="#495057" stroke-width="4" fill="none"><rect x="-160" y="-40" width="120" height="200"/>'
+              '<line x1="-100" y1="-40" x2="-100" y2="160"/></g>'
+            + hand("¿por qué solo yo?", -200, 230, 32, col="#495057", rot=-3))
+
+
+def bg_lobby_day():
+    """The lobby in daylight: sunlight slanting through the glass door, lift doors at the back."""
+    o = [bg_portal(),
+         '<path d="M0 300 L420 300 L1080 1560 L380 1560 Z" fill="#fff3c4" opacity=".18"/>',
+         '<rect x="60" y="260" width="300" height="420" fill="#cfe3f0" stroke="#7f5539" stroke-width="14"/>',
+         '<line x1="210" y1="260" x2="210" y2="680" stroke="#7f5539" stroke-width="10"/>',
+         '<circle cx="290" cy="340" r="44" fill="#ffd166"/>',
+         '<rect x="560" y="620" width="420" height="940" fill="#495057"/>',
+         '<rect x="580" y="640" width="185" height="920" fill="#adb5bd"/><rect x="775" y="640" width="185" height="920" fill="#adb5bd"/>']
+    return "".join(o)
+
+
+# ---------------------------------------------------------------- scenes
+def s0(t, a, W, D):  # recap: the mailbox of 13B with "Hugo"
+    th = wt(W, "Hugo", D * 0.85)
+    o = [mailboxes(540, 820, 1.1, ease(t / 0.4), name="Hugo", reveal=1.0 if t >= th else 0.0, glow=1.0)]
+    o.append(vega(330, 1640, 0.6, face="shock", hands=((-160, -60), (160, -60))))
+    o.append(hugo(760, 1640, 0.6, flip=True, face="sad", hands=((-150, 140), (150, 140))))
+    if t >= th:
+        o.append(flicker(t, 0.25))
+        o.append(text_pop("«HUGO» · 13B", 540, 1280, ease((t - th) / 0.3), size=120, fill=RED))
+    return "".join(o)
+
+
+def s1(t, a, W, D):  # the phone call: "13B was your grandfather's flat"
+    ts, ta, tc = wt(W, "silencio", D * 0.2), wt(W, "abuelo", D * 0.55), wt(W, "como", D * 0.85)
+    o = []
+    if t < ta:
+        o.append(phone_call(800, 820, ease(t / 0.4), t))
+        o.append(hugo(420, 1640, 0.7, face="sad", hands=((-150, 140), (230, -150))))
+        if t >= ts:
+            o.append(speech(540, 470, "…", ease((t - ts) / 0.4), w=260, size=90))
+    else:
+        k = ease((t - ta) / 0.5)
+        o.append(grandpa_portrait(540, 820, k, 1.1))
+        o.append(hugo(540, 1660, 0.6, face="shock" if t >= tc else "sad", hands=((-150, 140), (150, 140))))
+        o.append(speech(540, 300, "TU ABUELO VIVÍA EN EL 13B", k, w=900, size=52))
+        if t >= tc:
+            o.append(text_pop("SE LLAMABA HUGO", 540, 1300, ease((t - tc) / 0.3), size=100, fill=GOLD))
+    return "".join(o)
+
+
+def s2(t, a, W, D):  # grandpa moved out in December 1996, never spoke of it again
+    td, tn = wt(W, "diciembre", D * 0.15), wt(W, "nunca", D * 0.6)
+    o = [moving_box(250, 1600, 280, 200, "13B", ease(t / 0.4)),
+         moving_box(260, 1400, 220, 160, "", ease((t - 0.2) / 0.4) if t > 0.2 else 0.0),
+         moving_box(800, 1600, 300, 220, "FRÁGIL", ease((t - 0.3) / 0.4) if t > 0.3 else 0.0)]
+    if t >= td:
+        o.append(calendar(540, 700, ease((t - td) / 0.4), 0.9))
+    if t >= tn:
+        k = ease((t - tn) / 0.4)
+        o.append(f'<rect width="1080" height="1920" fill="#000" opacity="{0.45 * k:.2f}"/>')
+        o.append(text_pop("NUNCA HABLÓ DE ELLO", 540, 1200, k, size=88, fill="#fff"))
+    return "".join(o)
+
+
+def s3(t, a, W, D):  # the storage room, grandpa's box, the blue notebook
+    to, tr, tc = wt(W, "Debajo", D * 0.3), wt(W, "reloj", D * 0.5), wt(W, "cuaderno", D * 0.8)
+    lid = ease((t - to) / 0.8) if t >= to else 0.0
+    o = [grandpa_box(540, 1420, 1.0, lid=lid),
+         hugo(860, 1660, 0.55, flip=True, face="shock" if t >= tc else "smile", hands=((-150, 140), (200, -20)))]
+    if t >= tr and t < tc:
+        o.append(text_pop("RELOJ PARADO", 540, 1100, ease((t - tr) / 0.3), size=80, fill=GOLD))
+    if t >= tc:
+        k = ease((t - tc) / 0.7)
+        o.append(notebook_closed(540, 1300 - 450 * k, k, 0.6 + 0.4 * k, tilt=-6 * k, glow=1.0))
+    return "".join(o)
+
+
+def s4(t, a, W, D):  # first page: "Irene · 13A"
+    ti, tg = wt(W, "Irene", D * 0.3), wt(W, "guardado", D * 0.75)
+    n = int(14 * ease((t - ti) / 1.0)) if t >= ti else 0
+    left = (hand("Irene · 13A", -205, -120, 56, n=n, rot=-3)
+            + (hand("dic. 1996", -205, -20, 40, rot=-3) if n >= 11 else "")
+            + f'<rect x="-120" y="80" width="80" height="44" rx="20" fill="{RED}" opacity="{1.0 if n >= 11 else 0}"/>')
+    o = [notebook_open(540, 900, 1.0, 1.1, left=left)]
+    o.append(hugo(540, 1680, 0.55, face="sad", hands=((-150, -40), (150, -40))))
+    if t >= ti + 1.0:
+        o.append(text_pop("EL CUADERNO DE IRENE", 540, 330, ease((t - ti - 1.0) / 0.4), size=78, fill=RED))
+    if t >= tg:
+        o.append(clock(540, 1340, "30 AÑOS", ease((t - tg) / 0.4), 0.8, col=GOLD))
+    return "".join(o)
+
+
+def s5(t, a, W, D):  # sketches of the lift and the 13; last page: "Si alguien me encuentra, que no venga solo."
+    tu, ts = wt(W, "última", D * 0.4), wt(W, "alguien", D * 0.6)
+    msg1, msg2, msg3 = "Si alguien", "me encuentra,", "que no venga solo."
+    total = len(msg1 + msg2 + msg3)
+    n = int(total * ease((t - ts) / max(0.5, D - ts - 0.4))) if t >= ts else 0
+    right = ""
+    if t >= tu:
+        right = (hand(msg1, 205, -120, 48, n=n, col="#222", rot=-4)
+                 + hand(msg2, 205, -30, 48, n=n - len(msg1), col="#222", rot=-3)
+                 + hand(msg3, 205, 70, 46, n=n - len(msg1 + msg2), col=RED, rot=-5))
+    o = [notebook_open(540, 860, 1.0, 1.1, left=sketch_lift(), right=right, shake=t if t >= ts else 0.0)]
+    o.append(vega(330, 1660, 0.55, face="shock" if t >= ts else "sad", hands=((-160, -60), (160, -60))))
+    o.append(hugo(760, 1660, 0.55, flip=True, face="shock" if t >= ts else "sad", hands=((-150, 140), (150, 140))))
+    if n >= total:
+        o.append(text_pop("QUE NO VENGA SOLO", 540, 1320, 1.0, size=96, fill=RED))
+    return "".join(o)
+
+
+def s6(t, a, W, D):  # 5 p.m., daylight: the 13 lights up by itself, something comes down
+    tc, tb, ta = wt(W, "cinco", D * 0.15), wt(W, "botón", D * 0.45), wt(W, "bajando", D * 0.75)
+    o = []
+    if t < tb:
+        o.append(hugo(330, 1660, 0.6, face="sad", hands=((-150, 140), (150, 140))))
+        o.append(vega(760, 1660, 0.6, flip=True, face="sad", hands=((-150, 140), (150, 140))))
+        if t >= tc:
+            o.append(clock(540, 420, "17:00", ease((t - tc) / 0.4), 1.0, col=GOLD))
+            o.append(text_pop("A PLENA LUZ DEL DÍA", 540, 1180, ease((t - tc) / 0.4), size=80, fill="#fff"))
+    else:
+        g = 0.6 + 0.4 * math.sin(t * 6)
+        o.append(panel(540, 900, 1.0, show13=1.0, lit13=True, glow=g))
+        o.append(hugo(260, 1700, 0.5, face="shock", hands=((-160, -60), (160, -60))))
+        o.append(vega(830, 1700, 0.5, flip=True, face="shock", hands=((-160, -60), (160, -60))))
+        if t >= ta:
+            floors = ("13", "12", "11", "10", "9", "8")
+            fl = floors[min(len(floors) - 1, int((t - ta) / 0.45))]
+            o.append(indicator(540, 280, fl, 0.9, col=RED, arrow=False))
+            o.append(f'<path d="M680 250 l40 50 l40 -50 z" fill="{RED}" transform="translate(0,{(t * 120) % 40:.0f})"/>')
+            o.append(flicker(t, 0.25))
+            o.append(text_pop("ALGO BAJA…", 540, 1480, ease((t - ta) / 0.3), size=130, fill=RED))
+    return "".join(o)
+
+
+def s7(t, a, W, D):  # CTA
+    k = ease(t / 0.5)
+    return (floor13(1.0, t, blink=True)
+            + notebook_closed(540, 1060, k, 0.7, tilt=-6, glow=1.0)
+            + text_pop("PLANTA 13", 540, 1600, k, size=140, fill=RED)
+            + text_pop("CONTINUARÁ...", 540, 1760, k, size=96, fill=PINK))
+
+
+SCENES = [
+    dict(bg=bg_archive(), fn=s0, h="En el capítulo 4..."),
+    dict(bg=bg_room(), fn=s1, h="La llamada"),
+    dict(bg=bg_steel(), fn=s2, h="Diciembre de 1996"),
+    dict(bg=bg_storage(0.4), fn=s3, h="La caja del abuelo"),
+    dict(bg=bg_morning(), fn=s4, h="El cuaderno"),
+    dict(bg=bg_grey_wall(), fn=s5, h="La última página"),
+    dict(bg=bg_lobby_day(), fn=s6, h="Las cinco de la tarde"),
+    dict(bg=bg_building_night(13), fn=s7, h="Planta 13", sub="Capítulo 6, muy pronto"),
+]
+
+META = dict(
+    title="Planta 13 · Capítulo 5: Encontró el cuaderno de la chica desaparecida… y el ascensor bajó solo",
+    thumb="«QUE NO VENGA SOLO»",
+    description="El nombre del buzón 13B era el de su abuelo, que se mudó del edificio justo después de que Irene "
+                "desapareciera en 1996 y nunca volvió a hablar de ello. En una caja del trastero, Hugo encuentra el "
+                "cuaderno de Irene… y en la última página, una advertencia: «Si alguien me encuentra, que no venga "
+                "solo». Entonces, a las cinco de la tarde, el botón 13 se enciende solo. Capítulo 5 de «Planta 13», una "
+                "historia original de misterio por entregas. ¡Sígueme para no perderte el capítulo 6! "
+                "#shorts #misterio #historias #suspense #historiaporcapitulos",
+    tags=["misterio", "historias", "historia de misterio", "suspense", "serie", "capítulo 5", "planta 13",
+          "irene", "cuaderno", "abuelo", "ascensor", "historias cortas", "ficción", "shorts"],
+    made_for_kids=False,
+)
+
+facts = [
+    ("Ficción original: personajes, edificio y ciudad (Valdeniebla) inventados; sin personas ni casos reales", "—",
+     "no requiere verificación de datos"),
+]

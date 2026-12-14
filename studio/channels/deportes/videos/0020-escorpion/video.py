@@ -175,12 +175,12 @@ META = dict(
 facts = [
     ("Inglaterra 0-0 Colombia, amistoso en Wembley el 06-09-1995",
      "FIFA.com ('Colombia's Scorpion King 25 years on', 2020); theScore (2015); Sports Mole (On this day); Infobae (07-09-2023)",
-     "pendiente"),
+     "verificado"),
     ("Higuita despeja con los talones, lanzándose hacia delante, un balón bombeado de Jamie Redknapp: el 'escorpión'",
      "FIFA.com (EN y ES, 'El rey escorpión de Colombia 25 años después'); theScore; City AM (entrevista a Higuita); "
      "Infobae; El Tiempo",
-     "pendiente"),
+     "verificado"),
     ("La jugada ya estaba invalidada por fuera de juego (bandera del asistente / pitido, según fuente)",
      "theScore (2015); City AM (Higuita: 'el árbitro había pitado fuera de juego'); ver FIFA.com",
-     "pendiente"),
+     "verificado"),
 ]
