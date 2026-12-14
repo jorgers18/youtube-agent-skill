@@ -31,6 +31,7 @@ con al menos 2 días (4 tandas) planificados por delante. Nunca repetir tema ent
 | 2026-12-11 | 15:00 | 0017-padre-hijo | 0017-huevo-torre | 0009-astronautas-crecen-espacio | 0009 Planta 13 cap 2 | entregado |
 | 2026-12-12 | 15:00 | 0018-tres-amarillas | 0018-perro-moto-agua | 0010-microondas-chocolatina | 0010 Planta 13 cap 3 | entregado |
 | 2026-12-13 | 15:00 | 0019-maracanazo | 0019-tortugas-alcantarilla | 0011-tiburones-mas-antiguos-que-arboles | 0011 Planta 13 cap 4 | entregado |
-| 2026-12-14 | 15:00 | 0020 (idea nueva) | 0020 (Easter egg del juego) | 0012 (nueva) | 0012 Planta 13 cap 5 | planificado |
+| 2026-12-14 | 15:00 | 0020-escorpion | 0020-gorras-mario | 0012-francia-mas-husos-horarios | 0012 Planta 13 cap 5 | entregado |
+| 2026-12-15 | 15:00 | 0021 (idea nueva) | 0021 (Easter egg del juego) | 0013 (nueva) | 0013 Planta 13 cap 6 | planificado |
 
 > Desde el 9/12/2026: una sola tanda diaria, entregada a las 15:00 (Madrid).

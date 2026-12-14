@@ -60,5 +60,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - 13/12 15:00: entregados deportes 0019-maracanazo, gta6 0019-tortugas-alcantarilla, curiosidades 0011-tiburones-mas-antiguos-que-arboles, historias "Planta 13" cap 4.
 
+- 14/12 15:00: entregados deportes 0020-escorpion, gta6 0020-gorras-mario, curiosidades 0012-francia-mas-husos-horarios, historias "Planta 13" cap 5.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
