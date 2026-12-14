@@ -68,7 +68,7 @@ def goal(x, y, s=1.0):
 
 
 def flag(x, y, s=1.0, up=True):
-    ang = 0 if up else 70
+    ang = 0 if up else 150
     return (f'<g transform="translate({x},{y}) scale({s:.2f}) rotate({ang})"><line x1="0" y1="0" x2="0" y2="-260" stroke="#333" stroke-width="12"/>'
             f'<rect x="0" y="-260" width="120" height="80" fill="#ffd60a"/><rect x="60" y="-260" width="60" height="40" fill="#e63946"/>'
             f'<rect x="0" y="-220" width="60" height="40" fill="#e63946"/></g>')
@@ -94,10 +94,10 @@ def s1(t, a, W, D):  # date board on "septiembre", ENG vs COL boards on "Inglate
     ts, ti = wa(W, ["septiembre"], D * 0.3), wa(W, ["inglaterra"], D * 0.65)
     out = ""
     if t >= ts:
-        out += board(540, 700, "6-9-1995", 0.3 + 0.7 * ease((t - ts) / 0.3), w=760)
+        out += board(540, 1000, "6-9-1995", 0.3 + 0.7 * ease((t - ts) / 0.3), w=760)
     if t >= ti:
         k = ease((t - ti) / 0.3)
-        out += board(540, 920, "ING 0 - 0 COL", 0.3 + 0.6 * k, col="#ffffff", w=900, fs=110)
+        out += board(540, 1200, "ING 0 - 0 COL", 0.3 + 0.6 * k, col="#ffffff", w=900, fs=110)
     out += player(300, 1480, 0.55, face="smile", mouth=m(a), **ENG)
     out += player(780, 1480, 0.55, flip=True, face="smile", **HIG)
     return out
@@ -140,9 +140,9 @@ def s3(t, a, W, D):  # Higuita dives forward on "lanza", heels kick the ball on 
 def s4(t, a, W, D):  # linesman flag goes up on "fuera"
     tf = wa(W, ["fuera"], D * 0.7)
     out = player(380, 1470, 0.58, face="shock" if t >= tf else "smile", mouth=m(a), **HIG)
-    out += flag(800, 1300, 1.0, up=t >= tf)
+    out += flag(760, 1300, 1.0, up=t >= tf)
     if t >= tf:
-        out += board(540, 760, "¡FUERA DE JUEGO!", 0.3 + 0.6 * ease((t - tf) / 0.3), col="#e63946", w=980, fs=96)
+        out += board(540, 960, "¡FUERA DE JUEGO!", 0.3 + 0.6 * ease((t - tf) / 0.3), col="#e63946", w=980, fs=96)
     return out
 
 
