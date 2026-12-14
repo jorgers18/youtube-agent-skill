@@ -1,6 +1,6 @@
 # Planta 13 — ficha de la serie
 
-Serie 2 del canal · 7 capítulos · empezada el 10/12/2026 · estado: **capítulos 1 a 4 escritos (preview)**.
+Serie 2 del canal · 7 capítulos · empezada el 10/12/2026 · estado: **capítulos 1 a 5 escritos (preview)**.
 
 ## Premisa
 El edificio de Hugo tiene doce plantas. Pero a las 00:13, en el ascensor aparece un botón 13 que no existe. Quien lo
@@ -54,3 +54,14 @@ pulsa **solo** sube a una planta fuera del tiempo, en blanco y negro, donde una 
   escrito a mano: **"Hugo"** (cliffhanger).
   (Aún no se sabe: que el 13B era del abuelo Hugo, el cuaderno de Irene, la regla de "dos a la vez", ni por qué Irene
   esperaba precisamente a Hugo.)
+- Cap. 5: la madre de Hugo (por teléfono, sin salir en pantalla) le cuenta que el **13B era el piso de su abuelo**,
+  también llamado **Hugo**; se mudó en **diciembre de 1996**, justo después de la desaparición de Irene, y nunca volvió a
+  hablar del edificio. En el **trastero**, en una caja rotulada "Abuelo" (fotos viejas, reloj de bolsillo parado), Hugo
+  encuentra el **cuaderno azul de Irene** ("Irene · 13A", dic. 1996: Irene vivía en el **13A**, puerta con puerta con el
+  abuelo); el abuelo lo guardó treinta años. Dentro: dibujos del panel con el 13 rodeado, "00:13", "¿por qué solo yo?";
+  en la última página: **"Si alguien me encuentra, que no venga solo."** Cliffhanger: a las **17:00, a plena luz del
+  día**, delante de Hugo y Vega, el botón 13 se enciende solo y el indicador baja desde el 13: **algo baja desde la
+  planta 13**.
+  (Aún no se sabe: qué/quién baja —cap. 6: el ascensor llega vacío con "DOS A LA VEZ" en el espejo empañado—, la regla
+  de "dos a la vez", cómo llegó el cuaderno a manos del abuelo ni por qué Irene esperaba a "Hugo": probablemente
+  esperaba al abuelo, su vecino; dejarlo para el cap. 6 o el final.)
