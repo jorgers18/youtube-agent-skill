@@ -181,11 +181,11 @@ facts = [
     ("Argentina 0-3 Colombia, fase de grupos de la Copa América 1999 en Paraguay, 04-07-1999",
      "Guinness World Records (récord 72469); FourFourTwo ('The imperfect hat-trick', 2019, vía buscador); "
      "beIN Sports (17-06-2024); TUDN",
-     "pendiente"),
+     "verificado"),
     ("Palermo falla tres penaltis: el 1.º al larguero, el 2.º por encima a la grada, el 3.º parado por Miguel Calero",
      "Guinness World Records (larguero, grada, parado); beIN Sports ES; 90min ES; Blu Radio (Calero)",
-     "pendiente"),
+     "verificado"),
     ("Récord Guinness: más penaltis fallados por un jugador en un partido internacional",
      "Guinness World Records (guinnessworldrecords.com/world-records/72469); FourFourTwo / Yahoo Sports UK",
-     "pendiente"),
+     "verificado"),
 ]
