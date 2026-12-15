@@ -93,7 +93,7 @@ def gps(x, y, s, t, mode="ls"):
 def s0(t, a, W, D):  # hook: neon city, boat appears
     k = ease((t - wt(W, "barco", D * 0.3)) / 0.5)
     return (boat(540, 1250, 0.9 * k, t)
-            + badge(540, 560, ease((t - wt(W, "guiño", D * 0.6)) / 0.4), "¡GUIÑO A GTA V!", fs=60, rot=-4)
+            + badge(540, 1480, ease((t - wt(W, "guiño", D * 0.6)) / 0.4), "¡GUIÑO A GTA V!", fs=60, rot=-4)
             + person(860, 1740, 0.45, flip=True, face="shock" if k > 0.5 else "smile",
                      mouth=a if a > 0.05 else None, **GIRL))
 
@@ -102,7 +102,7 @@ def s1(t, a, W, D):  # Jason's yard in the Keys
     k = ease((t - wt(W, "velero", D * 0.5)) / 0.5)
     return (keys_yard()
             + boat(380, 1420, 0.75 * k, t, rock=False)
-            + badge(540, 260, ease((t - wt(W, "cayos", D * 0.4)) / 0.4), "LOS CAYOS DE LEONIDA", fill=CYAN, fs=52,
+            + badge(540, 1000, ease((t - wt(W, "cayos", D * 0.4)) / 0.4), "LOS CAYOS DE LEONIDA", fill=CYAN, fs=52,
                     rot=-3)
             + person(900, 1800, 0.45, flip=True, face="smile", mouth=a if a > 0.05 else None,
                      hands=((-170, -80), (170, -80)), **GUY))
@@ -112,7 +112,7 @@ def s2(t, a, W, D):  # climb to the helm
     z = ease((t - wt(W, "timón", D * 0.4)) / 0.6)
     return (keys_yard()
             + boat(540, 1450, 0.75 + 0.5 * z, t, rock=False)
-            + badge(540, 260, ease((t - wt(W, "pantalla", D * 0.7)) / 0.4), "MIRA EL GPS", fill=GOLD, fs=60, rot=3)
+            + badge(540, 1620, ease((t - wt(W, "pantalla", D * 0.7)) / 0.4), "MIRA EL GPS", fill=GOLD, fs=60, rot=3)
             + person(180, 1800, 0.45, face="shock", hands=((-150, -120), (150, -120)), **GIRL))
 
 
@@ -129,7 +129,7 @@ def s3(t, a, W, D):  # GPS: not Leonida -> Los Santos
 def s4(t, a, W, D):  # theory + Rockstar silent
     m = ease((t - wt(W, "Máikel", D * 0.3)) / 0.4)
     r = ease((t - wt(W, "Rocstar", D * 0.7)) / 0.4)
-    return (boat(540, 900, 0.8, t)
+    return (boat(540, 1000, 0.7, t)
             + badge(540, 1150, m, "¿EL BARCO DE MICHAEL?", fill=GOLD, fs=52, rot=-2)
             + badge(540, 1350, r, "ROCKSTAR NO LO CONFIRMA", fill="#fff", fs=46, rot=2)
             + badge(540, 1550, r, "LO HALLARON LOS FANS", fill=PINK, ink="#fff", fs=50, rot=-3))
