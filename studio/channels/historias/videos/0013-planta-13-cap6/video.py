@@ -715,8 +715,8 @@ def lift_inside_fogged():
     return bg_lift() + '<rect x="300" y="340" width="480" height="900" rx="10" fill="#e9ecef" opacity=".75"/>'
 
 
-def finger(x, y, k=1.0):
-    return (f'<g opacity="{k:.2f}"><rect x="{x - 22}" y="{y}" width="44" height="150" rx="22" fill="#c68642" '
+def finger(x, y, k=1.0, s=1.0):
+    return (f'<g opacity="{k:.2f}" transform="translate({x},{y}) scale({s}) translate({-x},{-y})"><rect x="{x - 22}" y="{y}" width="44" height="150" rx="22" fill="#c68642" '
             f'stroke="#111" stroke-width="5"/><ellipse cx="{x}" cy="{y + 18}" rx="14" ry="10" fill="#f1c27d"/></g>')
 
 
@@ -764,8 +764,7 @@ def s0(t, a, W, D):  # recap: 5 p.m., the 13 lit by itself, something comes down
     g = 0.6 + 0.4 * math.sin(t * 6)
     o = [panel(540, 1060, 0.85, show13=1.0, lit13=True, glow=g),
          hugo(170, 1700, 0.5, face="shock", hands=((-160, -60), (160, -60))),
-         vega(910, 1700, 0.5, flip=True, face="shock", hands=((-160, -60), (160, -60))),
-         clock(540, 330, "17:00", ease(t / 0.4), 0.7, col=GOLD)]
+         vega(910, 1700, 0.5, flip=True, face="shock", hands=((-160, -60), (160, -60)))]
     if t >= tb:
         floors = ("13", "12", "11", "10", "9", "8", "7")
         fl = floors[min(len(floors) - 1, int((t - tb) / 0.35))]
@@ -785,16 +784,16 @@ def s1(t, a, W, D):  # empty lift; fogged mirror: "DOS A LA VEZ"
         if t >= tv:
             o.append(text_pop("VACÍO", 540, 1760, ease((t - tv) / 0.3), size=110, fill="#fff"))
     else:
-        o.append(mirror(540, 900, 820, 1240, fog=1.6))
+        o.append(mirror(540, 960, 820, 1100, fog=1.6))
         if t >= tw:
             msg1, msg2 = "DOS A", "LA VEZ"
             n = int(11 * ease((t - tw) / max(0.6, D - tw - 0.8)))
             dr = ease((t - tw - 1.0) / 1.5) if t > tw + 1.0 else 0.0
-            o.append(fog_write(540, 820, msg1, n=n, size=170, drips=dr))
-            o.append(fog_write(540, 1060, msg2, n=n - 5, size=170, drips=dr))
+            o.append(fog_write(540, 880, msg1, n=n, size=170, drips=dr))
+            o.append(fog_write(540, 1110, msg2, n=n - 5, size=170, drips=dr))
             if n < 11:
                 fx = 360 + 360 * ((n % 6) / 5)
-                o.append(finger(fx, 860 if n < 5 else 1100, 0.9))
+                o.append(finger(fx, 920 if n < 5 else 1150, 0.9))
         o.append(hugo(540, 1740, 0.45, face="shock", hands=((-160, -60), (160, -60))))
     return "".join(o)
 
@@ -811,11 +810,11 @@ def s2(t, a, W, D):  # Vega gets the rule: one on each side, pressing 13 at the 
     o.append(f'<line x1="540" y1="560" x2="540" y2="1090" stroke="#fff" stroke-width="6" stroke-dasharray="20 18" opacity="{kl:.2f}"/>')
     if t >= td:
         bx, by = 62 * s, -292 * s + 820
-        o.append(f'<g style="filter:grayscale(1)">{finger(280 + bx, by - 6, 1.0)}</g>')
-        o.append(finger(800 + bx, by - 6, 1.0))
+        o.append(f'<g style="filter:grayscale(1)">{finger(280 + bx, by - 4, 1.0, 0.45)}</g>')
+        o.append(finger(800 + bx, by - 4, 1.0, 0.45))
         o.append(text_pop("UNO A CADA LADO", 540, 1230, ease((t - td) / 0.3), size=86, fill=GOLD))
     if t >= ta:
-        o.append(text_pop("¡A LA VEZ!", 540, 330, ease((t - ta) / 0.3), size=110, fill=RED))
+        o.append(text_pop("¡A LA VEZ!", 540, 1390, ease((t - ta) / 0.3), size=110, fill=RED))
     return "".join(o)
 
 
@@ -830,7 +829,7 @@ def s3(t, a, W, D):  # Sole cries: grandpa had promised to go up with Irene that
         k = ease((t - ta) / 0.5)
         o.append(grandpa_portrait(290, 820, k, 0.62, tilt=-4))
         o.append(old_photo(790, 820, k, 0.7, tilt=5))
-        o.append(text_pop("LA NOCHE DEL 13/12/1996", 540, 420, k, size=58, fill="#fff"))
+        o.append(text_pop("LA NOCHE DEL 13/12/1996", 540, 1440, k, size=52, fill="#fff"))
         o.append(sole(540, 1680, 0.55, face="sad", hands=((-120, -150), (120, -150))))
         o.append(tears(540, 1680 - 55, t, 1.0))
         o.append(speech(540, 1200, "IBA A SUBIR CON ELLA", k, w=760, size=56))
@@ -848,7 +847,7 @@ def s4(t, a, W, D):  # Irene waited for "a Hugo"; tonight Sole goes up with Hugo
                                k=ease(t / 0.4)))
         o.append(text_pop("ESPERABA A «SU» HUGO", 540, 1560, ease((t - 0.6) / 0.4) if t > 0.6 else 0.0, size=74, fill=RED))
     else:
-        o.append(clock(540, 420, "00:13", ease((t - tn) / 0.4), 0.9, col=RED))
+        o.append(clock(540, 640, "00:13", ease((t - tn) / 0.4), 0.9, col=RED))
         o.append(sole(380, 1600, 0.62, face="smile", hands=((-150, 140), (180, -40))))
         o.append(hugo(720, 1640, 0.58, flip=True, face="shock", hands=((-150, 140), (150, 140))))
         o.append(speech(420, 900, "ESTA NOCHE SUBO CONTIGO", ease((t - tn) / 0.4), w=880, size=50))
@@ -864,9 +863,10 @@ def s5(t, a, W, D):  # 00:13 on the 7th floor landing: the lift goes past withou
     floors = ("3", "4", "5", "6", "7", "8", "9")
     i = min(len(floors) - 1, int(t / (D / len(floors))))
     cab_y = 1800 - 2600 * max(0.0, min(1.0, (t - tp + 0.6) / 1.4)) if t >= tp - 0.6 else 2400
-    o = [landing_doors(cab_y, cabin(500, 580, 560)),
-         indicator(540, 330, floors[i], 0.6, col=AMBER, arrow=True, t=t),
-         clock(540, 140, "00:13", 1.0, 0.6, col=RED),
+    o = [landing_doors(cab_y, cabin(500, 580, 560)
+                       + f'<circle cx="548" cy="-120" r="30" fill="#5a3825"/><rect x="522" y="-90" width="52" height="150" rx="16" fill="{GOLD}"/>'
+                       + f'<rect x="512" y="-40" width="26" height="34" fill="{NOTE_BLUE}"/>'),
+         indicator(870, 560, floors[i], 0.45, col=AMBER, arrow=True, t=t),
          hugo(170, 1720, 0.5, face="shock" if t >= tp else "sad", hands=((-150, 140), (150, 140))),
          sole(910, 1720, 0.5, flip=True, face="shock" if t >= tp else "sad", hands=((-150, 140), (150, 140)))]
     if t >= tl:

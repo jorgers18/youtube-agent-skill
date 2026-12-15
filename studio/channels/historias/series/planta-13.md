@@ -1,6 +1,6 @@
 # Planta 13 — ficha de la serie
 
-Serie 2 del canal · 7 capítulos · empezada el 10/12/2026 · estado: **capítulos 1 a 5 escritos (preview)**.
+Serie 2 del canal · 7 capítulos · empezada el 10/12/2026 · estado: **capítulos 1 a 6 escritos (preview)**.
 
 ## Premisa
 El edificio de Hugo tiene doce plantas. Pero a las 00:13, en el ascensor aparece un botón 13 que no existe. Quien lo
@@ -65,3 +65,15 @@ pulsa **solo** sube a una planta fuera del tiempo, en blanco y negro, donde una 
   (Aún no se sabe: qué/quién baja —cap. 6: el ascensor llega vacío con "DOS A LA VEZ" en el espejo empañado—, la regla
   de "dos a la vez", cómo llegó el cuaderno a manos del abuelo ni por qué Irene esperaba a "Hugo": probablemente
   esperaba al abuelo, su vecino; dejarlo para el cap. 6 o el final.)
+- Cap. 6: el ascensor llega **vacío**; en el espejo empañado alguien ha escrito con el dedo **"DOS A LA VEZ"**. Vega
+  entiende la regla: para sacar a alguien hay que pulsar el 13 **a la vez, uno dentro de la planta 13 y otro en el
+  ascensor de verdad** ("uno a cada lado"). Sole lee el espejo y llora: **la noche del 13/12/1996 el abuelo Hugo había
+  prometido subir con Irene, y no llegó**; por eso Irene esperaba "a un Hugo" (esperaba al abuelo, su vecino del 13B:
+  pregunta resuelta). Sole decide subir con Hugo esa noche; a Vega le dicen que se quede en casa. A las **00:13**, en el
+  rellano de la **7ª**, el ascensor no se para: pasa de largo subiendo, y por la mirilla de cristal de la puerta ven a
+  **Vega, sola, con el cuaderno azul de Irene, pulsando el 13** (cliffhanger).
+  (Para el cap. 7, FINAL: por qué subió Vega —p. ej. para que Hugo no subiera solo/para cumplir lo de "que no venga
+  solo"—; ojo: Vega sube sola, así que también deja su reflejo; quién escribió "DOS A LA VEZ" (Irene, desde dentro);
+  Hugo sube (solo, en el siguiente viaje) y desde dentro Hugo/Vega/Irene pulsan el 13 a la vez que Sole en el ascensor
+  real; vuelven todos, reflejos recuperados; Irene sigue con 15 años; el 13 desaparece; gancho final del botón "-1".
+  Opcional: un guiño al abuelo, que por fin "cumple" su promesa a través de su nieto.)
