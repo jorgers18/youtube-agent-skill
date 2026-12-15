@@ -137,7 +137,7 @@ def s3(t, a, W, D):  # keeper dives and catches on "para"; "¡PARADO!" board
         out += player(540 + 200 * k, 1000 - 30 * k, 0.5, face="joy", tilt=70 * k,
                       hands=((-185, -110), (185, -110)), **COLK)
         out += ball_svg(540 + 380 * k, 1700 - 830 * k, 50, rot=t * 400)
-        out += board(540, 470, "¡PARADO!", 0.3 + 0.6 * ease((t - tp) / 0.3), col="#e63946", w=760, fs=110)
+        out += board(540, 620, "¡PARADO!", 0.3 + 0.6 * ease((t - tp) / 0.3), col="#e63946", w=760, fs=110)
     out += misses(540, 1830, 3 if t >= tp else 2, 0.5)
     return out
 
@@ -146,7 +146,7 @@ def s4(t, a, W, D):  # scoreboard background; Palermo sad; record board on "Guin
     tg = wa(W, ["guinness", "guines", "récords", "records"], D * 0.7)
     out = player(540, 1500, 0.55, face="sad", mouth=m(a), pose="sad", **PAL)
     if t >= tg:
-        out += board(540, 560, "RÉCORD GUINNESS", 0.3 + 0.6 * ease((t - tg) / 0.3), w=980, fs=96)
+        out += board(540, 670, "RÉCORD GUINNESS", 0.3 + 0.45 * ease((t - tg) / 0.3), w=980, fs=96)
     return out
 
 
