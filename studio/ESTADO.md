@@ -62,5 +62,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - 14/12 15:00: entregados deportes 0020-escorpion, gta6 0020-gorras-mario, curiosidades 0012-francia-mas-husos-horarios, historias "Planta 13" cap 5.
 
+- 15/12 15:00: entregados deportes 0021-tres-penaltis, gta6 0021-barco-michael, curiosidades 0013-himno-espana-sin-letra, historias "Planta 13" cap 6.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
