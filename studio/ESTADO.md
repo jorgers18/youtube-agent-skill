@@ -64,5 +64,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - 15/12 15:00: entregados deportes 0021-tres-penaltis, gta6 0021-barco-michael, curiosidades 0013-himno-espana-sin-letra, historias "Planta 13" cap 6.
 
+- 16/12 15:00: entregados deportes 0022-servilleta-messi, gta6 0022-ovni-abduccion, curiosidades 0014-caballito-mar-papa-embarazado, historias "Planta 13" cap 7 (final).
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
