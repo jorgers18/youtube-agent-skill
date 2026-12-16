@@ -926,16 +926,16 @@ def s5(t, a, W, D):  # reflections come back one by one; the 13 fades for ever; 
 
 def s6(t, a, W, D):  # final hook: a "-1" button that was never there lights up under the panel
     tn = wt(W, "menos", D * 0.75)
-    o = [mirror(540, 790, 480, 900, inner=hugo(540, 1080, 0.55, face="smile", hands=((-150, 140), (150, 140)))),
+    o = [mirror(440, 790, 480, 900, inner=hugo(420, 1080, 0.55, face="smile", hands=((-150, 140), (150, 140)))),
          '<rect x="0" y="0" width="1080" height="1920" fill="#000" opacity=".35"/>',
-         panel(540, 940, 0.7),
-         text_pop("FIN", 540, 520, ease(t / 0.4), size=150, fill="#fff")]
+         panel(840, 1000, 0.6),
+         text_pop("FIN", 540, 600, ease(t / 0.4), size=150, fill="#fff")]
     if t >= tn:
         k = ease((t - tn) / 0.4)
         g = 0.6 + 0.4 * math.sin(t * 7)
         o.append(f'<g opacity="{k:.2f}">'
-                 f'<rect x="440" y="1310" width="200" height="200" rx="20" fill="#adb5bd" stroke="#6c757d" stroke-width="8"/>'
-                 + button(540, 1410, "-1", r=60, lit=True, glow=g) + '</g>')
+                 f'<rect x="740" y="1310" width="200" height="200" rx="20" fill="#adb5bd" stroke="#6c757d" stroke-width="8"/>'
+                 + button(840, 1410, "-1", r=60, lit=True, glow=g) + '</g>')
         o.append(text_pop("¿-1?", 540, 1720, k, size=150, fill=RED))
         o.append(flicker(t, 0.15))
     return "".join(o)
