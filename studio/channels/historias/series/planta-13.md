@@ -1,6 +1,6 @@
 # Planta 13 — ficha de la serie
 
-Serie 2 del canal · 7 capítulos · empezada el 10/12/2026 · estado: **capítulos 1 a 6 escritos (preview)**.
+Serie 2 del canal · 7 capítulos · empezada el 10/12/2026 · estado: **SERIE COMPLETA: capítulos 1 a 7 escritos (preview), cap. 7 = final (16/12/2026)**.
 
 ## Premisa
 El edificio de Hugo tiene doce plantas. Pero a las 00:13, en el ascensor aparece un botón 13 que no existe. Quien lo
@@ -77,3 +77,12 @@ pulsa **solo** sube a una planta fuera del tiempo, en blanco y negro, donde una 
   Hugo sube (solo, en el siguiente viaje) y desde dentro Hugo/Vega/Irene pulsan el 13 a la vez que Sole en el ascensor
   real; vuelven todos, reflejos recuperados; Irene sigue con 15 años; el 13 desaparece; gancho final del botón "-1".
   Opcional: un guiño al abuelo, que por fin "cumple" su promesa a través de su nieto.)
+- Cap. 7 (FINAL, 0014-planta-13-cap7, 16/12/2026): el ascensor vuelve vacío; Hugo sube solo y arriba, en blanco y negro,
+  le esperan Irene y **Vega (en gris)**. Por qué subió Vega: **"Subí primero para que no vinieras solo"** (cumple el
+  "que no venga solo" del cuaderno); "Tú subes por tu abuelo. Yo subo por ti". Irene cuenta hasta tres: arriba los tres
+  pulsan el 13 y abajo Sole lo pulsa en el ascensor real, **a la vez**. Las puertas se abren en el portal **a color**;
+  Sole abraza a Irene, que **sigue teniendo 15 años** treinta años después. En el espejo del portal **vuelven los
+  reflejos** uno a uno (Hugo, Vega, Irene); el **botón 13 se apaga para siempre**; "un Hugo había cumplido la promesa"
+  (guiño al abuelo). Gancho final: esa noche, en el panel, se enciende un botón **"-1"** que nunca había estado ahí.
+  CTA: "¡Sígueme: mañana empieza una historia nueva!".
+  (Hilos sueltos para un posible spin-off: el botón "-1"; quién escribió "DOS A LA VEZ" queda implícito: Irene.)
