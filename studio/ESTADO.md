@@ -66,5 +66,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - 16/12 15:00: entregados deportes 0022-servilleta-messi, gta6 0022-ovni-abduccion, curiosidades 0014-caballito-mar-papa-embarazado, historias "Planta 13" cap 7 (final).
 
+- 17/12 15:00: entregados deportes 0023-ovacion-ronaldinho, gta6 0023-casa-dexter, curiosidades 0015-primer-bug-polilla, historias "Radio Somonte" cap 1 (serie nueva).
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6

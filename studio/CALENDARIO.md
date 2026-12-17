@@ -34,6 +34,7 @@ con al menos 2 días (4 tandas) planificados por delante. Nunca repetir tema ent
 | 2026-12-14 | 15:00 | 0020-escorpion | 0020-gorras-mario | 0012-francia-mas-husos-horarios | 0012 Planta 13 cap 5 | entregado |
 | 2026-12-15 | 15:00 | 0021-tres-penaltis | 0021-barco-michael | 0013-himno-espana-sin-letra | 0013 Planta 13 cap 6 | entregado |
 | 2026-12-16 | 15:00 | 0022-servilleta-messi | 0022-ovni-abduccion | 0014-caballito-mar-papa-embarazado | 0014 Planta 13 cap 7 (final) | entregado |
-| 2026-12-17 | 15:00 | 0023 (idea nueva) | 0023 (Easter egg del juego) | 0015 (nueva) | 0015 serie nueva, cap 1 | planificado |
+| 2026-12-17 | 15:00 | 0023-ovacion-ronaldinho | 0023-casa-dexter | 0015-primer-bug-polilla | 0015 Radio Somonte cap 1 | entregado |
+| 2026-12-18 | 15:00 | 0024 (idea nueva) | 0024 (Easter egg del juego) | 0016 (nueva) | 0016 Radio Somonte cap 2 | planificado |
 
 > Desde el 9/12/2026: una sola tanda diaria, entregada a las 15:00 (Madrid).
