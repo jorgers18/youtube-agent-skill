@@ -130,7 +130,7 @@ def s1(t, a, W, D):  # Washington Island street, building
     k = ease((t - wt(W, "bloque", D * 0.5)) / 0.5)
     return (street(t)
             + building(540, 1180, 0.95, t, lit=k)
-            + badge(540, 680, ease((t - wt(W, "jugadores", D * 0.2)) / 0.4), "WASHINGTON ISLAND", fill=PINK, ink="#fff",
+            + badge(540, 1380, ease((t - wt(W, "jugadores", D * 0.2)) / 0.4), "WASHINGTON ISLAND", fill=PINK, ink="#fff",
                     fs=54, rot=-3)
             + car(-300 + 1680 * ((t * 0.2) % 1), 1560, 0.5, color=CYAN, wheel_rot=-t * 600)
             + person(860, 1760, 0.42, flip=True, face="joy", mouth=a if a > 0.05 else None,
