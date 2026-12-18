@@ -34,3 +34,8 @@
 - GTA 6: desde el 5/12/2026 los vídeos son sobre **Easter eggs o temas con potencial viral** (elige el productor) (ver `channels/gta6/CANAL.md`).
 - **8/12/2026**: GTA 6 = solo Easter eggs DENTRO DEL JUEGO, nada sobre tráileres (ver `channels/gta6/CANAL.md`).
 - **6/12/2026**: canal infantil PARADO. Canales nuevos (voz em_santa): `curiosidades` (curiosidad real por vídeo) e `historias` (ficción por capítulos con cliffhanger; fichas en `channels/historias/series/`). Agentes `productor-curiosidades` y `productor-historias`. Nombres: "El Dato Loco" (curiosidades) y "Continuará..." (historias). En las tandas diarias desde el 6/12 17:00: 4 vídeos por tanda (fútbol, GTA 6, curiosidades, historias).
+
+## Crecimiento (18/12/2026)
+- Orden del dueño: "tú mandas, haz todo lo posible para pegar el subidón". Reglas en `studio/CRECIMIENTO.md`, obligatorias para todos los vídeos desde el 19/12. Agentes productores y tarea programada actualizados.
+- `upload.md` ahora incluye comentario fijado (META pinned), vídeo relacionado (META related) y hora recomendada.
+- Recopilaciones largas: `studio/engine/recopilacion.sh`; última hecha el 18/12 (historias 0001-0014, curiosidades 0001-0016, fútbol 0001-0024, GTA 0015-0024).

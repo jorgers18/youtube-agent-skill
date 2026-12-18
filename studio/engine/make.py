@@ -116,6 +116,12 @@ def cmd_check(vd):
 def cmd_kit(vd):
     _, o = paths(vd); v = core.load_video(vd); m = v.META; ch = core.load_channel(vd)
     tags = ", ".join(m.get("tags", []))
+    hora = {"deportes": "18:00", "gta6": "18:30", "curiosidades": "19:00", "historias": "20:00"}
+    slug = os.path.basename(os.path.dirname(os.path.dirname(os.path.abspath(vd))))
+    extra = ""
+    if m.get("pinned"): extra += f"\n## Comentario fijado\n{m['pinned']}\n"
+    if m.get("related"): extra += f"\n## Vídeo relacionado (enlazar desde el Short)\n{m['related']}\n"
+    if slug in hora: extra += f"\n## Hora recomendada de subida\n{hora[slug]} (Madrid)\n"
     md = f"""# Paquete de subida
 
 **Canal:** {ch['name']}
@@ -132,7 +138,7 @@ def cmd_kit(vd):
 
 ## Etiquetas
 {tags}
-
+{extra}
 ## Ajustes en YouTube Studio
 - Público: **{'Contenido para niños (made for kids): SÍ' if m.get('made_for_kids') else 'No es contenido para niños'}**
 - Contenido alterado o sintético: **Sí** (voz generada por IA)

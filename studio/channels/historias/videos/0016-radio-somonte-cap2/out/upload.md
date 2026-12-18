@@ -15,6 +15,9 @@ Nora y su primo Dani cruzan el barro del embalse hasta la torre de Somonte, el p
 ## Etiquetas
 misterio, historias, historia de misterio, suspense, serie, capítulo 2, radio somonte, pueblo sumergido, embalse, campana, torre, historias cortas, ficción, shorts
 
+## Hora recomendada de subida
+20:00 (Madrid)
+
 ## Ajustes en YouTube Studio
 - Público: **No es contenido para niños**
 - Contenido alterado o sintético: **Sí** (voz generada por IA)
