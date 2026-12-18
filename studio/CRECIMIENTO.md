@@ -42,7 +42,9 @@ Obligatorio para TODOS los vídeos de todos los canales desde la tanda del 19/12
 ## 8. Paquete de subida (`upload.md`)
 - `META["pinned"]`: comentario fijado con pregunta + aviso del siguiente vídeo/capítulo.
 - `META["related"]`: vídeo relacionado al que enlazar desde el Short (capítulo anterior, recopilación).
-- Hora recomendada de subida (Madrid): fútbol 18:00, GTA 6 18:30, curiosidades 19:00, historias 20:00
+- Volumen: 2 Shorts al día por canal desde el 19/12/2026 (A y B).
+- Hora recomendada de subida (Madrid), A / B: fútbol 18:00 / 21:00, GTA 6 18:30 / 21:30, curiosidades 19:00 / 22:00,
+  historias 20:00 / 22:30
   (pillan España por la tarde y Latinoamérica a mediodía). Revisar con los datos de YouTube Studio.
 
 ## 9. Vídeos largos (recopilaciones)

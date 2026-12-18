@@ -15,7 +15,8 @@
 - Fútbol: CTA "¿A que no lo sabías? Sígueme…" (Kokoro dice mal "¿Lo sabías?").
 
 ## Entregas diarias
-- **Desde el 9/12/2026: UNA sola tanda al día** (la antigua de las 17:00), entregada a las **15:00** hora de Madrid, 4 vídeos (uno por canal activo).
+- **Desde el 19/12/2026: 8 vídeos al día (2 por canal, A y B)**, misma tanda única de las 15:00, tarea a las 13:23 Madrid (orden del dueño 18/12: "tú decides en todo, no hace falta que me preguntes" → decidir y hacer, sin preguntar).
+- Antes: **desde el 9/12/2026: UNA sola tanda al día** (la antigua de las 17:00), entregada a las **15:00** hora de Madrid, 4 vídeos (uno por canal activo).
 - Tarea programada que dispara en ESTA sesión: `trig_01UJ9RQWvtD8f4aydzh9TfQD` (arranca 13:53). La de las 8:00 (`trig_01MGnUD6SWjgi3Mcnk9triEn`) está DESACTIVADA. Siguen `studio/RUTINA_DIARIA.md`.
 - Entregas: `zips/entregas/AAAA-MM-DD_15h_<Canal>.mp4`.
 - Cada entrega: los 3 vídeos + por vídeo título, descripción para copiar, etiquetas y si es "contenido para niños".
@@ -39,3 +40,4 @@
 - Orden del dueño: "tú mandas, haz todo lo posible para pegar el subidón". Reglas en `studio/CRECIMIENTO.md`, obligatorias para todos los vídeos desde el 19/12. Agentes productores y tarea programada actualizados.
 - `upload.md` ahora incluye comentario fijado (META pinned), vídeo relacionado (META related) y hora recomendada.
 - Recopilaciones largas: `studio/engine/recopilacion.sh`; última hecha el 18/12 (historias 0001-0014, curiosidades 0001-0016, fútbol 0001-0024, GTA 0015-0024).
+- Recopilaciones: títulos/descripciones en `studio/RECOPILACIONES.md`.

@@ -116,7 +116,8 @@ def cmd_check(vd):
 def cmd_kit(vd):
     _, o = paths(vd); v = core.load_video(vd); m = v.META; ch = core.load_channel(vd)
     tags = ", ".join(m.get("tags", []))
-    hora = {"deportes": "18:00", "gta6": "18:30", "curiosidades": "19:00", "historias": "20:00"}
+    hora = {"deportes": "18:00 si es el A / 21:00 si es el B", "gta6": "18:30 si es el A / 21:30 si es el B",
+            "curiosidades": "19:00 si es el A / 22:00 si es el B", "historias": "20:00 si es el A / 22:30 si es el B"}
     slug = os.path.basename(os.path.dirname(os.path.dirname(os.path.abspath(vd))))
     extra = ""
     if m.get("pinned"): extra += f"\n## Comentario fijado\n{m['pinned']}\n"

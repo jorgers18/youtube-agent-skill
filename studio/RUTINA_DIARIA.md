@@ -1,6 +1,7 @@
-# Rutina diaria (desde el 9/12/2026: UNA tanda al día, arranca 13:53 y se entrega a las 15:00, hora de Madrid)
+# Rutina diaria (desde el 19/12/2026: UNA tanda al día, arranca 13:23 y se entrega a las 15:00, hora de Madrid)
 
-Objetivo: tener a las 15:00 (Madrid) los 4 vídeos del día (uno por canal activo) y mandárselos al dueño. Nunca publicar.
+Objetivo: tener a las 15:00 (Madrid) los 8 vídeos del día (DOS por canal activo: "A" y "B") y mandárselos al dueño. Nunca publicar.
+Todos siguen `studio/CRECIMIENTO.md`. Nombres: `zips/entregas/AAAA-MM-DD_15h_<Canal>_A.mp4` y `_B.mp4`.
 
 1. **Preparar**: las tareas se ejecutan en la sesión principal del estudio (desde el 3/12/2026), que ya tiene acceso de
    escritura al repositorio y el entorno instalado en `STUDIO_HOME`. Rama `claude/youtube-agent-skill-plugin-wkqwx6` actualizada; `bash studio/setup.sh` (STUDIO_HOME por
