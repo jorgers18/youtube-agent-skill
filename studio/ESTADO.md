@@ -68,5 +68,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - 17/12 15:00: entregados deportes 0023-ovacion-ronaldinho, gta6 0023-casa-dexter, curiosidades 0015-primer-bug-polilla, historias "Radio Somonte" cap 1 (serie nueva).
 
+- 18/12 15:00 entregado: deportes 0024-primera-roja, gta6 0024-sombrero-vaquero, curiosidades 0016-jingle-bells-espacio, historias 0016 Radio Somonte cap 2.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
