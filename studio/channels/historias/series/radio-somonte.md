@@ -1,6 +1,6 @@
 # Radio Somonte — ficha de la serie
 
-Serie 3 del canal · 7 capítulos · empezada el 17/12/2026 · estado: **cap. 1 escrito (preview)**.
+Serie 3 del canal · 7 capítulos · empezada el 17/12/2026 · estado: **caps. 1-2 escritos (preview)**.
 
 ## Premisa
 Un verano de sequía, el embalse deja asomar la torre de Somonte, el pueblo que el agua cubrió en 1969. Nora encuentra
@@ -34,3 +34,7 @@ nombre. Misterio de pueblo sumergido, con explicación humana al final (sin fant
 - Cap. 1: sequía; el embalse baja y asoma la torre del pueblo sumergido de Somonte; Nora encuentra una radio vieja en el
   barro, sin pilas; a medianoche se enciende sola: "Aquí Radio Somonte"; la voz dice su nombre y le pide que vaya mañana
   a la torre y que no se lo diga a su abuelo. (Aún no aparecen Dani ni Julián en escena; nada de Tomás, la llave ni la ermita.)
+- Cap. 2: Nora se lo cuenta a su primo Dani (experto en radios), que la acompaña; cruzan el barro hasta la torre;
+  dentro hay una llave oxidada en el suelo y en la pared, con tiza reciente, "Julián, toca la campana"; Nora sabe que
+  Julián es su abuelo. La torre no tiene campana desde 1969… y aun así suena (cliffhanger). Llave aún sin identificar;
+  Julián todavía no ha aparecido en escena; nada de Tomás ni de la ermita.
