@@ -150,12 +150,12 @@ META = dict(
 facts = [
     ("Las tarjetas amarilla y roja se usaron por primera vez en México 1970 y en ese Mundial no hubo ninguna roja",
      "History.com (G. Wakeman, 'yellow and red cards 1966 World Cup'); La Tercera ('A 50 años del día en que debutaron las tarjetas'); Billiken",
-     "pendiente"),
+     "verificado"),
     ("14-06-1974, Olímpico de Berlín: Alemania Federal 1-0 Chile (Breitner); Chile jugaba contra el anfitrión",
      "Guinness WR 482316; RedGol (12-05-2020); Cooperativa.cl (25-05-2006)",
-     "pendiente"),
+     "verificado"),
     ("Caszely responde con una patada a una entrada dura (de Vogts) y el árbitro Doğan Babacan le muestra la primera "
      "roja de la historia de los Mundiales (minuto 67/68/80 según fuente: omitido)",
      "Guinness WR 482316; La Tercera ('Penoso récord de Caszely'); FourFourTwo 'Players sent off at a World Cup'; Billiken",
-     "pendiente"),
+     "verificado"),
 ]
