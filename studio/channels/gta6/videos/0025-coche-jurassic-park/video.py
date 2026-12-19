@@ -118,8 +118,8 @@ def jungle(t):
 
 def s0(t, a, W, D):  # hook: the tour SUV + dino shadow, right now
     k = ease((t - wt(W, "coche", D * 0.4)) / 0.5)
-    return (dino(820, 1250, 0.9 * k, t, roar=0.5 + 0.5 * math.sin(t * 6), flip=True)
-            + roar_lines(560, 900, k)
+    return (dino(820, 1250, 0.9 * max(k, 0.7), t, roar=0.5 + 0.5 * math.sin(t * 6), flip=True)
+            + roar_lines(560, 900, max(k, 0.7))
             + tour_suv(420, 1500, 0.95, t)
             + badge(540, 1100, ease((t - wt(W, "Yurásic", D * 0.6)) / 0.4), "¿EL COCHE DE JURASSIC PARK?",
                     fs=50, rot=-4)
@@ -131,9 +131,9 @@ def s1(t, a, W, D):  # parked at a Millport house
     k = ease((t - wt(W, "aparcado", D * 0.3)) / 0.5)
     return (house_yard(t)
             + tour_suv(540 + 700 * (1 - k), 1440, 0.95, t, moving=k < 1)
-            + badge(540, 360, ease((t - wt(W, "jugadores", D * 0.1)) / 0.4), "LO HALLARON LOS JUGADORES",
+            + badge(540, 760, ease((t - wt(W, "jugadores", D * 0.1)) / 0.4), "LO HALLARON LOS JUGADORES",
                     fill="#fff", fs=46, rot=2)
-            + badge(540, 560, ease((t - wt(W, "Mílport", D * 0.5)) / 0.4), "MILLPORT", fill=PINK, ink="#fff",
+            + badge(540, 950, ease((t - wt(W, "Mílport", D * 0.5)) / 0.4), "MILLPORT", fill=PINK, ink="#fff",
                     fs=64, rot=-3)
             + person(900, 1820, 0.4, flip=True, face="joy", mouth=a if a > 0.05 else None,
                      hands=((-150, -120), (150, -120)), **GUY))
@@ -149,7 +149,7 @@ def s2(t, a, W, D):  # the plate: RAWWRR
              f'<text y="90" font-family="DejaVu Sans Mono" font-weight="bold" font-size="170" text-anchor="middle" '
              f'fill="#1d3557">RAWWRR</text></g>')
     return (plate
-            + footprint(200, 1350, 0.9 * r, -20) + footprint(420, 1560, 0.9 * r, 10)
+            + footprint(200, 1350, 0.9 * k, -20) + footprint(420, 1560, 0.9 * k, 10)
             + dino(860, 1560, 0.75 * r, t, roar=0.6 + 0.4 * math.sin(t * 9), flip=True)
             + roar_lines(560, 1400, r)
             + badge(540, 1240, r, "¡EL RUGIDO DEL DINO!", fs=56, rot=-3))
@@ -190,7 +190,7 @@ def s5(t, a, W, D):  # CTA, loops back to the hook image (SUV + dino)
 SCENES = [
     dict(bg=bg_neon_city(25), fn=s0, big="#25", h="El coche de Jurassic Park", sub="Easter egg del juego"),
     dict(bg='<rect width="1080" height="1920" fill="#90e0ef"/>', fn=s1, h="Aparcado en Millport",
-         sub="Lo hallaron los jugadores"),
+         sub="En una casa cualquiera"),
     dict(bg='<rect width="1080" height="1920" fill="#1d3557"/>', fn=s2, h="Matrícula: RAWWRR",
          sub="El rugido de un dinosaurio"),
     dict(bg='<rect width="1080" height="1920" fill="#ffd6a5"/>', fn=s3, h="Y hay otro",
@@ -213,7 +213,7 @@ META = dict(
           "GTA 6 secretos", "easter eggs GTA 6", "Millport", "Leonida"],
     made_for_kids=False,
     pinned="¿Qué película quieres que busque escondida en GTA 6? La más votada sale en un próximo Easter egg. "
-           "Mañana, el #26: una mansión de Red Dead donde vive... un perro.",
+           "Esta noche, el #26: una mansión de Red Dead donde vive... un perro.",
     related="Recopilación \"10 Easter eggs de GTA 6\" (zips/entregas/recopilaciones/GTA6_10-easter-eggs.mp4)",
 )
 
