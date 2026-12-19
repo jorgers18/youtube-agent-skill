@@ -70,5 +70,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - 18/12 15:00 entregado: deportes 0024-primera-roja, gta6 0024-sombrero-vaquero, curiosidades 0016-jingle-bells-espacio, historias 0016 Radio Somonte cap 2.
 
+- 19/12 15:00 entregado (primer día con 8 vídeos, A y B): deportes 0025-0026, gta6 0025-0026, curiosidades 0017-0018, historias Radio Somonte caps 3-4.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6

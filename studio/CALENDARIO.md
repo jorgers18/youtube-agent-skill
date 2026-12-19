@@ -38,7 +38,8 @@ con al menos 2 días (4 tandas) planificados por delante. Nunca repetir tema ent
 | 2026-12-16 | 15:00 | 0022-servilleta-messi | 0022-ovni-abduccion | 0014-caballito-mar-papa-embarazado | 0014 Planta 13 cap 7 (final) | entregado |
 | 2026-12-17 | 15:00 | 0023-ovacion-ronaldinho | 0023-casa-dexter | 0015-primer-bug-polilla | 0015 Radio Somonte cap 1 | entregado |
 | 2026-12-18 | 15:00 | 0024-primera-roja | 0024-sombrero-vaquero | 0016-jingle-bells-espacio | 0016 Radio Somonte cap 2 | entregado |
-| 2026-12-19 | 15:00 | A 0025 + B 0026 (ideas nuevas) | A 0025 + B 0026 (Easter eggs #25-#26) | A 0017 + B 0018 (Dato loco #17-#18) | A cap 3 + B cap 4 Radio Somonte (0017, 0018) | planificado |
+| 2026-12-19 | 15:00 | A 0025-cabezazo-zidane + B 0026-tregua-navidad | A 0025-coche-jurassic-park + B 0026-caseta-red-dead | A 0017-renos-ojos-azules + B 0018-mas-arboles-que-estrellas | A cap 3 + B cap 4 Radio Somonte (0017, 0018) | entregado |
 | 2026-12-20 | 15:00 | A 0027 + B 0028 | A 0027 + B 0028 | A 0019 + B 0020 | A cap 5 + B cap 6 Radio Somonte (0019, 0020) | planificado |
+| 2026-12-21 | 15:00 | A 0029 + B 0030 | A 0029 + B 0030 | A 0021 + B 0022 | A cap 7 final Radio Somonte (0021) + B cap 1 serie nueva (0022) + recopilación Radio Somonte completa | planificado |
 
 > Desde el 9/12/2026: una sola tanda diaria, entregada a las 15:00 (Madrid).

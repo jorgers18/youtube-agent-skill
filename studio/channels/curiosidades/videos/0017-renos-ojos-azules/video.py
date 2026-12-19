@@ -201,7 +201,7 @@ META = dict(
     tags=["curiosidades", "renos", "ojos de reno", "navidad", "Rudolf", "Ártico", "tapetum lucidum", "animales",
           "dato loco", "datos curiosos", "sabías que", "shorts"],
     made_for_kids=False,
-    pinned="¿Dorados o azules: de qué color se los pintarías a Rudolf? 👀🦌 Mañana, Dato loco #18: hay algo en la "
+    pinned="¿Dorados o azules: de qué color se los pintarías a Rudolf? 👀🦌 Esta noche, Dato loco #18: hay algo en la "
            "Tierra que supera a las estrellas de la galaxia. ¡Sígueme para no perdértelo!",
     related="Dato loco #16: La primera canción en el ESPACIO fue un VILLANCICO (0016-jingle-bells-espacio)",
 )
