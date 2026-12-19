@@ -1,6 +1,6 @@
 # Radio Somonte — ficha de la serie
 
-Serie 3 del canal · 7 capítulos · empezada el 17/12/2026 · estado: **caps. 1-2 escritos (preview)**.
+Serie 3 del canal · 7 capítulos · empezada el 17/12/2026 · estado: **caps. 1-4 escritos (preview)**; desde el 19/12/2026 salen 2 capítulos al día.
 
 ## Premisa
 Un verano de sequía, el embalse deja asomar la torre de Somonte, el pueblo que el agua cubrió en 1969. Nora encuentra
@@ -38,3 +38,10 @@ nombre. Misterio de pueblo sumergido, con explicación humana al final (sin fant
   dentro hay una llave oxidada en el suelo y en la pared, con tiza reciente, "Julián, toca la campana"; Nora sabe que
   Julián es su abuelo. La torre no tiene campana desde 1969… y aun así suena (cliffhanger). Llave aún sin identificar;
   Julián todavía no ha aparecido en escena; nada de Tomás ni de la ermita.
+- Cap. 3 (19/12/2026, A): huyen con la llave; el abuelo Julián la ve y se queda blanco: es la llave de su casa de
+  Somonte, la enterró él en 1969 (flashback sepia). A medianoche la radio le habla a él: "Julián, ¿has encontrado la
+  llave?". Julián reconoce la voz de Tomás, su mejor amigo… pero "Tomás se quedó en el pueblo cuando llegó el agua"
+  (cliffhanger). Aún no se dice por qué la enterró (la pelea) ni dónde está Tomás.
+- Cap. 4 (19/12/2026, B): Julián se encierra y no quiere hablar. A medianoche la radio solo dice números (42, 12, 3,
+  58); Dani ve que son coordenadas: la ermita abandonada de San Ciriaco, en el monte. Desde la ventana, una luz
+  parpadea allí arriba en morse: N-O-R-A (cliffhanger). Aún nadie ha subido a la ermita; la pelea sigue sin contarse.
