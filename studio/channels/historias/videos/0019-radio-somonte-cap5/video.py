@@ -1,0 +1,599 @@
+"""RADIO SOMONTE · CAPÍTULO 5 — "La ermita".
+
+Serie original de ficción (ficha: studio/channels/historias/series/radio-somonte.md). Resumen rapidísimo del cap. 4
+(la luz en el monte deletreó N-O-R-A); al amanecer Nora (con la cazadora del abuelo) y Dani suben a la ermita de
+San Ciriaco: antenas, una emisora encendida, té aún caliente y una pared llena de fotos de Julián de niño.
+Cliffhanger: pasos detrás y una voz de anciano: "Has tardado cincuenta años, Julián" (confunde a Nora por la cazadora).
+Misterio sin violencia.
+
+Ganchos candidatos (CRECIMIENTO.md §1):
+  1. "Una luz en el monte deletreó su nombre."            <- elegido (resumen rapidísimo del cliffhanger, 7 palabras)
+  2. "En la ermita abandonada, el té seguía caliente."
+  3. "Alguien llevaba cincuenta años esperando a su abuelo."
+
+Helpers de los caps. 2-4 copiados para que el archivo sea autónomo; dibujos nuevos: cazadora del abuelo, camino del
+monte al amanecer, interior de la ermita con antenas y emisora, taza humeante, pared de fotos, sombra en la puerta.
+"""
+import math
+import random
+from art import person
+from core import ease, wt
+
+TAG = "CAPÍTULO 5"
+
+LINES = [
+    "Una luz en el monte deletreó su nombre.",
+    "Al amanecer, Nora se puso la cazadora vieja del abuelo y subió con Dani hasta la ermita de San Ciriaco.",
+    "La puerta estaba abierta. Dentro no había polvo: había antenas, cables y una emisora encendida.",
+    "Sobre la mesa, una taza de té. Dani la tocó. Todavía estaba caliente.",
+    "En la pared, decenas de fotos del mismo niño. Nora lo reconoció: era su abuelo, de pequeño.",
+    "Entonces crujió el suelo a su espalda. Pasos lentos. Y una voz de anciano, temblando:",
+    "Has tardado cincuenta años, Julián.",
+    "Continuará... ¡Sígueme para el capítulo seis! ¿Quién crees que es? Comenta.",
+]
+
+TEAL, RED, GOLD, CYAN, PINK, AMBER = "#2a9d8f", "#e63946", "#ffd166", "#4cc9f0", "#f72585", "#ff9f1c"
+ORANGE, MUD = "#f3722c", "#6b4f3a"
+FONT = 'font-family="DejaVu Sans" font-weight="bold"'
+NORA_HAIR = "#3b2416"
+NORA = dict(skin="light", hair="short", haircol=NORA_HAIR, shirt=ORANGE, pants="#264653", shoes="#111")
+
+
+# ---------------------------------------------------------------- characters
+def nora(x, y, s=1.0, flip=False, tilt=0, **kw):
+    """Nora: long dark-brown hair behind the head, orange T-shirt."""
+    tr = f'translate({x},{y}) rotate({tilt}) scale({-s if flip else s},{s})'
+    back = (f'<g transform="{tr}"><path d="M-125 -120 Q-150 40 -108 120 L108 120 Q150 40 125 -120 Z" '
+            f'fill="{NORA_HAIR}"/></g>')
+    return back + person(x, y, s, flip=flip, tilt=tilt, **{**NORA, **kw})
+
+
+# ---------------------------------------------------------------- props
+def text_pop(txt, x, y, k, size=120, fill=PINK):
+    return (f'<g transform="translate({x},{y}) scale({0.6 + 0.4 * k:.2f})" opacity="{k:.2f}">'
+            f'<text x="0" y="0" {FONT} font-size="{size}" fill="{fill}" stroke="#111" stroke-width="9" '
+            f'paint-order="stroke" text-anchor="middle">{txt}</text></g>')
+
+
+def radio(x, y, s=1.0, on=0.0, muddy=False, open_back=False, t=0.0):
+    """1960s transistor radio: leather case, round speaker grille, dial window with a needle, telescopic antenna.
+    `on` lights the dial amber; `open_back` shows the empty battery slot."""
+    nx = -40 + 80 * ((math.sin(t * 1.7) + 1) / 2) if on > 0 else -30
+    o = [f'<g transform="translate({x},{y}) scale({s})">',
+         '<line x1="110" y1="-120" x2="200" y2="-330" stroke="#ced4da" stroke-width="10" stroke-linecap="round"/>',
+         '<circle cx="200" cy="-330" r="12" fill="#ced4da"/>',
+         '<rect x="-180" y="-130" width="360" height="250" rx="34" fill="#7f4f24" stroke="#3d2b1f" stroke-width="8"/>',
+         '<rect x="-160" y="-110" width="320" height="64" rx="12" fill="#2b2118"/>']
+    if on > 0:
+        o.append(f'<rect x="-160" y="-110" width="320" height="64" rx="12" fill="{AMBER}" opacity="{0.75 * on:.2f}"/>')
+    for i in range(9):
+        o.append(f'<line x1="{-140 + i * 35}" y1="-100" x2="{-140 + i * 35}" y2="{-86 if i % 2 else -76}" '
+                 f'stroke="#111" stroke-width="3"/>')
+    o.append(f'<line x1="{nx:.0f}" y1="-106" x2="{nx:.0f}" y2="-50" stroke="{RED}" stroke-width="6"/>')
+    o.append('<circle cx="-70" cy="40" r="62" fill="#3d2b1f"/>')
+    for r in (50, 36, 22, 8):
+        o.append(f'<circle cx="-70" cy="40" r="{r}" fill="none" stroke="#a68a64" stroke-width="5"/>')
+    o.append('<circle cx="90" cy="40" r="34" fill="#c9a227" stroke="#3d2b1f" stroke-width="6"/>'
+             '<line x1="90" y1="40" x2="90" y2="12" stroke="#3d2b1f" stroke-width="6"/>'
+             f'<text x="20" y="108" {FONT} font-size="22" fill="#e9d8a6" text-anchor="middle">SOMONTE 1960</text>')
+    if open_back:
+        o.append('<rect x="20" y="-30" width="130" height="70" rx="8" fill="#111" stroke="#adb5bd" stroke-width="4"/>'
+                 f'<text x="85" y="15" {FONT} font-size="30" fill="{RED}" text-anchor="middle">VACÍO</text>')
+    if muddy:
+        o.append(f'<path d="M-180 60 Q-120 20 -60 70 Q0 110 60 60 Q120 30 180 80 L180 120 L-180 120 Z" fill="{MUD}" '
+                 f'opacity=".85"/><circle cx="130" cy="-20" r="20" fill="{MUD}" opacity=".7"/>')
+    o.append('</g>')
+    return "".join(o)
+
+
+def waves(x, y, t, k=1.0, col=AMBER, n=4):
+    """Sound waves coming out of the radio."""
+    o = []
+    for i in range(n):
+        p = ((t * 0.9 + i / n) % 1.0)
+        o.append(f'<path d="M{x + 40 + p * 260:.0f} {y - 80 - p * 140:.0f} Q{x + 110 + p * 330:.0f} {y:.0f} '
+                 f'{x + 40 + p * 260:.0f} {y + 80 + p * 140:.0f}" stroke="{col}" stroke-width="10" fill="none" '
+                 f'stroke-linecap="round" opacity="{k * (1 - p):.2f}"/>')
+    return "".join(o)
+
+
+def tower(x, y, s=1.0, water=0.0, col="#8d7b68"):
+    """The drowned bell tower of Somonte: stone, empty bell arch, cross. `water` = how much of it is covered (0..1)."""
+    o = [f'<g transform="translate({x},{y}) scale({s})">',
+         f'<rect x="-90" y="-520" width="180" height="620" fill="{col}" stroke="#4a3f35" stroke-width="6"/>']
+    for r in range(8):
+        for c in range(3):
+            o.append(f'<rect x="{-84 + c * 60 + (30 if r % 2 else 0)}" y="{-500 + r * 75}" width="52" height="4" '
+                     f'fill="#4a3f35" opacity=".5"/>')
+    o.append('<path d="M-110 -520 L0 -640 L110 -520 Z" fill="#5e503f"/>'
+             '<path d="M-45 -470 L-45 -380 L45 -380 L45 -470 Q0 -520 -45 -470 Z" fill="#14110f"/>'
+             '<rect x="-6" y="-720" width="12" height="90" fill="#3d3d3d"/><rect x="-30" y="-700" width="60" height="12" fill="#3d3d3d"/>'
+             '<path d="M-90 60 L90 60 L90 100 L-90 100 Z" fill="#3e8e7e" opacity=".5"/>')
+    if water > 0:
+        h = 720 * water
+        o.append(f'<rect x="-100" y="{100 - h:.0f}" width="200" height="{h:.0f}" fill="#1d3557" opacity=".9"/>')
+    o.append('</g>')
+    return "".join(o)
+
+
+def water_line(y, t, col="#457b9d", amp=10, depth=None):
+    bot = 1920 if depth is None else y + depth
+    pts = " ".join(f"{x},{y + amp * math.sin(x / 70 + t * 2):.0f}" for x in range(0, 1100, 40))
+    return (f'<polygon points="0,{bot} {pts} 1080,{bot}" fill="{col}" opacity=".9"/>'
+            f'<polyline points="{pts}" stroke="#a8dadc" stroke-width="5" fill="none" opacity=".7"/>')
+
+
+def clock(x, y, txt, k=1.0, s=1.0, col=RED):
+    return (f'<g transform="translate({x},{y}) scale({s})" opacity="{k:.2f}">'
+            f'<rect x="-170" y="-70" width="340" height="140" rx="22" fill="#0b0b0f" stroke="#333" stroke-width="6"/>'
+            f'<text x="0" y="38" font-family="DejaVu Sans Mono" font-weight="bold" font-size="96" fill="{col}" '
+            f'text-anchor="middle">{txt}</text></g>')
+
+
+def sparkle(x, y, t, k=1.0):
+    r = 30 + 12 * math.sin(t * 8)
+    return (f'<g opacity="{k:.2f}"><path d="M{x} {y - r * 2:.0f} L{x + 10} {y - 10} L{x + r * 2:.0f} {y} L{x + 10} {y + 10} '
+            f'L{x} {y + r * 2:.0f} L{x - 10} {y + 10} L{x - r * 2:.0f} {y} L{x - 10} {y - 10} Z" fill="{GOLD}"/></g>')
+
+
+# ---------------------------------------------------------------- backgrounds
+def bg_reservoir(night=False, seed=3):
+    """Dry reservoir: cracked mud banks, mountains, low water, hot sky (or night)."""
+    random.seed(seed)
+    sky = ("#03071e", "#1b263b") if night else ("#f8961e", "#ffd6a5")
+    o = [f'<defs><linearGradient id="skyS{int(night)}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{sky[0]}"/>'
+         f'<stop offset="1" stop-color="{sky[1]}"/></linearGradient></defs>',
+         f'<rect width="1080" height="1920" fill="url(#skyS{int(night)})"/>']
+    if night:
+        for _ in range(50):
+            o.append(f'<circle cx="{random.randint(0, 1080)}" cy="{random.randint(0, 700)}" r="{random.choice((2, 3))}" '
+                     f'fill="#fff" opacity=".7"/>')
+        o.append('<circle cx="840" cy="260" r="70" fill="#f1faee"/>')
+    else:
+        o.append('<circle cx="820" cy="300" r="110" fill="#fff3b0"/>')
+    mc = "#2d3142" if night else "#9c6644"
+    o.append(f'<path d="M0 900 L200 620 L380 820 L560 560 L760 800 L920 640 L1080 860 L1080 1100 L0 1100 Z" fill="{mc}"/>')
+    o.append(f'<rect x="0" y="1000" width="1080" height="920" fill="{"#3a2e25" if night else "#b08968"}"/>')
+    for _ in range(26):  # cracks
+        x, y = random.randint(0, 1080), random.randint(1050, 1900)
+        o.append(f'<path d="M{x} {y} l{random.randint(-60, 60)} {random.randint(10, 50)} l{random.randint(-50, 50)} '
+                 f'{random.randint(10, 40)}" stroke="{"#241c16" if night else "#7f5539"}" stroke-width="4" fill="none"/>')
+    o.append('<rect x="0" y="1000" width="1080" height="16" fill="#ddb892" opacity=".5"/>')  # old water mark
+    return "".join(o)
+
+
+def bg_bedroom():
+    """Grandpa's house at night: blue walls, window with moon, bedside table."""
+    return ('<rect width="1080" height="1920" fill="#14213d"/>'
+            '<rect x="120" y="260" width="380" height="460" rx="10" fill="#0b132b" stroke="#5c4033" stroke-width="18"/>'
+            '<line x1="310" y1="260" x2="310" y2="720" stroke="#5c4033" stroke-width="12"/>'
+            '<line x1="120" y1="490" x2="500" y2="490" stroke="#5c4033" stroke-width="12"/>'
+            '<circle cx="400" cy="370" r="46" fill="#f1faee"/>'
+            '<rect x="0" y="1500" width="1080" height="420" fill="#2b1d14"/>'
+            + "".join(f'<line x1="{x}" y1="1500" x2="{x}" y2="1920" stroke="#1a110b" stroke-width="5"/>'
+                      for x in range(0, 1080, 135))
+            + '<rect x="600" y="1180" width="420" height="40" fill="#6f4e37"/><rect x="630" y="1220" width="360" height="300" fill="#5c4033"/>')
+
+
+def bg_static(t=0.0, seed=7):
+    random.seed(seed)
+    o = ['<rect width="1080" height="1920" fill="#111"/>']
+    for _ in range(90):
+        y = random.randint(0, 1920)
+        o.append(f'<rect x="0" y="{y}" width="1080" height="{random.randint(2, 8)}" fill="#fff" opacity="{random.random() * 0.12:.2f}"/>')
+    return "".join(o)
+
+
+def bg_dial():
+    """Close-up of a radio dial band, warm glow."""
+    o = ['<rect width="1080" height="1920" fill="#1b130d"/>',
+         '<ellipse cx="540" cy="960" rx="700" ry="500" fill="#ff9f1c" opacity=".08"/>']
+    for i in range(30):
+        o.append(f'<line x1="{60 + i * 33}" y1="300" x2="{60 + i * 33}" y2="{360 if i % 5 else 400}" stroke="#7f5539" stroke-width="5"/>')
+    return "".join(o)
+
+
+DANI = dict(skin="light", hair="curly", haircol="#c8553d", shirt="#2d6a4f", pants="#343a40", shoes="#111", glasses=True)
+
+
+def dani(x, y, s=1.0, **kw):
+    """Dani: curly red hair, glasses, green T-shirt."""
+    return person(x, y, s, **{**DANI, **kw})
+
+
+def key(x, y, s=1.0, rot=0):
+    """Old rusty door key."""
+    return (f'<g transform="translate({x},{y}) rotate({rot}) scale({s})">'
+            '<circle cx="-110" cy="0" r="55" fill="none" stroke="#8b5a2b" stroke-width="22"/>'
+            '<rect x="-60" y="-12" width="200" height="24" rx="8" fill="#8b5a2b"/>'
+            '<rect x="100" y="10" width="20" height="45" fill="#8b5a2b"/><rect x="128" y="10" width="14" height="32" fill="#8b5a2b"/>'
+            '<circle cx="-80" cy="-30" r="10" fill="#bc6c25" opacity=".8"/><circle cx="30" cy="5" r="8" fill="#6f1d1b" opacity=".7"/>'
+            '</g>')
+
+
+def chalk(txt, x, y, k, size=78):
+    """Fresh white chalk handwriting on the stone wall."""
+    return (f'<text x="{x}" y="{y}" font-family="DejaVu Sans" font-style="italic" font-size="{size}" fill="#f8f9fa" '
+            f'opacity="{0.9 * k:.2f}" text-anchor="middle" stroke="#dee2e6" stroke-width="2" '
+            f'stroke-dasharray="6 3">{txt}</text>')
+
+
+def bell_rings(x, y, t, k=1.0, col=GOLD, n=4):
+    """Concentric rings of a bell toll."""
+    o = []
+    for i in range(n):
+        p = (t * 0.8 + i / n) % 1.0
+        o.append(f'<circle cx="{x}" cy="{y}" r="{60 + p * 520:.0f}" fill="none" stroke="{col}" stroke-width="{14 * (1 - p) + 2:.0f}" '
+                 f'opacity="{k * (1 - p):.2f}"/>')
+    return "".join(o)
+
+
+def bg_inside(seed=4):
+    """Inside the drowned tower: wet stone walls, a shaft of light from the empty bell arch, mud floor."""
+    random.seed(seed)
+    o = ['<rect width="1080" height="1920" fill="#2b2622"/>']
+    for r in range(26):
+        for c in range(6):
+            o.append(f'<rect x="{c * 190 - (95 if r % 2 else 0)}" y="{r * 76}" width="184" height="70" rx="6" '
+                     f'fill="#3c3530" opacity="{0.5 + random.random() * 0.4:.2f}"/>')
+    o.append('<path d="M420 0 L660 0 L860 1920 L220 1920 Z" fill="#ffd6a5" opacity=".12"/>')
+    o.append('<rect x="0" y="0" width="1080" height="1300" fill="#1d3557" opacity=".12"/>')  # old water stain
+    o.append('<rect x="0" y="1300" width="1080" height="10" fill="#a8dadc" opacity=".25"/>')
+    o.append(f'<rect x="0" y="1560" width="1080" height="360" fill="{MUD}"/>')
+    for _ in range(12):
+        o.append(f'<ellipse cx="{random.randint(40, 1040)}" cy="{random.randint(1600, 1900)}" rx="{random.randint(30, 70)}" '
+                 f'ry="18" fill="#4a3426"/>')
+    return "".join(o)
+
+
+def bg_up():
+    """Looking up the tower shaft at the empty bell arch, sky through it."""
+    o = ['<rect width="1080" height="1920" fill="#1f1b18"/>',
+         '<path d="M0 1920 L330 520 L750 520 L1080 1920 Z" fill="#3c3530"/>',
+         '<path d="M330 520 L330 260 Q540 120 750 260 L750 520 Z" fill="#a2d2ff"/>',
+         '<line x1="540" y1="160" x2="540" y2="300" stroke="#3d3d3d" stroke-width="10" stroke-dasharray="12 10"/>']
+    for i in range(8):
+        y = 620 + i * 160
+        o.append(f'<line x1="{330 - i * 42}" y1="{y}" x2="{750 + i * 42}" y2="{y}" stroke="#2b2622" stroke-width="6"/>')
+    return "".join(o)
+
+
+JULIAN = dict(skin="light", hair="short", haircol="#f1f3f5", shirt="#7f5539", pants="#495057", shoes="#111")
+MORSE = {"N": "-.", "O": "---", "R": ".-.", "A": ".-"}
+
+
+def julian(x, y, s=1.0, **kw):
+    """Grandpa Julián: white hair, brown waistcoat over a pale shirt, white moustache."""
+    tr = f'translate({x},{y}) scale({-s if kw.get("flip") else s},{s})'
+    extra = (f'<g transform="{tr}"><path d="M-60 120 L-20 120 L0 260 L20 120 L60 120 L40 300 L-40 300 Z" fill="#e9ecef"/>'
+             '<path d="M-55 -62 Q0 -92 55 -62 Q30 -48 0 -60 Q-30 -48 -55 -62 Z" fill="#f1f3f5"/></g>')
+    return person(x, y, s, **{**JULIAN, **kw}) + extra
+
+
+def photo(x, y, s=1.0, k=1.0, label="TOMÁS"):
+    """Old b/w photo of a smiling boy (Tomás), slightly tilted."""
+    return (f'<g transform="translate({x},{y}) rotate(-6) scale({s})" opacity="{k:.2f}">'
+            '<rect x="-190" y="-240" width="380" height="460" fill="#f8f9fa" stroke="#adb5bd" stroke-width="4"/>'
+            '<rect x="-160" y="-210" width="320" height="320" fill="#6c757d"/>'
+            f'<g opacity=".9">{person(0, -20, 0.42, skin="light", hair="buzz", haircol="#212529", shirt="#adb5bd", pants="#495057", face="joy")}</g>'
+            f'<text x="0" y="180" font-family="DejaVu Sans" font-style="italic" font-size="46" fill="#343a40" '
+            f'text-anchor="middle">{label}, 1968</text></g>')
+
+
+def door(x, y, s=1.0, light=0.0):
+    """Closed bedroom door with a strip of light underneath."""
+    return (f'<g transform="translate({x},{y}) scale({s})">'
+            '<rect x="-220" y="-520" width="440" height="1040" fill="#6f4e37" stroke="#3d2b1f" stroke-width="12"/>'
+            '<rect x="-170" y="-460" width="340" height="400" fill="none" stroke="#3d2b1f" stroke-width="8"/>'
+            '<rect x="-170" y="-10" width="340" height="440" fill="none" stroke="#3d2b1f" stroke-width="8"/>'
+            '<circle cx="150" cy="20" r="22" fill="#c9a227"/>'
+            f'<rect x="-220" y="512" width="440" height="14" fill="{GOLD}" opacity="{0.3 + 0.6 * light:.2f}"/></g>')
+
+
+def notebook(x, y, s=1.0, n=4, k=1.0):
+    """Dani's squared notebook with the numbers written on it."""
+    nums = ["42", "12", "3", "58"]
+    o = [f'<g transform="translate({x},{y}) rotate(-4) scale({s})" opacity="{k:.2f}">',
+         '<rect x="-300" y="-360" width="600" height="720" rx="14" fill="#f8f9fa" stroke="#adb5bd" stroke-width="6"/>']
+    for i in range(12):
+        o.append(f'<line x1="-280" y1="{-320 + i * 60}" x2="280" y2="{-320 + i * 60}" stroke="#a2d2ff" stroke-width="3"/>')
+    for i in range(min(n, 4)):
+        o.append(f'<text x="{-150 + (i % 2) * 300}" y="{-170 + (i // 2) * 220}" font-family="DejaVu Sans Mono" '
+                 f'font-weight="bold" font-size="150" fill="#1d3557" text-anchor="middle">{nums[i]}</text>')
+    o.append('</g>')
+    return "".join(o)
+
+
+def bg_map():
+    """Hand-drawn hiking map: contour lines, the reservoir, Peñavera and the hermitage on the hill."""
+    o = ['<rect width="1080" height="1920" fill="#f1e3c6"/>']
+    for i in range(7):
+        r = 120 + i * 90
+        o.append(f'<ellipse cx="700" cy="700" rx="{r}" ry="{r * 0.75:.0f}" fill="none" stroke="#a47148" stroke-width="4" '
+                 f'opacity=".6"/>')
+    o.append('<path d="M60 1500 Q260 1300 520 1420 Q760 1540 1020 1400 L1020 1800 L60 1800 Z" fill="#8ecae6"/>'
+             f'<text x="540" y="1680" {FONT} font-size="46" fill="#1d3557" text-anchor="middle">EMBALSE DE SOMONTE</text>'
+             '<rect x="150" y="1150" width="60" height="60" fill="#6c584c"/><rect x="230" y="1180" width="50" height="50" fill="#6c584c"/>'
+             f'<text x="220" y="1290" {FONT} font-size="40" fill="#3d2b1f" text-anchor="middle">PEÑAVERA</text>'
+             '<path d="M240 1150 Q400 950 520 900 Q620 860 700 700" stroke="#9d0208" stroke-width="8" fill="none" '
+             'stroke-dasharray="20 14"/>')
+    return "".join(o)
+
+
+def hermitage(x, y, s=1.0):
+    """Small abandoned hermitage silhouette with a bell gable."""
+    return (f'<g transform="translate({x},{y}) scale({s})">'
+            '<rect x="-120" y="-120" width="240" height="140" fill="#212529"/>'
+            '<path d="M-140 -120 L0 -210 L140 -120 Z" fill="#212529"/>'
+            '<rect x="-30" y="-290" width="60" height="90" fill="#212529"/>'
+            '<path d="M-14 -265 L14 -265 L14 -225 L-14 -225 Z" fill="#0b0b0f"/></g>')
+
+
+def bg_window_night():
+    """View from the bedroom window: dark hills, the hermitage on top, starry sky, window frame."""
+    random.seed(17)
+    o = ['<rect width="1080" height="1920" fill="#03071e"/>']
+    for _ in range(60):
+        o.append(f'<circle cx="{random.randint(0, 1080)}" cy="{random.randint(0, 900)}" r="{random.choice((2, 3))}" '
+                 f'fill="#fff" opacity=".7"/>')
+    o.append('<path d="M0 1200 L250 900 L540 720 L820 900 L1080 1150 L1080 1920 L0 1920 Z" fill="#14213d"/>')
+    o.append(hermitage(540, 730, 0.7))
+    o.append('<rect x="0" y="0" width="1080" height="1920" fill="none" stroke="#5c4033" stroke-width="80"/>'
+             '<line x1="540" y1="0" x2="540" y2="1920" stroke="#5c4033" stroke-width="24"/>'
+             '<rect x="0" y="1600" width="1080" height="320" fill="#2b1d14"/>')
+    return "".join(o)
+
+
+def blink(x, y, on, t=0.0):
+    """The flashing light at the hermitage."""
+    if not on:
+        return f'<circle cx="{x}" cy="{y}" r="10" fill="#495057"/>'
+    return (f'<circle cx="{x}" cy="{y}" r="90" fill="{GOLD}" opacity=".25"/><circle cx="{x}" cy="{y}" r="40" fill="{GOLD}" '
+            f'opacity=".6"/><circle cx="{x}" cy="{y}" r="18" fill="#fff"/>')
+
+
+def morse_on(t, unit=0.22):
+    """Is the light on at time t while flashing N-O-R-A (looped)?"""
+    seq = []
+    for ch in "NORA":
+        for sym in MORSE[ch]:
+            seq.append((True, 1 if sym == "." else 3)); seq.append((False, 1))
+        seq.append((False, 2))
+    total = sum(d for _, d in seq) * unit
+    tt, acc = t % total, 0.0
+    for on, d in seq:
+        acc += d * unit
+        if tt < acc:
+            return on
+    return False
+
+
+
+# ---------------------------------------------------------------- new drawings (cap. 5)
+def jacket(x, y, s=1.0, k=1.0, flip=False):
+    """Grandpa's old brown leather jacket, worn over Nora's shirt (drawn on top of person())."""
+    return (f'<g transform="translate({x},{y}) scale({-s if flip else s},{s})" opacity="{k:.2f}">'
+            '<path d="M-118 0 L-150 230 L-60 240 L-40 40 Z" fill="#6b4226" stroke="#3d2b1f" stroke-width="6"/>'
+            '<path d="M118 0 L150 230 L60 240 L40 40 Z" fill="#6b4226" stroke="#3d2b1f" stroke-width="6"/>'
+            '<path d="M-118 0 L-40 -10 L-30 40 L-80 60 Z" fill="#8b5a2b"/><path d="M118 0 L40 -10 L30 40 L80 60 Z" fill="#8b5a2b"/>'
+            '</g>')
+
+
+def nora_j(x, y, s=1.0, **kw):
+    """Nora wearing grandpa's jacket (cap. 5 detail that matters in the cliffhanger)."""
+    flip = kw.get("flip", False)
+    return nora(x, y, s, **kw) + jacket(x, y + 60 * s, s, flip=flip)
+
+
+def bg_dawn_path():
+    """Dawn on the mountain: pink sky, zig-zag path up to the hermitage, rocks and scrub."""
+    random.seed(55)
+    o = ['<defs><linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffafcc"/>'
+         '<stop offset="1" stop-color="#ffd6a5"/></linearGradient></defs>',
+         '<rect width="1080" height="1920" fill="url(#dawn)"/>',
+         '<circle cx="220" cy="560" r="90" fill="#fff3b0" opacity=".9"/>',
+         '<path d="M0 760 L300 520 L540 380 L800 540 L1080 720 L1080 1920 L0 1920 Z" fill="#6c584c"/>',
+         '<path d="M0 1100 L400 900 L760 1000 L1080 900 L1080 1920 L0 1920 Z" fill="#a98467"/>',
+         '<path d="M480 1920 Q760 1600 380 1380 Q160 1250 520 1050 Q760 900 560 470" stroke="#e9d8a6" '
+         'stroke-width="40" fill="none" stroke-linecap="round" opacity=".85"/>']
+    for _ in range(18):
+        x, y = random.randint(0, 1080), random.randint(1000, 1880)
+        o.append(f'<circle cx="{x}" cy="{y}" r="{random.randint(18, 40)}" fill="#606c38" opacity=".8"/>')
+    o.append(hermitage(560, 470, 0.55))
+    return "".join(o)
+
+
+def bg_hermit_in():
+    """Inside the hermitage: whitewashed stone, little arched window, wooden table, a corner turned radio shack."""
+    o = ['<rect width="1080" height="1920" fill="#d6ccc2"/>',
+         '<rect width="1080" height="1920" fill="#3d405b" opacity=".35"/>',
+         '<path d="M440 260 L440 120 Q540 40 640 120 L640 260 Z" fill="#ffd6a5"/>',
+         '<path d="M420 120 L660 120 L900 1500 L180 1500 Z" fill="#ffd6a5" opacity=".08"/>',
+         '<rect x="0" y="1500" width="1080" height="420" fill="#8d6e63"/>']
+    for x in range(0, 1080, 120):
+        o.append(f'<line x1="{x}" y1="1500" x2="{x - 60}" y2="1920" stroke="#6d4c41" stroke-width="4"/>')
+    return "".join(o)
+
+
+def antennas(x, y, s=1.0, t=0.0):
+    """Tangle of ham-radio antennas and cables on the wall, with a blinking red LED."""
+    on = int(t * 2) % 2 == 0
+    return (f'<g transform="translate({x},{y}) scale({s})">'
+            '<line x1="-300" y1="0" x2="-300" y2="-420" stroke="#adb5bd" stroke-width="10"/>'
+            + "".join(f'<line x1="-380" y1="{-400 + i * 60}" x2="-220" y2="{-400 + i * 60}" stroke="#adb5bd" stroke-width="8"/>'
+                      for i in range(5))
+            + '<line x1="250" y1="0" x2="320" y2="-460" stroke="#adb5bd" stroke-width="8"/>'
+            '<path d="M-300 0 Q-100 120 60 20 Q200 -60 250 0" stroke="#212529" stroke-width="8" fill="none"/>'
+            '<path d="M-300 -200 Q0 -120 250 -300" stroke="#e63946" stroke-width="6" fill="none"/>'
+            f'<circle cx="320" cy="-470" r="16" fill="{RED if on else "#5c0f14"}"/></g>')
+
+
+def transmitter(x, y, s=1.0, t=0.0):
+    """Ham-radio transmitter on the table: metal box, VU meter, knobs, microphone on a stand."""
+    nx = 40 * math.sin(t * 3)
+    return (f'<g transform="translate({x},{y}) scale({s})">'
+            '<rect x="-260" y="-160" width="520" height="220" rx="16" fill="#495057" stroke="#212529" stroke-width="8"/>'
+            '<rect x="-220" y="-130" width="200" height="110" rx="10" fill="#f8f9fa"/>'
+            '<path d="M-200 -40 Q-120 -120 -40 -40" stroke="#adb5bd" stroke-width="4" fill="none"/>'
+            f'<line x1="-120" y1="-30" x2="{-120 + nx:.0f}" y2="-110" stroke="{RED}" stroke-width="5"/>'
+            '<circle cx="60" cy="-60" r="34" fill="#212529"/><circle cx="160" cy="-60" r="34" fill="#212529"/>'
+            f'<circle cx="220" cy="20" r="12" fill="{GOLD}"/>'
+            '<line x1="320" y1="60" x2="320" y2="-160" stroke="#343a40" stroke-width="10"/>'
+            '<rect x="290" y="-250" width="60" height="100" rx="30" fill="#212529"/>'
+            '<rect x="-300" y="60" width="700" height="30" fill="#6f4e37"/></g>')
+
+
+def cup(x, y, s=1.0, t=0.0, k=1.0):
+    """Enamel cup of tea with rising steam (it's still hot)."""
+    o = [f'<g transform="translate({x},{y}) scale({s})">']
+    for i in range(3):
+        dy = (t * 120 + i * 90) % 270
+        o.append(f'<path d="M{-50 + i * 50} {-120 - dy:.0f} q30 -40 0 -80 q-30 -40 0 -80" stroke="#f8f9fa" '
+                 f'stroke-width="12" fill="none" stroke-linecap="round" opacity="{k * (1 - dy / 270):.2f}"/>')
+    o.append('<path d="M-110 -110 L110 -110 L90 90 Q0 120 -90 90 Z" fill="#f1faee" stroke="#1d3557" stroke-width="10"/>'
+             '<path d="M110 -60 Q190 -50 170 20 Q150 70 95 50" stroke="#1d3557" stroke-width="16" fill="none"/>'
+             '<ellipse cx="0" cy="-110" rx="110" ry="22" fill="#9c6644"/>'
+             '<rect x="-110" y="-110" width="220" height="16" fill="#1d3557"/></g>')
+    return "".join(o)
+
+
+def photo_wall(k, t=0.0, n=9):
+    """Wall covered in old b/w photos of the same boy (young Julián)."""
+    o = []
+    for i in range(n):
+        kk = ease((k * n - i) / 1.0)
+        if kk <= 0:
+            continue
+        x, y = 200 + (i % 3) * 340, 620 + (i // 3) * 420
+        rot = (-8, 5, -3, 7, -6, 4, 6, -5, 3)[i]
+        o.append(f'<g transform="translate({x},{y}) rotate({rot}) scale({0.55 * (0.7 + 0.3 * kk):.2f})" opacity="{kk:.2f}">'
+                 '<rect x="-190" y="-240" width="380" height="460" fill="#f8f9fa" stroke="#adb5bd" stroke-width="4"/>'
+                 '<rect x="-160" y="-210" width="320" height="320" fill="#6c757d"/>'
+                 f'{person(0, -20, 0.42, skin="light", hair="short", haircol="#212529", shirt="#ced4da", pants="#495057", face=("joy", "smile")[i % 2])}'
+                 f'<text x="0" y="170" font-family="DejaVu Sans" font-style="italic" font-size="44" fill="#343a40" '
+                 f'text-anchor="middle">JULIÁN · {1960 + i}</text></g>')
+    return "".join(o)
+
+
+def doorway_shadow(k, t=0.0):
+    """Long shadow of an old man with a shepherd's crook falling across the floor from the doorway."""
+    return (f'<g opacity="{0.85 * k:.2f}">'
+            '<path d="M0 1920 L0 900 L260 900 L260 1920 Z" fill="#fff3b0" opacity=".35"/>'
+            f'<g transform="translate(130,{1900 - 40 * k:.0f}) skewX(-28) scale(1.5,{0.8 + 0.4 * k:.2f})">'
+            '<ellipse cx="0" cy="-520" rx="60" ry="70" fill="#0b0b0f"/>'
+            '<path d="M-90 -450 L90 -450 L120 0 L-120 0 Z" fill="#0b0b0f"/>'
+            '<line x1="130" y1="0" x2="160" y2="-640" stroke="#0b0b0f" stroke-width="22"/>'
+            '<path d="M160 -640 q50 -40 20 -90" stroke="#0b0b0f" stroke-width="22" fill="none"/></g></g>')
+
+
+def footsteps(t, k=1.0):
+    """Creaking footstep marks appearing one by one."""
+    o = []
+    for i in range(4):
+        if t * 2.2 > i:
+            x, y = 220 + (i % 2) * 90, 1840 - i * 120
+            o.append(f'<ellipse cx="{x}" cy="{y}" rx="40" ry="22" fill="#3d2b1f" opacity="{0.7 * k:.2f}"/>')
+    return "".join(o)
+
+
+# ---------------------------------------------------------------- scenes
+def s0(t, a, W, D):  # hook: the blinking light spelling NORA
+    k = ease(t / 0.25)
+    return (blink(540, 470, morse_on(t))
+            + text_pop("N · O · R · A", 540, 1050, k, size=140, fill=PINK)
+            + text_pop("¿QUIÉN LA LLAMA?", 540, 1300, ease((t - 0.8) / 0.3), size=80, fill="#fff"))
+
+
+def s1(t, a, W, D):  # dawn climb, Nora in grandpa's jacket
+    tc = wt(W, "cazadora", D * 0.3)
+    p = min(1.0, t / max(D, 0.1))
+    o = [nora_j(520 - 60 * p, 1650 - 300 * p, 0.42, flip=True, hands=((-150, 160), (150, 160)))]
+    o.append(dani(700 - 40 * p, 1780 - 260 * p, 0.38))
+    if t >= tc:
+        o.append(text_pop("LA CAZADORA DEL ABUELO", 540, 820, ease((t - tc) / 0.3), size=64, fill=AMBER))
+    return "".join(o)
+
+
+def s2(t, a, W, D):  # inside: antennas, cables, transmitter switched on
+    te = wt(W, "emisora", D * 0.75)
+    o = [antennas(560, 1000, 1.0, t), transmitter(540, 1340, 1.0, t)]
+    if t >= te:
+        o.append(waves(700, 1180, t, 0.7))
+        o.append(text_pop("¡ENCENDIDA!", 540, 560, ease((t - te) / 0.3), size=110, fill=RED))
+    o.append(nora_j(170, 1700, 0.36, face="shock"))
+    return "".join(o)
+
+
+def s3(t, a, W, D):  # the tea is still hot
+    tc = wt(W, "caliente", D * 0.8)
+    o = [cup(540, 1150, 1.5, t, k=1.0 if t >= tc else 0.5)]
+    o.append(dani(860, 1700, 0.4, face="shock" if t >= tc else "smile", hands=((-200, -40), (160, 120))))
+    if t >= tc:
+        o.append(text_pop("AÚN CALIENTE", 540, 620, ease((t - tc) / 0.3), size=110, fill=AMBER))
+    return "".join(o)
+
+
+def s4(t, a, W, D):  # wall of photos: young Julián
+    ta = wt(W, "abuelo", D * 0.75)
+    o = [photo_wall(ease(t / 1.6), t)]
+    if t >= ta:
+        o.append(text_pop("¡ES EL ABUELO!", 540, 360, ease((t - ta) / 0.3), size=110, fill=PINK))
+    return "".join(o)
+
+
+def s5(t, a, W, D):  # creak, footsteps, a shadow in the doorway
+    tp = wt(W, "pasos", D * 0.35)
+    o = [doorway_shadow(ease((t - tp) / 0.8) if t >= tp else 0.0, t)]
+    o.append(footsteps(t - tp if t >= tp else -1))
+    o.append(nora_j(700, 1600, 0.45, face="shock"))
+    o.append(dani(900, 1720, 0.36, face="shock"))
+    o.append(text_pop("CRUJE EL SUELO", 600, 560, ease(t / 0.3), size=90, fill="#fff"))
+    return "".join(o)
+
+
+def s6(t, a, W, D):  # the line: "Has tardado cincuenta años, Julián"
+    k = ease(t / 0.3)
+    return (doorway_shadow(1.0, t) + nora_j(700, 1600, 0.45, face="shock")
+            + text_pop("«HAS TARDADO", 600, 640, k, size=96, fill="#fff")
+            + text_pop("50 AÑOS,", 600, 780, ease((t - 0.4) / 0.3), size=120, fill=AMBER)
+            + text_pop("JULIÁN»", 600, 940, ease((t - 0.9) / 0.3), size=140, fill=RED))
+
+
+def s7(t, a, W, D):  # CTA + question
+    k = ease(t / 0.5)
+    return (doorway_shadow(1.0, t)
+            + text_pop("¿QUIÉN ES?", 600, 1000, k, size=130, fill=AMBER)
+            + text_pop("CONTINUARÁ...", 600, 1300, k, size=96, fill=PINK)
+            + text_pop("COMENTA", 600, 1430, ease((t - 1.0) / 0.3), size=70, fill="#fff"))
+
+
+SCENES = [
+    dict(bg=bg_window_night(), fn=s0, h="N-O-R-A"),
+    dict(bg=bg_dawn_path(), fn=s1, h="Al amanecer"),
+    dict(bg=bg_hermit_in(), fn=s2, h="La ermita"),
+    dict(bg=bg_hermit_in(), fn=s3, h="Té caliente"),
+    dict(bg=bg_hermit_in(), fn=s4, h="Las fotos"),
+    dict(bg=bg_hermit_in(), fn=s5, h="Pasos"),
+    dict(bg=bg_hermit_in(), fn=s6, h="Una voz"),
+    dict(bg=bg_hermit_in(), fn=s7, h="Radio Somonte", sub="Capítulo 6, hoy mismo"),
+]
+
+META = dict(
+    title="Radio Somonte 5: en la ermita abandonada el té seguía CALIENTE",
+    thumb="¿QUIÉN VIVE AQUÍ?",
+    description="Radio Somonte, capítulo 5: Nora y Dani suben a la ermita abandonada de San Ciriaco. Dentro hay antenas, "
+                "una emisora encendida, una taza de té aún caliente… y la pared llena de fotos de su abuelo de niño. "
+                "Entonces, unos pasos a su espalda. Historia original de misterio por capítulos. "
+                "#shorts #misterio #historias #suspense",
+    tags=["radio somonte", "misterio", "historias", "historia de misterio", "suspense", "serie", "capítulo 5",
+          "ermita abandonada", "radioaficionado", "pueblo sumergido", "historias cortas", "ficción", "shorts"],
+    pinned="¿Quién crees que es el anciano de la ermita… y por qué confunde a Nora con su abuelo? Te leo en "
+           "comentarios. Hoy mismo, capítulo 6: «Tomás». Sígueme para no perdértelo.",
+    related="Radio Somonte 4: una luz en el monte dijo su NOMBRE (0018-radio-somonte-cap4)",
+    made_for_kids=False,
+)
+
+facts = [
+    ("Ficción original: personajes, lugares (Somonte, Peñavera, ermita de San Ciriaco) inventados; sin personas ni "
+     "casos reales", "—", "no requiere verificación de datos"),
+]
