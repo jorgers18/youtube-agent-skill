@@ -41,6 +41,6 @@ con al menos 2 días (4 tandas) planificados por delante. Nunca repetir tema ent
 | 2026-12-19 | 15:00 | A 0025-cabezazo-zidane + B 0026-tregua-navidad | A 0025-coche-jurassic-park + B 0026-caseta-red-dead | A 0017-renos-ojos-azules + B 0018-mas-arboles-que-estrellas | A cap 3 + B cap 4 Radio Somonte (0017, 0018) | entregado |
 | 2026-12-20 | 15:00 | A 0027-mano-de-dios + B 0028-boxing-day-66 | A 0027-libro-red-dead + B 0028-coche-fast-furious | A 0019-dos-gordos-navidad + B 0020-koala-huellas-dactilares | A cap 5 + B cap 6 Radio Somonte (0019, 0020) | entregado |
 | 2026-12-21 | 15:00 | A 0029 + B 0030 | A 0029 + B 0030 | A 0021 + B 0022 | A cap 7 final Radio Somonte (0021) + B cap 1 El último tren de Nochebuena (0022) + recopilación Radio Somonte completa | planificado |
-| 2026-12-22 | 15:00 | A 0031 + B 0032 | A 0031 + B 0032 | A 0023 + B 0024 (A: Lotería, sorteo del día) | A cap 2 + B cap 3 El último tren de Nochebuena (0023, 0024) | planificado |
+| 2026-12-22 | 15:00 | A 0031 + B 0032 | A 0031 + B 0032 | A 0023 + B 0024 | A cap 2 + B cap 3 El último tren de Nochebuena (0023, 0024) | planificado |
 
 > Desde el 9/12/2026: una sola tanda diaria, entregada a las 15:00 (Madrid).
