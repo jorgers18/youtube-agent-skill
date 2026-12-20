@@ -38,7 +38,7 @@ LINES = [
 ]
 
 GUY = dict(skin="tan", hair="short", haircol="#111", shirt="#ffd60a", pants="#1d3557")
-GIRL = dict(skin="light", hair="long", haircol="#9c6644", shirt="#4df3ff", pants="#3a0ca3", glasses=True)
+GIRL = dict(skin="light", hair="curly", haircol="#9c6644", shirt="#4df3ff", pants="#3a0ca3", glasses=True)
 PINK, CYAN, GOLD, LIME, RED = "#ff4fd8", "#4df3ff", "#ffd60a", "#80ffdb", "#e63946"
 GREEN = "#38b000"
 FONT = 'font-family="DejaVu Sans" font-weight="bold"'
@@ -102,9 +102,9 @@ def clapper(x, y, s, t=0.0):
 def s0(t, a, W, D):  # hook: green car glowing in Vice City at night
     k = ease((t - wt(W, "verde", D * 0.3)) / 0.5)
     return (tuner(540, 1250, 0.95 + 0.15 * k, t, spin=t * 200, glow=k)
-            + badge(540, 760, ease((t - wt(W, "Fiúrius", D * 0.4)) / 0.4), "¿EL COCHE DE FAST & FURIOUS?", fs=46,
+            + badge(540, 1560, ease((t - wt(W, "Fiúrius", D * 0.4)) / 0.4), "¿EL COCHE DE FAST & FURIOUS?", fs=46,
                     rot=-4)
-            + badge(540, 1500, ease((t - wt(W, "escondido", D * 0.7)) / 0.4), "EN VICE CITY", fill=PINK, ink="#fff",
+            + badge(540, 1720, ease((t - wt(W, "escondido", D * 0.7)) / 0.4), "EN VICE CITY", fill=PINK, ink="#fff",
                     fs=60, rot=3)
             + person(900, 1880, 0.36, flip=True, face="shock" if k > 0.5 else "smile",
                      mouth=a if a > 0.05 else None, hands=((-160, -140), (160, -140)), **GIRL))
@@ -117,12 +117,11 @@ def s1(t, a, W, D):  # villa garage on an island opens
     return (sky + garage(k)
             + (tuner(540, 1400, 0.95, t, glow=k) if k > 0.3 else "")
             + garage_mask(k)
-            + badge(540, 400, ease((t - wt(W, "jugadores", D * 0.1)) / 0.4), "LO HALLARON LOS JUGADORES",
+            + badge(540, 1680, ease((t - wt(W, "jugadores", D * 0.1)) / 0.4), "LO HALLARON LOS JUGADORES",
                     fill="#fff", fs=46, rot=2)
-            + badge(540, 1700, ease((t - wt(W, "isla", D * 0.7)) / 0.4), "UNA ISLA DE VICE CITY", fill=PINK,
+            + badge(540, 1840, ease((t - wt(W, "isla", D * 0.7)) / 0.4), "UNA ISLA DE VICE CITY", fill=PINK,
                     ink="#fff", fs=54, rot=-3)
-            + person(160, 1880, 0.33, face="joy", mouth=a if a > 0.05 else None,
-                     hands=((-150, -120), (150, -120)), **GUY))
+            )
 
 
 def garage_mask(k):
@@ -138,23 +137,22 @@ def s2(t, a, W, D):  # film reference: clapper + car side by side
             + "".join(f'<rect x="{(x - t * 600) % 1300 - 160:.0f}" y="1590" width="140" height="22" fill="{GOLD}"/>'
                       for x in range(0, 1300, 260)))
     return (road
-            + clapper(540, 360, 1.1, t)
+            + clapper(540, 1700, 0.6, t)
             + tuner(540, 1420, 1.1, t, spin=-t * 900)
             + badge(540, 920, ease((t - wt(W, "noventa", D * 0.2)) / 0.4), "DEPORTIVO DE LOS 90", fill="#fff",
                     fs=54, rot=-2)
             + badge(540, 1110, k, "¡CALCADO A LA PELI!", fill=GOLD, fs=58, rot=3)
-            + badge(540, 1800, ease((t - wt(W, "primera", D * 0.8)) / 0.4), "FAST & FURIOUS (2001)", fill=CYAN,
-                    fs=52, rot=-2))
+            )
 
 
 def s3(t, a, W, D):  # reward: take it, no mission
     k = ease((t - wt(W, "llevar", D * 0.6)) / 0.5)
     x = 540 + 900 * max(0.0, (t - wt(W, "mapa", D * 0.85)) / 1.5)
     return (bg_beach_sunset()
-            + tuner(x, 1500, 0.9, t, spin=-t * 700 if x > 540 else 0, glow=1 - k * 0.5)
-            + badge(540, 520, ease((t - wt(W, "premio", D * 0.1)) / 0.4), "¡HAY PREMIO!", fill=LIME, fs=64, rot=-3)
-            + badge(540, 720, ease((t - wt(W, "misión", D * 0.4)) / 0.4), "SIN MISIÓN", fill="#fff", fs=60, rot=3)
-            + badge(540, 920, k, "¡TE LO LLEVAS!", fill=GOLD, fs=62, rot=-2))
+            + tuner(x, 1600, 0.9, t, spin=-t * 700 if x > 540 else 0, glow=1 - k * 0.5)
+            + badge(540, 960, ease((t - wt(W, "premio", D * 0.1)) / 0.4), "¡HAY PREMIO!", fill=LIME, fs=64, rot=-3)
+            + badge(540, 1130, ease((t - wt(W, "misión", D * 0.4)) / 0.4), "SIN MISIÓN", fill="#fff", fs=60, rot=3)
+            + badge(540, 1300, k, "¡TE LO LLEVAS!", fill=GOLD, fs=62, rot=-2))
 
 
 def s4(t, a, W, D):  # Rockstar silent, tribute
@@ -163,16 +161,16 @@ def s4(t, a, W, D):  # Rockstar silent, tribute
     stars = "".join(f'<circle cx="{(x * 137) % 1080}" cy="{(x * 251) % 900}" r="{3 + x % 4}" fill="#fff" '
                     f'opacity="{0.5 + 0.5 * math.sin(t * 3 + x):.2f}"/>' for x in range(40))
     return (stars
-            + tuner(540, 1180, 1.0, t, glow=0.6)
-            + badge(540, 500, r, "ROCKSTAR NO LO CONFIRMA", fill="#fff", fs=44, rot=-2)
-            + badge(540, 1450, p, "UN HOMENAJE", fill=PINK, ink="#fff", fs=60, rot=3)
+            + tuner(540, 1150, 1.0, t, glow=0.6)
+            + badge(540, 1450, r, "ROCKSTAR NO LO CONFIRMA", fill="#fff", fs=44, rot=-2)
+            + badge(540, 1620, p, "UN HOMENAJE", fill=PINK, ink="#fff", fs=60, rot=3)
             + person(540, 1900, 0.3, face="smile", mouth=a if a > 0.05 else None, **GUY))
 
 
 def s5(t, a, W, D):  # CTA, loops back to the hook image (green car)
     return (tuner(-300 + 1680 * ((t * 0.25) % 1), 1830, 0.55, t, spin=-t * 600)
             + clapper(820, 1050, 0.6, t)
-            + badge(540, 700, 1.0, "¿QUÉ COCHE DE PELI?", fs=58, rot=4 * math.sin(t * 2))
+            + badge(540, 960, 1.0, "¿QUÉ COCHE DE PELI?", fs=58, rot=4 * math.sin(t * 2))
             + person(220, 1600, 0.6, hands=((-170, -60), (170, -60)), **GUY)
             + person(540, 1600, 0.6, flip=True, face="joy", mouth=a if a > 0.05 else None,
                      hands=((-150, 240), (170 + 20 * math.sin(t * 12), -120)), **GIRL))

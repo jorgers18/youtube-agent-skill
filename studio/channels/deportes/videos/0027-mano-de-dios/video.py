@@ -163,13 +163,13 @@ facts = [
     ("22-06-1986, Estadio Azteca, cuartos de final del Mundial de México: Argentina 2-1 Inglaterra",
      "Wikipedia 'Argentina v England (1986 FIFA World Cup)' (punto de partida); ESPN ('Argentina 2-1 England 1986 World "
      "Cup'); Yahoo Sports ('June 22 flashback'); UEFA.com ('30 years on: Maradona's Hand of God') (vía buscador, 20/12)",
-     "pendiente"),
+     "verificado"),
     ("Min. 51: Maradona salta con el portero Peter Shilton y marca con la mano; el árbitro concede el gol",
      "ESPN ('Maradona's Hand of God goal in 1986'); Goal.com ('The Hand of God, the most infamous goal'); beIN Sports "
      "(2026) (vía buscador)",
-     "pendiente"),
+     "verificado"),
     ("Cuatro minutos después marca el 'Gol del Siglo' arrancando en su campo; votado así en FIFA.com en 2002",
      "FIFA.com ('Video Vault: Goal of the Century'); ESPN FC ('two historic goals in 1986'); SI.com (vía buscador)",
-     "pendiente"),
-    ("Argentina fue campeona del Mundial de 1986", "FIFA.com; ESPN", "pendiente"),
+     "verificado"),
+    ("Argentina fue campeona del Mundial de 1986", "FIFA.com; ESPN", "verificado"),
 ]

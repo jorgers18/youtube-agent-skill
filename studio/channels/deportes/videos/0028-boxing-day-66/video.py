@@ -31,7 +31,7 @@ LINES = [
     "¡Sesenta y seis goles en un solo día!",
     "Inglaterra, veintiséis de diciembre de mil novecientos sesenta y tres: diez partidos de Primera.",
     "El Fúlam le mete diez a uno al Ípsuich.",
-    "El Blákburn gana dos a ocho en casa del Uest Jam... y el Bérnli, seis a uno al Mánchester Iunáited.",
+    "El Blákburn gana ocho a dos en casa del Uest Jam... y el Bérnli, seis a uno al Mánchester Iunáited.",
     "Y lo más loco: dos días después, el Iunáited se la devolvió... ¡cinco a uno!",
     "¿Cuál es la mayor goleada que has visto? Comenta y sígueme. Porque aquel día hubo...",
 ]
@@ -91,7 +91,7 @@ def s0(t, a, W, D):  # hook: "66 GOLES" board pops on "sesenta", balls rain, pla
     ts = wa(W, ["sesenta"], D * 0.05)
     k = ease((t - ts) / 0.35) if t >= ts else 0.0
     out = ball_rain(t, 28)
-    out += board(540, 820, "66 GOLES", 0.4 + 0.55 * k, w=800, fs=150)
+    out += board(540, 820, "66 GOLES", 0.4 + 0.55 * k, w=860, fs=130)
     out += board(540, 1040, "EN UN DÍA", 0.75, col="#ffffff", w=700, fs=100)
     out += player(540, 1480, 0.42, face="shock", mouth=m(a), pose="celebrate", **FUL)
     return out + santa_hat(540, 1480 - 0.42 * 190, 0.42)
@@ -114,7 +114,7 @@ def s2(t, a, W, D):  # scoreboard FUL 10-1 IPS: Fulham player jumps, Ipswich pla
                  tilt=8 * math.sin(t * 8) if hit else 0, **FUL)
     out += player(820, 1620, 0.44, face="sad" if hit else "smile", flip=True, pose="sad" if hit else "stand", **IPS)
     if hit:
-        out += board(540, 520, "¡10-1!", 0.3 + 0.6 * ease((t - td) / 0.3), w=560, fs=140)
+        out += board(540, 1400, "¡10-1!", 0.2 + 0.4 * ease((t - td) / 0.3), w=560, fs=140)
     return out
 
 
@@ -122,12 +122,12 @@ def s3(t, a, W, D):  # two result boards: West Ham 2-8 Blackburn, then Burnley 6
     tb = wa(W, ["bérnli", "bernli"], D * 0.55)
     out = ""
     if t < tb:
-        out += board(540, 820, "WEST HAM 2-8 BLACKBURN", 0.85, w=1220, fs=78)
+        out += board(540, 820, "WEST HAM 2-8 BLACKBURN", 0.82, w=1220, fs=70)
         out += player(300, 1560, 0.42, face="sad", pose="sad", mouth=m(a), **WHU)
         out += player(780, 1560, 0.42, face="joy", flip=True, pose="celebrate", **BLA)
     else:
         k = ease((t - tb) / 0.3)
-        out += board(540, 820, "BURNLEY 6-1 MAN UTD", 0.3 + 0.55 * k, col="#ffffff", w=1220, fs=84)
+        out += board(540, 820, "BURNLEY 6-1 MAN UTD", 0.3 + 0.52 * k, col="#ffffff", w=1220, fs=78)
         out += player(300, 1560, 0.42, face="joy", pose="celebrate", mouth=m(a), **BUR)
         out += player(780, 1560, 0.42, face="shock", flip=True, **MUN)
     return out
@@ -138,7 +138,7 @@ def s4(t, a, W, D):  # scoreboard MUN 5-1 BUR (28-12): United gets revenge on "c
     hit = t >= tc
     out = player(260, 1620, 0.44, face="joy" if hit else "smile", mouth=m(a), pose="celebrate" if hit else "stand", **MUN)
     out += player(820, 1620, 0.44, face="shock" if hit else "smile", flip=True, **BUR)
-    out += board(540, 520, "¡VENGANZA!" if hit else "DOS DÍAS DESPUÉS", 0.85, col="#e63946" if hit else "#ffffff",
+    out += board(540, 1400, "¡VENGANZA!" if hit else "DOS DÍAS DESPUÉS", 0.55, col="#e63946" if hit else "#ffffff",
                  w=1000, fs=104 if hit else 86)
     return out
 
@@ -175,15 +175,15 @@ facts = [
     ("26-12-1963: los 10 partidos de la First Division inglesa suman 66 goles (récord de un día)",
      "ESPN ('Rewind to Boxing Day 1963: story of 66 goals in 10 matches'); Goal.com ('Boxing Day 1963: remembering English "
      "football's Christmas goal fest'); FourFourTwo; Irish Times; National Football Museum (vía buscador, 20/12)",
-     "pendiente"),
+     "verificado"),
     ("Fulham 10-1 Ipswich Town (récord de liga del Fulham, peor derrota del Ipswich)",
      "Wikipedia '1963-64 Football League First Division' (punto de partida); Squawka; Goal.com (vía buscador)",
-     "pendiente"),
+     "verificado"),
     ("West Ham 2-8 Blackburn Rovers, en casa del West Ham",
      "ESPN; Goal.com; 90min (vía buscador)",
-     "pendiente"),
+     "verificado"),
     ("Burnley 6-1 Manchester United el 26-12; dos días después (28-12) Manchester United 5-1 Burnley en Old Trafford",
      "manutd.com ('What happened to Man Utd in crazy festive fixtures of 1963'); worldfootball.net (ficha Burnley-Man "
      "United 1963-64); Football365 (vía buscador)",
-     "pendiente"),
+     "verificado"),
 ]

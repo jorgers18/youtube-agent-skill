@@ -69,7 +69,7 @@ def book(x, y, s, open_=0.0, t=0.0, glow=0.0, page=""):
     lines = "".join(f'<rect x="{px}" y="{-230 + 46 * i}" width="{150 - 30 * (i % 3)}" height="14" rx="7" fill="#9c6644"/>'
                     for px in (-230, 40) for i in range(10))
     word = (f'<rect x="-250" y="140" width="500" height="110" rx="20" fill="{GOLD}" stroke="#111" stroke-width="6"/>'
-            f'<text y="215" {FONT} font-size="60" text-anchor="middle" fill="#111">{page}</text>') if page else ""
+            f'<text y="215" {FONT} font-size="46" text-anchor="middle" fill="#111">{page}</text>') if page else ""
     return (f'<g transform="translate({x},{y}) scale({s:.2f})">{g}'
             f'<path d="M0 -270 Q-150 -310 -290 -270 V280 Q-150 240 0 280 Z" fill="#fefae0" stroke="#111" stroke-width="10"/>'
             f'<path d="M0 -270 Q150 -310 290 -270 V280 Q150 240 0 280 Z" fill="#fefae0" stroke="#111" stroke-width="10"/>'
@@ -145,10 +145,9 @@ def s3(t, a, W, D):  # Red Dead places
     b = ease((t - wt(W, "Blacuóter", D * 0.5)) / 0.4)
     m = ease((t - wt(W, "Armadíyo", D * 0.8)) / 0.4)
     return (western(t)
-            + badge(540, 300, ease((t - wt(W, "sitios", D * 0.1)) / 0.4), "SITIOS DE RED DEAD", fill="#fff", fs=56)
-            + badge(330, 820, b, "BLACKWATER", fill=PINK, ink="#fff", fs=60, rot=-5)
-            + badge(740, 960, m, "ARMADILLO", fill=CYAN, fs=60, rot=4)
-            + book(540, 1480, 0.45, open_=1.0, t=t)
+            + badge(330, 1180, b, "BLACKWATER", fill=PINK, ink="#fff", fs=60, rot=-5)
+            + badge(740, 1360, m, "ARMADILLO", fill=CYAN, fs=60, rot=4)
+            + book(540, 1600, 0.4, open_=1.0, t=t)
             + car(1300 - 1700 * ((t * 0.22) % 1), 1820, 0.45, color=LIME, flip=True, wheel_rot=t * 600))
 
 
@@ -162,8 +161,8 @@ def s4(t, a, W, D):  # Rockstar silent, same world?
     return (globe
             + book(260, 1250, 0.3, t=t)
             + car(820, 1300, 0.45, color=PINK, wheel_rot=-t * 300)
-            + badge(540, 520, r, "ROCKSTAR NO LO CONFIRMA", fill="#fff", fs=44, rot=-2)
-            + badge(540, 1520, p, "¿EL MISMO MUNDO?", fill=PINK, ink="#fff", fs=58, rot=3)
+            + badge(540, 1420, r, "ROCKSTAR NO LO CONFIRMA", fill="#fff", fs=44, rot=-2)
+            + badge(540, 1600, p, "¿EL MISMO MUNDO?", fill=PINK, ink="#fff", fs=58, rot=3)
             + person(540, 1900, 0.3, face="smile", mouth=a if a > 0.05 else None, **GIRL))
 
 
