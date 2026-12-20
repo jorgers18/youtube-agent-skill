@@ -72,5 +72,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - 19/12 15:00 entregado (primer día con 8 vídeos, A y B): deportes 0025-0026, gta6 0025-0026, curiosidades 0017-0018, historias Radio Somonte caps 3-4.
 
+- 20/12 15:00 entregado (8): deportes 0027-0028, gta6 0027-0028, curiosidades 0019-0020, historias Radio Somonte caps 5-6.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
