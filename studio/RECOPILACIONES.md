@@ -34,3 +34,11 @@ Los 7 capítulos de «Planta 13» seguidos. Un edificio de doce plantas, un bot�
 **Descripción:**
 10 secretos y guiños escondidos en Grand Theft Auto VI que han encontrado los jugadores: Bigfoot en el pantano, el sombrero de Arthur Morgan, el barco de Michael y más. Rockstar Games no ha confirmado la mayoría. Sin spoilers de la historia. Arte propio, sin capturas del juego. ¿Cuál has encontrado tú? #gta6 #gtavi #eastereggs
 **Etiquetas:** GTA 6, GTA VI, easter eggs GTA 6, secretos GTA 6, GTA 6 curiosidades, Leonida, Vice City, Red Dead Redemption 2, recopilación
+
+## 21/12/2026
+
+### Continuará... — `Historias_Radio-Somonte_COMPLETA.mp4` (4 min 24 s)
+**Título:** La radio del pueblo hundido dijo su nombre… HISTORIA COMPLETA
+**Descripción:**
+Los 7 capítulos de «Radio Somonte» seguidos. Nora encuentra en casa de su abuelo una radio sin pilas que, a medianoche, dice su nombre desde Somonte, el pueblo que cubrió el embalse en 1969. Historia original de misterio del canal Continuará... ¿Quién crees que habla en Radio Peñavera? Suscríbete: ya ha empezado «El último tren de Nochebuena». #misterio #historias #suspense
+**Etiquetas:** historia completa, radio somonte, misterio, pueblo sumergido, embalse, historias de misterio, suspense, historias cortas, ficción, serie completa
