@@ -1,6 +1,6 @@
 # Radio Somonte — ficha de la serie
 
-Serie 3 del canal · 7 capítulos · empezada el 17/12/2026 · estado: **caps. 1-6 escritos (preview)**; cap. 7 (final) el 21/12/2026; desde el 19/12/2026 salen 2 capítulos al día.
+Serie 3 del canal · 7 capítulos · empezada el 17/12/2026 · estado: **SERIE COMPLETA: caps. 1-7 escritos (preview)**; cap. 7 (final) escrito el 21/12/2026 (0021-radio-somonte-cap7). Pendiente: recopilación «Radio Somonte completa».
 
 ## Premisa
 Un verano de sequía, el embalse deja asomar la torre de Somonte, el pueblo que el agua cubrió en 1969. Nora encuentra
@@ -58,7 +58,15 @@ nombre. Misterio de pueblo sumergido, con explicación humana al final (sin fant
   escondida, perdón; el agua cubre la torre; último gancho "Aquí Radio Peñavera… ¿hay alguien?". Aún no se ha
   explicado la pila escondida en la radio ni el motivo exacto de la pelea (puede quedar en una frase).
 
-## Propuesta de serie siguiente (serie 4, empieza el 21/12/2026): «El último tren de Nochebuena»
+- Cap. 7 (21/12/2026, A, GRAN FINAL): Dani sigue en la torre y el agua sube. En la orilla, Julián y Tomás se ven por
+  primera vez en cincuenta años; sin hablar, empujan la vieja barca y reman juntos en la tormenta. Dani está arriba, en
+  el arco, abrazado a la campana escondida (de bronce, 1969). Lo suben a la barca y los dos tocan la campana a la vez.
+  Tomás: "Perdóname" y le da la llave; Julián: "Quédatela. Vuelve a casa." El agua cubre la torre (solo asoma la cruz).
+  Guiño final: a medianoche la radio vuelve a encenderse sola: "Aquí Radio Peñavera… ¿hay alguien?" (hilo suelto para
+  un posible spin-off: quién emite desde Peñavera; Tomás ya vive con Julián). No se llegó a explicar en pantalla la
+  pila escondida ni el motivo exacto de la pelea (quedan como detalle de la ficha).
+
+## Propuesta de serie siguiente (serie 4, EMPEZADA el 21/12/2026; ficha en `series/ultimo-tren-nochebuena.md`): «El último tren de Nochebuena»
 Premisa: Nochebuena. Lucía (15) y su hermano Hugo (10) pierden el último tren a casa del abuelo y, en el andén vacío de
 una estación de montaña, llega un tren antiguo que no figura en ningún horario: "Expreso 24-12". Dentro, los
 pasajeros no saben qué año es y el revisor les dice que el tren solo para si alguien "devuelve lo que se llevó".
