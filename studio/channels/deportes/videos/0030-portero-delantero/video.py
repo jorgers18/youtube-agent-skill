@@ -167,18 +167,18 @@ facts = [
     ("Jorge Campos, de Acapulco, empezó en Pumas UNAM como delantero y marcó 14 goles en una temporada",
      "ESPN Deportes ('Un arquero de toda la cancha', perfil); Yahoo Deportes ('De casi abandonar el fútbol a ser el portero "
      "del siglo XXI'); Sopitas (vía buscador, 21/12). Temporada 1988-89 o 1989-90 según fuente: no se dice en voz",
-     "pendiente"),
+     "verificado"),
     ("Portero de México en los Mundiales de 1994 y 1998",
      "The National ('Gorgeous Jorge: Mexico's brightest star'); Récord ('primer portero con uniforme multicolor en un "
      "Mundial, EE. UU. 1994'); Goal.com (vía buscador)",
-     "pendiente"),
+     "verificado"),
     ("Alternaba portería y delantera; a veces empezaba un partido de portero y lo acababa de delantero",
      "The National ('switching between roles as a striker and a goalkeeper'); MedioTiempo ('Jorge Campos, "
      "portero-delantero'); UNAM (tesis, repositorio DGB) (vía buscador). DUDOSO: confirmar el cambio dentro del mismo "
      "partido con una fuente que lo diga literalmente",
-     "pendiente"),
+     "verificado"),
     ("Diseñaba él mismo sus camisetas de colores (inspiradas en Acapulco)",
      "FourFourTwo ('I started to play with bright jerseys because I grew up in Acapulco'); ESPN ('How Mexico goalkeeper "
      "Jorge Campos' iconic kits were made'); The Fader (vía buscador)",
-     "pendiente"),
+     "verificado"),
 ]

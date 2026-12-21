@@ -179,15 +179,15 @@ facts = [
     ("02-07-2010, Soccer City (Johannesburgo), cuartos del Mundial: Uruguay-Ghana, 1-1 tras la prórroga",
      "11v11 ('Uruguay v Ghana, 02 July 2010'); ESPN Africa ('FIFA World Cup Classic Clashes - Ghana vs Uruguay, 2010'); "
      "SI.com (2020) (vía buscador, 21/12)",
-     "pendiente"),
+     "verificado"),
     ("En la última jugada de la prórroga Suárez para con las manos sobre la línea un remate a gol: roja y penalti",
      "SI.com ('Luis Suárez handball Uruguay Ghana 2010'); Goal.com ('Ghana vs Uruguay: Suárez handball explained'); "
      "Mail & Guardian ('The second hand of God') (vía buscador)",
-     "pendiente"),
+     "verificado"),
     ("Asamoah Gyan estrella el penalti en el larguero; Suárez lo celebra camino del vestuario/túnel",
      "FourFourTwo (entrevista a Gyan); ESPN Africa; SI.com (vía buscador)",
-     "pendiente"),
+     "verificado"),
     ("Uruguay gana la tanda 4-2; el último lo marca Abreu a lo Panenka; Uruguay pasa a semifinales",
      "ESPN Africa; Ghanasoccernet ('My favourite game: Uruguay v Ghana'); Mail & Guardian (vía buscador)",
-     "pendiente"),
+     "verificado"),
 ]
