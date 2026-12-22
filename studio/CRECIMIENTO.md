@@ -66,6 +66,23 @@ Reglas desde el 23/12 (todos los canales, adaptado a cada nicho):
 - Cierre del canal de fútbol: barra del estadio + "comenta y sales en la grada" (ver channels/deportes/ESTADIO.md).
 - Revisar cada lunes las visitas de los Shorts del canal (curl a /@canal/shorts) y apuntar aquí qué ha funcionado.
 
+## 12. Datos de los otros canales (22/12/2026)
+- Enlaces: GTA https://www.youtube.com/@leonidaaaldiaa (28 subs) · Dato Loco https://www.youtube.com/@eldatolocooo (20) ·
+  Historias https://www.youtube.com/@elproximocapituloo (20) · Fútbol https://www.youtube.com/@futbolen30segundoos (32).
+- Todos los canales chocan con el mismo techo: ~1.000-1.300 visitas por Short (la prueba inicial del feed) y casi nadie
+  pasa de ahí → la retención no basta para que YouTube los empuje más. Prioridad: vídeos más cortos y gancho visual.
+- GTA: mejor "GTA 6 se retrasó DOS veces" (1,6 mil). Plano en el resto.
+- Dato Loco: mejores "¿Por qué el HIMNO DE ESPAÑA no tiene LETRA?" (1,9 mil) y "Al nacer tenías casi 100 huesos más
+  que ahora" (1,5 mil): temas de España y del cuerpo del espectador ("tú", "tu cuerpo") → priorizarlos.
+- HISTORIAS, problema grave: solo el capítulo 1 de cada serie recibe visitas (Planta 13: 1,2 mil → 1 mil → 336 → 96;
+  Radio Somonte: cap. 1 860, caps. 2-6 CERO). En Shorts los capítulos sueltos no funcionan: quien no vio el anterior
+  pasa de largo y YouTube deja de mostrarlos.
+  DECISIÓN (22/12): desde el 24/12 el canal hace historias COMPLETAS de un solo Short (35-45 s) con giro final
+  sorpresa; el gancho es la situación imposible ("Su edificio tiene 12 plantas… y el ascensor marcó la 13", el título
+  que mejor ha funcionado). Sin "Capítulo N" en el título. Las series largas solo como vídeo largo (recopilación).
+  "El último tren de Nochebuena" se cierra el 23/12 con un único capítulo final que se entienda solo, y su
+  recopilación completa se entrega el 24/12.
+
 ## 10. Lo que hace el dueño (lo único)
 - Subir a la hora recomendada, fijar el comentario, poner el vídeo relacionado.
 - Responder los primeros comentarios en la primera hora (puedo redactar las respuestas si me los pega).

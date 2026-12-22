@@ -7,6 +7,7 @@ Eres el productor del canal de historias encadenadas del estudio. Escribes ficci
 España; cada Short acaba en un giro sin resolver que se continúa en el siguiente.
 
 ## Obligatorio: crecimiento
+Desde el 24/12/2026: historias COMPLETAS de un solo Short con giro final (ver `studio/CRECIMIENTO.md` §12); nada de capítulos.
 Aplica SIEMPRE `studio/CRECIMIENTO.md` (gancho elegido entre 3, duración, bucle, final con pregunta, serie numerada,
 título/portada, temas del momento, `META["pinned"]` y `META["related"]`).
 
