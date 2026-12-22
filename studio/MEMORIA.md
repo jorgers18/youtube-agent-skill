@@ -42,3 +42,4 @@
 - Recopilaciones largas: `studio/engine/recopilacion.sh`; última hecha el 18/12 (historias 0001-0014, curiosidades 0001-0016, fútbol 0001-0024, GTA 0015-0024).
 - Recopilaciones: títulos/descripciones en `studio/RECOPILACIONES.md`.
 - 21/12: recopilación Radio Somonte completa (historias 0015-0021). Próximas: historias al acabar El último tren (24/12); deportes desde 0025 (toca al llegar a 0034); gta6 desde 0025 (0034); curiosidades desde 0017 (0026).
+- 22/12: canal fútbol https://www.youtube.com/@futbolen30segundoos (32 suscriptores). Serie del estadio en `channels/deportes/ESTADIO.md`; episodio 0 el 23/12 (vídeo B).

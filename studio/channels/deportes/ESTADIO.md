@@ -11,14 +11,26 @@ Nombre, arte, títulos y miniaturas propios (la mecánica no tiene copyright; no
 - No hay casi Shorts en español de "estadio que se construye con suscriptores y comentaristas en la grada" → hueco libre.
 
 ## Reglas de la serie
-- Metas (suscriptores del canal):
-  0 solar vacío y primera piedra · 100 césped y porterías · 250 primera grada · 500 focos · 1.000 marcador con el
-  nombre votado · 2.500 segunda grada · 5.000 techo · 10.000 estadio lleno + vídeo largo "partido inaugural".
+- Metas (suscriptores del canal; a 22/12/2026 hay 32):
+  32 solar vacío y primera piedra (episodio 0) · 50 césped · 100 porterías y banquillos · 250 primera grada · 500 focos ·
+  1.000 marcador con el nombre votado · 2.500 segunda grada · 5.000 techo · 10.000 estadio lleno + vídeo largo
+  "partido inaugural". La primera meta está cerca a propósito: una victoria rápida engancha.
 - Cada episodio: barra de progreso "faltan X", lo nuevo que se ha construido, y los @ de los comentaristas del episodio
   anterior en asientos/pancartas (solo el @, nunca nombres reales; filtrar insultos, spam y cuentas que parezcan de niños).
 - Votaciones en comentarios: nombre del estadio, colores del club, mascota, nombre de las gradas.
 - Cierre de TODOS los Shorts del canal: 2 s con la barra del estadio ("¡Comenta y sales en la grada!").
 - Frecuencia: 1 episodio cada 2-3 días (sustituye al vídeo B ese día) + el cierre en el resto.
 
-## Lo que hace falta
-- Enlace del canal de fútbol → número real de suscriptores (yt-dlp) y comentarios públicos de cada episodio para sacar los @.
+## Datos del canal
+- Canal: https://www.youtube.com/@futbolen30segundoos
+- Suscriptores: leer con `curl -s -A "Mozilla/5.0" -H "Accept-Language: es-ES" https://www.youtube.com/@futbolen30segundoos | grep -oE '[0-9.,]+ (mil )?suscriptores'`
+- Visitas por Short: `.../@futbolen30segundoos/shorts` (campo accessibilityText). yt-dlp de vídeos sueltos pide login
+  (bot check): los comentarios de cada episodio puede que haya que pedírselos al dueño (que los pegue o capture).
+- 22/12/2026: 32 suscriptores; casi todos los Shorts se quedan en ~1.200 visitas. Los mejores: "Perdieron 149-0 a
+  propósito" (2,9 mil), "La primera final del Mundial se jugó con 2 balones" (2,7 mil), "Tres amarillas al mismo
+  jugador" (2,1 mil): cifra absurda + situación imposible en el título. Conversión a suscriptor ~0,1 % → el estadio
+  y el cierre "comenta y sales en la grada" van a por eso.
+
+## Calendario
+- Episodio 0 "Empieza la obra": tanda del 23/12/2026 como vídeo B de fútbol (en lugar de Locuras #34).
+- Siguientes: cada 2-3 días, y siempre al cruzar una meta.
