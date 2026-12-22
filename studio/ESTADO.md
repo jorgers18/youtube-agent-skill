@@ -76,5 +76,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - 21/12 15:00 entregado (8 + recopilación Radio Somonte completa): deportes 0029-0030, gta6 0029-0030, curiosidades 0021-0022, historias 0021 final Radio Somonte y 0022 El último tren cap 1.
 
+- 22/12 15:00 entregado (8): deportes 0031-0032, gta6 0031-0032, curiosidades 0023-0024, historias El último tren caps 2-3.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6

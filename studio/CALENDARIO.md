@@ -41,7 +41,8 @@ con al menos 2 días (4 tandas) planificados por delante. Nunca repetir tema ent
 | 2026-12-19 | 15:00 | A 0025-cabezazo-zidane + B 0026-tregua-navidad | A 0025-coche-jurassic-park + B 0026-caseta-red-dead | A 0017-renos-ojos-azules + B 0018-mas-arboles-que-estrellas | A cap 3 + B cap 4 Radio Somonte (0017, 0018) | entregado |
 | 2026-12-20 | 15:00 | A 0027-mano-de-dios + B 0028-boxing-day-66 | A 0027-libro-red-dead + B 0028-coche-fast-furious | A 0019-dos-gordos-navidad + B 0020-koala-huellas-dactilares | A cap 5 + B cap 6 Radio Somonte (0019, 0020) | entregado |
 | 2026-12-21 | 15:00 | A 0029-mano-suarez + B 0030-portero-delantero | A 0029-casa-navidad + B 0030-casa-san-andreas | A 0021-invierno-mas-cerca-del-sol + B 0022-cuerpo-brilla-oscuridad | A 0021 cap 7 FINAL Radio Somonte + B 0022 El último tren cap 1 + recopilación Radio Somonte | entregado |
-| 2026-12-22 | 15:00 | A 0031 + B 0032 | A 0031 + B 0032 | A 0023 + B 0024 | A cap 2 + B cap 3 El último tren de Nochebuena (0023, 0024) | planificado |
+| 2026-12-22 | 15:00 | A 0031-iniesta-amarilla + B 0032-balotelli-fuego | A 0031-anuncio-accion-gracias + B 0032-meme-gta-7 | A 0023-navidad-prohibida-inglaterra + B 0024-flamencos-nacen-grises | A cap 2 + B cap 3 El último tren (0023, 0024) | entregado |
 | 2026-12-23 | 15:00 | A 0033 + B 0034 | A 0033 + B 0034 | A 0025 + B 0026 | A cap 4 + B cap 5 El último tren (0025, 0026) | planificado |
+| 2026-12-24 | 15:00 | A 0035 + B 0036 + recopilación fútbol 0025-0034 | A 0035 + B 0036 + recopilación GTA 0025-0034 | A 0027 + B 0028 + recopilación curiosidades 0017-0026 | A cap 6 + B cap 7 FINAL El último tren (0027, 0028) + recopilación completa | planificado |
 
 > Desde el 9/12/2026: una sola tanda diaria, entregada a las 15:00 (Madrid).
