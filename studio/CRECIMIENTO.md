@@ -52,6 +52,20 @@ Obligatorio para TODOS los vídeos de todos los canales desde la tanda del 19/12
   ("24 curiosidades del fútbol que no sabías"). Script: `studio/engine/recopilacion.sh salida.mp4 carpetas…`.
 - Se entregan en `zips/entregas/recopilaciones/`. Los largos suman tiempo de visualización y suscriptores.
 
+## 11. Fórmula viral con datos reales (22/12/2026, canal de fútbol: 32 suscriptores, ~1.200 visitas por Short)
+Los tres que más rinden: "Perdieron 149-0 a propósito" (2,9 mil), "La primera final del Mundial se jugó con 2 balones"
+(2,7 mil), "Tres amarillas al mismo jugador" (2,1 mil). Los formatos "Jugador año: …" y "Historias de…" no destacan.
+Reglas desde el 23/12 (todos los canales, adaptado a cada nicho):
+- TEMA: una cifra absurda o una situación imposible que se entienda sin saber nada (149-0, 2 balones, 3 amarillas).
+  Antes que la anécdota famosa, la rareza que nadie conoce. Prohibido elegir tema si no cabe en 6 palabras chocantes.
+- TÍTULO: ≤ 45 caracteres, empieza por la cifra o la acción imposible; sin "Nombre año:" delante; sin el nombre de la
+  serie (la serie va en el chip/portada). Ej.: "Metió un gol en propia… a propósito".
+- PRIMER FOTOGRAMA = miniatura del feed: la cifra/imposible en grande (≥ 140 px) desde el fotograma 0, sin fundidos.
+- DURACIÓN: fútbol, GTA y curiosidades 18-25 s (antes salían 26-31 s). 5 frases máximo. Historias 30-40 s.
+- PRIMERA FRASE = el título dicho en voz (refuerza lo que el espectador acaba de leer y evita que pase de largo).
+- Cierre del canal de fútbol: barra del estadio + "comenta y sales en la grada" (ver channels/deportes/ESTADIO.md).
+- Revisar cada lunes las visitas de los Shorts del canal (curl a /@canal/shorts) y apuntar aquí qué ha funcionado.
+
 ## 10. Lo que hace el dueño (lo único)
 - Subir a la hora recomendada, fijar el comentario, poner el vídeo relacionado.
 - Responder los primeros comentarios en la primera hora (puedo redactar las respuestas si me los pega).

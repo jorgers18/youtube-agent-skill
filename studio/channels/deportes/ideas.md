@@ -38,3 +38,13 @@ Formato: idea · por qué engancha · fuentes a comprobar · estado
 | 32 | Jorge Campos, portero de México (Mundiales 94 y 98) que empezó de delantero en Pumas (14 goles en una temporada), a veces cambiaba de puesto en el mismo partido y diseñaba sus camisetas | "Portero de México... y metía goles de delantero" | guion escrito (0030-portero-delantero, Locuras del fútbol #30); fuentes ESPN Deportes, Yahoo, Sopitas, The National, FourFourTwo, ESPN (vía buscador); temporada de los 14 goles omitida; **pendiente de verificación** |
 | 33 | Iniesta, gol en el minuto 116 de la final de 2010 (España 1-0 Países Bajos, 11-07-2010): camiseta por Dani Jarque y amarilla por quitarse la camiseta; España perdió el debut con Suiza | "Marcó el gol del Mundial... y le sacaron amarilla" | guion escrito (0031-iniesta-amarilla, Historias de los Mundiales #31); fuentes ESPN Deportes, FIFA Inside, RFEF, Soccerway ES, 442 Perfil (vía buscador); árbitro y pase omitidos; **pendiente de verificación** |
 | 34 | Balotelli (oct. 2011): fuegos artificiales en el baño incendian su casa la víspera del derbi; al día siguiente marca en el Man Utd 1-6 Man City (Old Trafford, 23-10-2011) con la camiseta "Why always me?"; días después, cara de una campaña de seguridad con petardos | "Le ardió la casa... y al día siguiente marcó" | guion escrito (0032-balotelli-fuego, Locuras del fútbol #32); fuentes Sky Sports, The Week, Goal, Yahoo, mancity.com, City AM, The Drum (vía buscador); quién encendió los cohetes y nombre de la campaña omitidos; **pendiente de verificación** |
+
+## Banco "cifra absurda / situación imposible" (22/12/2026, VERIFICAR con 2 fuentes antes de usar)
+- Barbados - Granada (Copa del Caribe 1994): Barbados se marca en propia a propósito para forzar la prórroga (gol de oro valía doble).
+- Australia 31-0 Samoa Americana (2001): récord de goleada internacional; Archie Thompson marca 13.
+- Partido de la Liga escocesa/inglesa suspendido porque un equipo se quedó con 6 (Sheffield United - WBA 2002, "Batalla de Bramall Lane").
+- Jugador traspasado a cambio de comida (Marius Cioară, 2006, "por 15 kg de salchichas"; comprobar que no sea solo un bulo).
+- Portero que marcó de cabeza en el último minuto para salvar al equipo (casos verificables).
+- El árbitro que expulsó a un jugador antes de empezar el partido (comprobar caso).
+- Gol olímpico directo desde el córner en una final.
+- Equipo que jugó un partido oficial con el portero de delantero por falta de jugadores.
