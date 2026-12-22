@@ -1,6 +1,6 @@
 # El último tren de Nochebuena — ficha de la serie
 
-Serie 4 del canal · 7 capítulos · empezada el 21/12/2026 · estado: **cap. 1 escrito (preview)**. Ritmo: 2 capítulos al
+Serie 4 del canal · 7 capítulos · empezada el 21/12/2026 · estado: **caps. 1-3 escritos (preview)**. Ritmo: 2 capítulos al
 día (A y B) para que el final (cap. 7) salga el 24/12/2026, Nochebuena: cap. 1 el 21/12; caps. 2-3 el 22/12;
 caps. 4-5 el 23/12; caps. 6-7 el 24/12.
 
@@ -53,3 +53,14 @@ explicación humana al final (nada sobrenatural).
   La puerta se abre sola; baja un revisor muy anciano (Aurelio, aún sin nombre en pantalla), mira su reloj de bolsillo
   (marca 1975) y sonríe: "Subid. Os estábamos esperando desde 1975" (cliffhanger). Aún no han subido; no han
   aparecido Marga, la carta ni el abuelo.
+- Cap. 2 (22/12/2026, A; 0023-ultimo-tren-cap2, «Vagón 7»): suben al tren (huele a carbón, madera vieja y turrón).
+  En el vagón 7 los pasajeros visten como en los 70 (pantalones de campana, gafas enormes); una señora con abrigo rojo
+  largo y pelo gris (Marga, aún sin nombre) mira por la ventana como si esperara a alguien. Hugo ve que las agujas del
+  reloj del vagón van hacia atrás. Lucía cierra los ojos un segundo y, al abrirlos, el asiento de Hugo está vacío:
+  solo queda su bufanda amarilla (cliffhanger).
+- Cap. 3 (22/12/2026, B; 0024-ultimo-tren-cap3, «El revisor»): Lucía recorre el pasillo gritando; ningún pasajero
+  reacciona. Al fondo, puerta «CABINA · PROHIBIDO EL PASO» y la risa de Hugo: está tranquilo junto al fogón con el
+  revisor, que se presenta como **Aurelio**: "Este tren no parará hasta que alguien devuelva lo que se llevó". Lucía
+  abre su mochila (morada) para demostrar que no llevan nada: dentro hay un sobre amarillento con sello antiguo y
+  matasellos de 1975 que ella no metió (cliffhanger). Aún no se ha leído el sobre ni ha aparecido el abuelo.
+  Siguiente: cap. 4 «La carta» (23/12, A).
