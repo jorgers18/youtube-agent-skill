@@ -74,8 +74,8 @@ def post(y, kind, txt, k=1.0):
     return (f'<g transform="translate(0,{y}) scale({k:.2f})" opacity="{min(1.0, k):.2f}">'
             f'<rect x="-200" y="-95" width="400" height="190" rx="22" fill="#fff" stroke="#111" stroke-width="5"/>'
             f'<g transform="translate(-120,0)">{pic}</g>'
-            f'<text x="-30" y="-20" {FONT} font-size="30" fill="#111">{txt[0]}</text>'
-            f'<text x="-30" y="22" {FONT} font-size="30" fill="#111">{txt[1]}</text>'
+            f'<text x="-30" y="-20" {FONT} font-size="28" fill="#111">{txt[0]}</text>'
+            f'<text x="-30" y="22" {FONT} font-size="28" fill="#111">{txt[1]}</text>'
             f'<text x="-30" y="66" {FONT} font-size="26" fill="{RED}">♥ ♥ ♥</text></g>')
 
 
@@ -90,8 +90,8 @@ def phone(x, y, s, t=0.0, k1=1.0, k2=1.0, k3=1.0, scroll=0.0):
             f'<text y="-360" {FONT} font-size="40" text-anchor="middle" fill="#fff">MEMES</text>'
             f'<g transform="translate(0,{-scroll:.0f})">'
             + post(-200, "box", ("¿Y el RAC7?", "¡otro año más!"), k1)
-            + post(30, "cry", ("salió antes un", "juego de dibujos"), k2)
-            + post(260, "cal", ("RAC7: retrasado", "otra vez"), k3)
+            + post(30, "cry", ("salió antes uno", "de dibujos"), k2)
+            + post(260, "cal", ("RAC7: ¡otro", "retraso!"), k3)
             + '</g></g>')
 
 
@@ -140,10 +140,10 @@ def calendar_flip(x, y, s, t=0.0, n=0):
 
 def s0(t, a, W, D):  # hook: phone with a meme about "7"
     k = ease((t - wt(W, "siete", D * 0.6)) / 0.4)
-    return (phone(540, 1180, 0.85, t, k1=1.0, k2=0.0, k3=0.0)
-            + badge(540, 1660, ease((t - wt(W, "ríe", D * 0.3)) / 0.4), "¿UN MEME DE GTA 7?", fill=GOLD, fs=56,
+    return (phone(540, 1120, 0.78, t, k1=1.0, k2=0.0, k3=0.0)
+            + badge(540, 1590, ease((t - wt(W, "ríe", D * 0.3)) / 0.4), "¿UN MEME DE GTA 7?", fill=GOLD, fs=56,
                     rot=-4)
-            + person(880, 1700, 0.42, flip=True, face="joy" if k > 0.5 else "shock",
+            + person(900, 1740, 0.36, flip=True, face="joy" if k > 0.5 else "shock",
                      mouth=a if a > 0.05 else None, hands=((-160, -140), (160, -140)), **GIRL))
 
 
