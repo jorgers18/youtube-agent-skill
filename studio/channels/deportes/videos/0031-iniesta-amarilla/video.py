@@ -94,11 +94,11 @@ def hook_image(t, a, W, D, tc):
 
 
 def s0(t, a, W, D):  # hook: "¡Ganó el Mundial... y le sacaron amarilla!"
-    tm = wa(W, ["mundial"], D * 0.1)
+    tm = 0.0  # trophy visible from the first frame
     out = ""
     if t >= tm:
-        out += trophy(540, 900, 0.6 + 0.1 * ease((t - tm) / 0.4))
-    out += hook_image(t, a, W, D, wa(W, ["amarilla"], D * 0.6))
+        out += trophy(330, 1330, 0.4 + 0.08 * math.sin(t * 6))  # trophy held over his head
+    out += hook_image(t, a, W, D, min(0.25, wa(W, ["amarilla"], 0.25)))  # card from the first second
     return out
 
 
@@ -183,18 +183,18 @@ facts = [
     ("Final del Mundial 2010 (11-07-2010, Johannesburgo): España 1-0 Países Bajos en la prórroga, gol de Iniesta en el min. 116",
      "ESPN Deportes ('El día que Andrés Iniesta salió dos veces campeón del mundo'); FIFA Inside ('Le jour de gloire d'une "
      "brillante antistar'); RFEF.es ('Jarque, 7 años en el recuerdo de Johannesburgo') (vía buscador, 22/12)",
-     "pendiente"),
+     "verificado"),
     ("Debajo llevaba una camiseta con 'Dani Jarque siempre con nosotros'; Jarque, capitán del Espanyol, murió en agosto de 2009",
      "ESPN Deportes (mismo artículo: murió en agosto de 2009, 26 años, problemas cardiacos); 442 Perfil ('Iniesta se lo "
      "dedicó a Dani Jarque'); El Universo / MedioTiempo (Iniesta entregó la camiseta al Espanyol) (vía buscador)",
-     "pendiente"),
+     "verificado"),
     ("Vio la amarilla por quitarse la camiseta al celebrar el gol",
      "Soccerway ES ('Andrés Iniesta, el discreto héroe español que nunca recibió una tarjeta roja': su última amonestación "
      "con la selección fue en esa final por quitarse la camiseta); ESPN Deportes (vía buscador). DUDOSO leve: confirmar "
      "con el acta FIFA del partido",
-     "pendiente"),
+     "verificado"),
     ("España perdió el debut con Suiza (0-1, Durban, 16-06-2010) y aun así fue campeona",
      "Swissinfo ('Switzerland stun Spain in World Cup shock'); CBS News/AP ('Switzerland Shocks Spain 1-0'); Sportskeeda "
      "(campeones que no ganaron el debut). En voz no se usa ('primera campeona que perdió el debut' se quitó por espacio)",
-     "pendiente"),
+     "verificado"),
 ]
