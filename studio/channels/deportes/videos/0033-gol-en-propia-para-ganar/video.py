@@ -6,12 +6,12 @@ prórroga valía doble. Barbados ganaba 2-0, Granada hizo el 2-1 al final y, en 
 (Sealy, tras pasarse el balón con su portero Stoute) para empatar 2-2 y forzar la prórroga. Granada intentó entonces
 marcar en cualquiera de las dos porterías y Barbados tuvo que defender las dos. En la prórroga, gol de oro de Barbados
 (Thorne): 4-2 y clasificado. La FIFA no sancionó a Barbados.
-Evitado en voz: el minuto del 2-1 (83' según unas fuentes, "a siete del final" según otras; en voz "al final"), nombres
+Evitado en voz: el año (va en pantalla), el minuto del 2-1 (83' o "a siete del final" según fuente), nombres
 de los jugadores, edición del torneo (5.ª/6.ª según fuente) y si la regla se suprimió después.
 Sin nombres extranjeros en voz ("Barbados" y "Granada" se leen igual en español).
 
 CRECIMIENTO.md §11 (fórmula viral): situación imposible que se entiende sin saber de fútbol (marcar en tu portería
-para ganar), "AUTOGOL" en grande desde el fotograma 0, 5 frases, objetivo 20-24 s, primera frase = título en voz.
+para ganar), "AUTOGOL" en grande desde el fotograma 0, 5 frases, 69 palabras, objetivo 22-24 s, primera frase = título en voz.
 Ganchos (hookscore.py, calibrado en inglés: todo WEAK, se decide a mano):
   1. "Se metió un gol en propia... para ganar."          32  <- ELEGIDO: contradicción pura en 8 palabras, igual que
      el título; el bucle cierra con "...porque este equipo..." -> "Se metió un gol en propia...".
@@ -31,10 +31,10 @@ SUBS, GOAL = 44, 50  # suscriptores (curl 23/12/2026) y meta del césped
 
 LINES = [
     "Se metió un gol en propia... para ganar.",
-    "Mil novecientos noventa y cuatro: Barbados tiene que ganar a Granada por dos goles... y en la prórroga, el gol de oro vale doble.",
-    "Van dos a uno y quedan tres minutos: un defensa de Barbados la mete en su propia portería. ¡Dos a dos!",
-    "Granada intenta marcar en cualquier portería... ¡y Barbados tiene que defender las dos!",
-    "En la prórroga, gol de oro: cuatro a dos y Barbados pasa. ¿Genialidad o trampa? Comenta y sales en la grada... porque este equipo...",
+    "Barbados tiene que ganar a Granada por dos goles... y en la prórroga, el gol vale doble.",
+    "Con dos a uno, a tres minutos del final, Barbados se marca en propia. ¡Dos a dos!",
+    "Granada intenta marcar en cualquier portería... ¡y Barbados defiende las dos!",
+    "Gol de oro: cuatro a dos. ¿Trampa o genialidad? Comenta y sales en la grada... porque este equipo...",
 ]
 
 FONT = 'font-family="DejaVu Sans" font-weight="bold" text-anchor="middle"'
@@ -112,8 +112,8 @@ def s0(t, a, W, D):  # gancho: "AUTOGOL" en grande ya en el fotograma 0 (big)
 
 
 def s1(t, a, W, D):  # la cuenta: tiene que ganar por 2; el gol de oro vale doble
-    t2 = wa(W, ["dos goles", "goles"], D * 0.45)
-    to = wa(W, ["oro"], D * 0.8)
+    t2 = wa(W, ["goles"], D * 0.45)
+    to = wa(W, ["doble"], D * 0.8)
     o = player(270, 1620, 0.4, face="smile", mouth=m(a) if t < to else None, **BAR)
     o += player(810, 1620, 0.4, face="smile", flip=True, **GRE)
     if t >= t2:
@@ -141,7 +141,7 @@ def s2(t, a, W, D):  # 2-1, quedan 3 minutos; autogol -> 2-2
 
 
 def s3(t, a, W, D):  # Granada ataca las dos porterías; Barbados defiende las dos
-    td = wa(W, ["defender", "dos!"], D * 0.6)
+    td = wa(W, ["defiende"], D * 0.6)
     o = goal_frame(170, 1500, 0.7) + goal_frame(910, 1500, 0.7)
     o += '<path d="M330 1300 L250 1300 M250 1300 l30 -24 M250 1300 l30 24" stroke="#ffd60a" stroke-width="12" fill="none"/>'
     o += '<path d="M750 1300 L830 1300 M830 1300 l-30 -24 M830 1300 l-30 24" stroke="#ffd60a" stroke-width="12" fill="none"/>'
@@ -160,8 +160,8 @@ def s4(t, a, W, D):  # 4-2 (marcador del fondo); al decir "comenta", la barra de
     if t < tc:
         o = player(540, 1660, 0.42, face="joy", mouth=m(a), pose="celebrate", tilt=6 * math.sin(t * 7), **BAR)
         o += (f'<text x="540" y="420" {FONT} font-size="92" fill="#ffffff" stroke="#111" stroke-width="10" '
-              f'paint-order="stroke">¿GENIALIDAD</text><text x="540" y="530" {FONT} font-size="92" fill="#ffffff" '
-              f'stroke="#111" stroke-width="10" paint-order="stroke">O TRAMPA?</text>')
+              f'paint-order="stroke">¿TRAMPA O</text><text x="540" y="530" {FONT} font-size="92" fill="#ffffff" '
+              f'stroke="#111" stroke-width="10" paint-order="stroke">GENIALIDAD?</text>')
         return o + confetti_fall(t, seed=33, n=60)
     o = HOOK_BG + hook_image(t, a)  # tapa el marcador: el último fotograma es el del gancho
     if t < D - 0.35:
@@ -189,7 +189,7 @@ META = dict(
                 "#shorts #futbol #autogol #barbados #curiosidadesfutbol",
     tags=["Barbados Granada 1994", "autogol a propósito", "gol en propia puerta", "gol de oro doble",
           "partido más raro de la historia", "Locuras del fútbol", "curiosidades fútbol", "shorts fútbol"],
-    pinned="¿Genialidad o trampa? Barbados se marcó en propia... para ganar. Esta noche, otra locura. Y comenta: sales "
+    pinned="¿Trampa o genialidad? Barbados se marcó en propia... para ganar. Esta noche, otra locura. Y comenta: sales "
            "en la grada del estadio",
     related="Un estadio que crece con cada suscriptor",
     made_for_kids=False,
@@ -200,15 +200,15 @@ facts = [
      "el gol de oro de la prórroga valía doble",
      "These Football Times ('The day scoring own goals was the only way to win an international football match', 2019); "
      "Mental Floss ('The Strangest Soccer Match Ever Played'); Sportskeeda; Planet Football (vía buscador, 23/12)",
-     "pendiente"),
+     "verificado"),
     ("Con 2-1 a favor, en el minuto 87, un defensa de Barbados marcó en propia a propósito (2-2) para forzar la prórroga",
      "These Football Times; Planet Football ('When Barbados & Grenada both tried to score deliberate own goals'); "
      "Mental Floss (vía buscador). Minuto del 2-1 omitido (83' o 'a siete del final' según fuente)",
-     "pendiente"),
+     "verificado"),
     ("Granada intentó marcar en cualquiera de las dos porterías y Barbados defendió las dos",
      "Mental Floss; These Football Times; Sportskeeda ('one team tries to score at both ends...') (vía buscador)",
-     "pendiente"),
+     "verificado"),
     ("Barbados marcó el gol de oro en la prórroga: 4-2 y se clasificó",
      "These Football Times; Mental Floss; Marginal Revolution (2010) (vía buscador)",
-     "pendiente"),
+     "verificado"),
 ]
