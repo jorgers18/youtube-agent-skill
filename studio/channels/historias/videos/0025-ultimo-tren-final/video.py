@@ -9,7 +9,7 @@ Ganchos candidatos (CRECIMIENTO.md §1/§11, situación imposible, primera frase
   2. "Un tren que no existe paró a medianoche. El revisor dijo: os esperábamos."
   3. "En su mochila apareció una carta de hace cincuenta años."
 Bucle: acaba con el tren iluminado en la nieve y "¿Tú habrías esperado cincuenta años?"; empieza con el mismo tren.
-Cartel desde el fotograma 0 (sin fundido): "TREN DE 1975".
+Cartel desde el fotograma 0 (sin fundido): "PERDIERON EL ÚLTIMO… UN TREN DE 1975".
 
 Dibujos nuevos: Marga (abrigo rojo largo, pelo gris), el abuelo Ramón (pelo blanco, gafas, abrigo marrón, bufanda),
 carta abierta, andén del pueblo con guirnalda y farolas, corazones. El resto se reutiliza de los caps. 1-3.
@@ -23,10 +23,10 @@ TAG = "EL ÚLTIMO TREN · FINAL"
 
 LINES = [
     "Perdieron el último tren de Nochebuena… y subieron a uno de mil novecientos setenta y cinco.",
-    "Lucía y su hermano Hugo, solos en la nieve. El revisor, un anciano, sonrió: os estábamos esperando.",
+    "Lucía y Hugo, solos en la nieve. El revisor, un anciano, sonrió: os estábamos esperando.",
     "En la mochila de Lucía apareció una carta antigua que ella no había metido.",
     "Era para Marga, una pasajera. Al leer quién la enviaba, rompió a llorar: Ramón, el abuelo de Lucía.",
-    "No era magia: era un tren histórico de ferroviarios jubilados, amigos del abuelo. Él les pidió que recogieran a sus nietos.",
+    "No era magia: era un tren histórico de ferroviarios jubilados. El abuelo les pidió que recogieran a sus nietos.",
     "Y la carta la escondió él en la mochila. Llevaba cincuenta años sin atreverse a entregarla.",
     "En el andén del pueblo esperaba Ramón. Marga bajó del tren… y se abrazaron. Feliz Navidad.",
     "¿Tú habrías esperado cincuenta años? Comenta. Sígueme: cada día una historia nueva.",
@@ -445,8 +445,9 @@ def banner(txt, y, size=150, fill=GOLD):
 # ---------------------------------------------------------------- scenes
 def s0(t, a, W, D):  # hook: impossible 1975 train in the snow, big sign from frame 0
     return (locomotive(620, 1440, 0.62, t, 1.0) + steam(470, 1200, t, 1.0) + snow(t, 0.9)
-            + banner("TREN DE 1975", 560, 150, GOLD)
-            + banner("PERDIERON EL ÚLTIMO", 700, 72, "#fff"))
+            + banner("PERDIERON EL ÚLTIMO…", 440, 64, "#fff")
+            + banner("UN TREN", 600, 150, GOLD)
+            + banner("DE 1975", 790, 200, RED))
 
 
 def s1(t, a, W, D):  # Lucía and Hugo alone; the old conductor smiles
@@ -498,8 +499,8 @@ def s6(t, a, W, D):  # reunion on the village platform: they hug. Merry Christma
     th = wt(W, "abrazaron", D * 0.5)
     p = ease((t - th) / 0.6) if t >= th else 0.0
     o = [carriage(540, 1250, 0.7, "7", 1.0, 1.0), snow(t, 0.7),
-         ramon(330 + 110 * p, 1520, 0.5, face="joy"), marga(760 - 110 * p, 1520, 0.5, flip=True, face="joy"),
-         lucia(130, 1640, 0.32, face="joy"), hugo(960, 1680, 0.28, flip=True, face="joy")]
+         ramon(300 + 120 * p, 1500, 0.62, face="joy"), marga(780 - 120 * p, 1500, 0.62, flip=True, face="joy"),
+         lucia(110, 1660, 0.36, face="joy"), hugo(980, 1700, 0.32, flip=True, face="joy")]
     if t >= th:
         o.append(heart(540, 1150, 1.4, p))
         o.append(text_pop("¡FELIZ NAVIDAD!", 540, 700, p, size=100, fill=RED))
@@ -509,7 +510,8 @@ def s6(t, a, W, D):  # reunion on the village platform: they hug. Merry Christma
 def s7(t, a, W, D):  # question + follow
     k = ease(t / 0.4)
     return (locomotive(620, 1500, 0.55, t, 1.0) + steam(480, 1290, t, 1.0) + snow(t, 0.9)
-            + text_pop("¿50 AÑOS ESPERANDO?", 540, 660, k, size=84, fill=GOLD)
+            + text_pop("¿50 AÑOS", 540, 520, k, size=130, fill=GOLD)
+            + text_pop("ESPERANDO?", 540, 660, k, size=110, fill=GOLD)
             + text_pop("COMENTA", 540, 800, ease((t - 0.5) / 0.3), size=90, fill="#fff")
             + text_pop("CADA DÍA UNA HISTORIA", 540, 920, ease((t - 1.0) / 0.3), size=64, fill=PINK))
 
@@ -522,11 +524,11 @@ SCENES = [
     dict(bg=bg_cab(1.0), fn=s4, h="La verdad"),
     dict(bg=bg_carriage_inside(), fn=s5, h="El abuelo"),
     dict(bg=bg_village(), fn=s6, h="El andén del pueblo"),
-    dict(bg=bg_station(), fn=s7, h="El último tren de Nochebuena", sub="Historia completa"),
+    dict(bg=bg_station(), fn=s7),
 ]
 
 META = dict(
-    title="Perdieron el último tren… y subieron a uno de 1975 (FINAL)",
+    title="Perdieron el tren… y subieron a uno de 1975",
     thumb="TREN DE 1975",
     description="Nochebuena. Lucía y Hugo pierden el último tren y, a medianoche, para en la estación un tren de vapor "
                 "que no sale en ningún horario. El revisor les dice que los esperaban desde 1975, y en la mochila de "

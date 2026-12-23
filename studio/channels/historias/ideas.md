@@ -5,4 +5,22 @@
 | 1 | Serie «Mensaje de mañana» (7 capítulos, ficha en `series/mensaje-de-manana.md`) | "Recibió un mensaje de su propio número… enviado mañana" | **serie completa**: caps. 1 a 7 escritos (0001-…-cap1 … 0007-…-cap7, final), **pendientes del visto bueno**. Siguiente: serie nueva «Planta 13» (empezada el 10/12/2026). Hilo suelto para un posible spin-off: el olvidado de 2006 |
 | 2 | Serie «Planta 13» (7 capítulos, ficha en `series/planta-13.md`) | "Su edificio tiene 12 plantas… y el ascensor marcó la 13" | **serie completa**: caps. 1 a 7 escritos (0008-planta-13-cap1 10/12, 0009-planta-13-cap2 11/12, 0010-planta-13-cap3 12/12, 0011-planta-13-cap4 13/12, 0012-planta-13-cap5 14/12, 0013-planta-13-cap6 15/12, 0014-planta-13-cap7 16/12/2026 = final, preview OK), pendientes de producción. Siguiente: serie nueva (empieza el 17/12/2026). Hilo suelto para spin-off: el botón «-1» |
 | 3 | Serie «Radio Somonte» (7 capítulos, ficha en `series/radio-somonte.md`) | "La radio no tenía pilas… y a medianoche dijo su nombre" | **serie completa**: caps. 1-7 escritos (0015…0020 del 17 al 20/12, 0021-radio-somonte-cap7 21/12/2026 = final, preview OK), pendientes de producción. Pendiente: recopilación «Radio Somonte completa». Hilo suelto para spin-off: «Radio Peñavera… ¿hay alguien?» |
-| 4 | Serie «El último tren de Nochebuena» (7 capítulos, ficha en `series/ultimo-tren-nochebuena.md`) | "Perdieron el último tren. Y llegó uno imposible." | **en curso**: caps. 1-3 escritos (0022-ultimo-tren-cap1 21/12; 0023-ultimo-tren-cap2 y 0024-ultimo-tren-cap3 22/12/2026, preview OK), pendientes de producción. Siguiente: caps. 4 «La carta» y 5 «El túnel» (23/12); final (cap. 7) previsto el 24/12, Nochebuena |
+| 4 | Serie «El último tren de Nochebuena» (ficha en `series/ultimo-tren-nochebuena.md`) | "Perdieron el tren… y subieron a uno de 1975" | **serie completa**: caps. 1-3 (0022-0024) + final en un solo Short **0025-ultimo-tren-final** (23/12/2026, preview OK), pendientes de producción. Recopilación completa: 24/12 |
+| 5 | **Historia completa** «La ventana del noveno» (0026-ventana-piso-9) | "Vive en un 9º piso… y le escriben en la ventana" | **escrita** 23/12/2026, preview OK, pendiente de producción. Primera historia completa de un Short (formato nuevo, CRECIMIENTO.md §12) |
+
+## Historias completas de un Short (formato desde el 24/12/2026)
+Regla: situación imposible en la primera frase y en el título (≤50 caracteres), 35-45 s, giro final que lo explica
+todo (humano, sin violencia), pregunta para comentar + "Sígueme: cada día una historia nueva". Chip HISTORIA COMPLETA.
+
+| # | Título (situación imposible) | Giro final | Estado |
+|---|------------------------------|------------|--------|
+| H1 | Su casa tiene 3 cuartos… y el plano dibuja 4 | Tras el armario, el cuarto tapiado donde su abuelo guardaba las cartas que nunca envió a su hija: ella | pendiente |
+| H2 | Su perro ladra cada noche a las 3:33… a una pared | Detrás, un reloj de cuco olvidado que solo suena a esa hora; dentro, una foto del primer dueño del perro | pendiente |
+| H3 | Le llegó un mensaje de su abuela… que no tiene móvil | La abuela lleva un mes aprendiendo a escondidas con el nieto del vecino para felicitarle el cumpleaños | pendiente |
+| H4 | Su reloj se paraba cada día a la misma hora | Era la hora a la que nació; su padre lo trucó años atrás para que nunca la olvidara | pendiente |
+| H5 | Compró un libro usado… y llevaba su nombre dentro | La dedicatoria era de su madre a su padre antes de que él naciera: le pusieron el nombre del libro | pendiente |
+| H6 | En la foto de clase hay un alumno que nadie recuerda | Es el profesor de jóvenes, que se coló en la foto el día que se jubiló su maestro | pendiente |
+| H7 | Cada mañana, su coche aparecía limpio de nieve | Lo limpiaba el vecino anciano al que ella saludaba cada día; era su forma de dar las gracias | pendiente |
+| H8 | El último pasajero del autobús no tenía reflejo | El "pasajero" era un maniquí que el conductor llevaba a casa para el escaparate de su hija | pendiente |
+| H9 | La llamaron desde su propio número | Era su móvil viejo, en el cajón de su madre, que lo usaba para escucharle el buzón de voz | pendiente |
+| H10 | Su buzón recibe cartas para alguien que murió en 1960 | Cada año las escribe la vecina del 3º: son las cartas que su novio le escribió y ella le contesta | pendiente |

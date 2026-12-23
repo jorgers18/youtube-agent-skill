@@ -1,6 +1,6 @@
 # El último tren de Nochebuena — ficha de la serie
 
-Serie 4 del canal · 7 capítulos · empezada el 21/12/2026 · estado: **caps. 1-3 escritos (preview)**. Ritmo: 2 capítulos al
+Serie 4 del canal · 7 capítulos · empezada el 21/12/2026 · estado: **COMPLETA** (caps. 1-3 + final en un solo Short, 0025-ultimo-tren-final, 23/12/2026, preview OK). Ritmo: 2 capítulos al
 día (A y B) para que el final (cap. 7) salga el 24/12/2026, Nochebuena: cap. 1 el 21/12; caps. 2-3 el 22/12;
 caps. 4-5 el 23/12; caps. 6-7 el 24/12.
 
@@ -64,3 +64,15 @@ explicación humana al final (nada sobrenatural).
   abre su mochila (morada) para demostrar que no llevan nada: dentro hay un sobre amarillento con sello antiguo y
   matasellos de 1975 que ella no metió (cliffhanger). Aún no se ha leído el sobre ni ha aparecido el abuelo.
   Siguiente: cap. 4 «La carta» (23/12, A).
+
+## Cierre (23/12/2026) — cambio de formato
+Por CRECIMIENTO.md §12 (los caps. 2+ tienen 0 visitas en Shorts) no se hacen los caps. 4-7 sueltos: se condensan en un
+único Short que se entiende solo, **0025-ultimo-tren-final** (título «Perdieron el tren… y subieron a uno de 1975»,
+chip «EL ÚLTIMO TREN · FINAL», related = Radio Somonte completa). La recopilación larga de la serie se entrega el 24/12.
+- Revelado en el final: la carta (sobre de 1975) es para **Marga**, pasajera del vagón 7; al leer el remitente rompe a
+  llorar: es **Ramón**, el abuelo de Lucía y Hugo. No era magia: el Expreso 24-12 es un **tren histórico de ferroviarios
+  jubilados**, amigos del abuelo, que recrean cada Nochebuena el viaje de 1975; Ramón les pidió que recogieran a sus
+  nietos (de ahí "os estábamos esperando"). La carta la escondió él en la mochila de Lucía: llevaba 50 años sin
+  atreverse a entregarla. En el andén del pueblo (guirnalda, farolas) Ramón espera; Marga baja y se abrazan. Feliz Navidad.
+- Se omiten por brevedad (sin contradecirlos): el reloj que iba hacia atrás, el túnel, el "abuelo con 50 años menos" y la
+  dinamo. Se descarta el gancho «Expreso 31-12»: la historia queda cerrada.
