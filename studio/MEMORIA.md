@@ -44,3 +44,4 @@
 - 21/12: recopilación Radio Somonte completa (historias 0015-0021). Próximas: historias al acabar El último tren (24/12); deportes desde 0025 (toca al llegar a 0034); gta6 desde 0025 (0034); curiosidades desde 0017 (0026).
 - 22/12: canal fútbol https://www.youtube.com/@futbolen30segundoos (32 suscriptores). Serie del estadio en `channels/deportes/ESTADIO.md`; episodio 0 el 23/12 (vídeo B).
 - 22/12: enlaces de los 4 canales en CRECIMIENTO.md §12. Historias pasa a historias completas de un Short desde el 24/12 (los capítulos 2+ tenían 0 visitas).
+- 23/12: fútbol 44 suscriptores (de 32 el 22/12, tras el episodio 0 del estadio). Si el 24/12 hay ≥50, el B es el episodio 1 (césped).
