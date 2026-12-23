@@ -31,6 +31,16 @@ Nombre, arte, títulos y miniaturas propios (la mecánica no tiene copyright; no
   jugador" (2,1 mil): cifra absurda + situación imposible en el título. Conversión a suscriptor ~0,1 % → el estadio
   y el cierre "comenta y sales en la grada" van a por eso.
 
+## Aficionados en la grada
+- Desde el episodio 1 (comentarios del ep. 0, captura del dueño 23/12/2026): @VanessaGòmez-b1f · @TheAnnggelitto ·
+  @ElJoelinton777 · @gabrielaherrera666.
+
+## Votación abierta: nombre del estadio (desde el episodio 1)
+- Opciones: Santiago (@VanessaGòmez-b1f) · Hugo (@TheAnnggelitto) · Joel (@ElJoelinton777) · Mayco (@gabrielaherrera666).
+- Se vota en comentarios; el ganador sale en el marcador de la meta de 1.000.
+- 23/12/2026: 44 suscriptores (barra 44/50; faltan 6 para el césped).
+
 ## Calendario
 - Episodio 0 "Empieza la obra": tanda del 23/12/2026 como vídeo B de fútbol (en lugar de Locuras #34).
+- Episodio 1 "Ya hay 4 aficionados en mi estadio": videos/0036-estadio-ep1 (44/50).
 - Siguientes: cada 2-3 días, y siempre al cruzar una meta.
