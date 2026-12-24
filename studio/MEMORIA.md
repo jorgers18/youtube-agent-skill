@@ -45,3 +45,4 @@
 - 22/12: canal fútbol https://www.youtube.com/@futbolen30segundoos (32 suscriptores). Serie del estadio en `channels/deportes/ESTADIO.md`; episodio 0 el 23/12 (vídeo B).
 - 22/12: enlaces de los 4 canales en CRECIMIENTO.md §12. Historias pasa a historias completas de un Short desde el 24/12 (los capítulos 2+ tenían 0 visitas).
 - 23/12: fútbol 44 suscriptores (de 32 el 22/12, tras el episodio 0 del estadio). Si el 24/12 hay ≥50, el B es el episodio 1 (césped).
+- 24/12: recopilaciones fútbol 0025-0033+0035, GTA 0025-0034, curiosidades 0017-0026, historias El último tren (0022-0025). Próximas: fútbol desde 0037, GTA desde 0035, curiosidades desde 0027, historias cada 10 historias completas (desde 0026).

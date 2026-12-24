@@ -42,3 +42,43 @@ Los 7 capítulos de «Planta 13» seguidos. Un edificio de doce plantas, un bot�
 **Descripción:**
 Los 7 capítulos de «Radio Somonte» seguidos. Nora encuentra en casa de su abuelo una radio sin pilas que, a medianoche, dice su nombre desde Somonte, el pueblo que cubrió el embalse en 1969. Historia original de misterio del canal Continuará... ¿Quién crees que habla en Radio Peñavera? Suscríbete: ya ha empezado «El último tren de Nochebuena». #misterio #historias #suspense
 **Etiquetas:** historia completa, radio somonte, misterio, pueblo sumergido, embalse, historias de misterio, suspense, historias cortas, ficción, serie completa
+
+## 24/12/2026
+### Fútbol: 10 locuras
+0:00 Zidane 2006: el mejor, EXPULSADO en la final
+0:26 Navidad de 1914: el partido IMPOSIBLE en la guerra
+0:52 Maradona en México 86: la MANO y el gol imposible
+1:19 Boxing Day 1963: 66 goles en UN solo día
+1:45 Suárez, Mundial 2010: la mano MÁS polémica
+2:14 Jorge Campos: 14 goles... y portero del MUNDIAL
+2:42 Iniesta 2010: gol en la final... y AMARILLA
+3:12 Balotelli 2011: le ardió la casa y marcó al DERBI
+3:43 Se metió un gol en propia… para ganar
+4:06 Se quedaron con 6 y suspendieron el partido
+### GTA 6: 10 easter eggs (2)
+0:00 GTA 6 esconde el mítico coche de Jurassic Park
+0:27 GTA 6: este perro vive en una mansión de Red Dead
+0:54 GTA 6 esconde un libro que lo conecta con Red Dead
+1:21 GTA 6 esconde el coche verde de Fast & Furious
+1:50 GTA 6 tiene una casa en NAVIDAD los 365 días
+2:16 GTA 6: la casa que ya salía en San Andreas en 2021
+2:45 GTA 6: el anuncio secreto que apareció de repente
+3:12 GTA 6 ya se burla de GTA 7: el meme escondido
+3:39 GTA 6 te convierte en RANA
+4:00 GTA 6 esconde a su propio JEFE
+### Curiosidades: 10 datos locos (2)
+0:00 Los renos cambian el COLOR de sus ojos en invierno
+0:25 Hay MÁS árboles en la Tierra que estrellas en el cielo
+0:51 Lotería de Navidad: el año IMPOSIBLE de los dos Gordos
+1:16 Koalas: sus huellas son IGUALES que las tuyas
+1:43 Solsticio: en invierno estamos MÁS cerca del Sol
+2:06 Tu cuerpo BRILLA en la oscuridad y no lo ves
+2:30 La Navidad estuvo PROHIBIDA durante 13 años
+2:57 Flamencos: por qué son ROSAS (y no nacen así)
+3:23 Por la mañana mides 1 cm más que de noche
+3:43 Esta isla cambia de país cada 6 meses
+### Historias: El último tren completa
+0:00 El último tren de Nochebuena 1: el tren IMPOSIBLE
+0:38 El último tren de Nochebuena 2: el reloj va HACIA ATRÁS
+1:18 El último tren de Nochebuena 3: el tren NO PARARÁ
+1:57 Perdieron el tren… y subieron a uno de 1975

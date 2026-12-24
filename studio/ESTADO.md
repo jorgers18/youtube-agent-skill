@@ -80,5 +80,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - 23/12 15:00 entregado (8, primera tanda con la fórmula viral §11 y historias completas): deportes 0033 y 0035, gta6 0033-0034, curiosidades 0025-0026, historias 0025 final tren y 0026 ventana piso 9. Fútbol: 44 suscriptores (32 el 22/12).
 
+- 24/12 15:00 entregado (8 + 4 recopilaciones: fútbol 0025-0035, GTA 0025-0034, curiosidades 0017-0026, El último tren completa). Fútbol 44 suscriptores.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
