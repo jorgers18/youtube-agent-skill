@@ -49,3 +49,5 @@ Formato: idea · por qué engancha · fuentes a comprobar · estado
 - Gol olímpico directo desde el córner en una final.
 - Equipo que jugó un partido oficial con el portero de delantero por falta de jugadores.
 - 23/12/2026: Barbados 4-2 Granada (1994) -> guion 0033-gol-en-propia-para-ganar (Locuras #33). Sheffield United-West Brom 2002 (se quedan con 6) -> guion 0035-se-quedaron-con-6 (Locuras #35). Australia 31-0 ya estaba hecho (0006-trece-goles): no repetir.
+
+- Usados 24/12: Sam Bartram niebla 25-12-1937 (0037), Norwich 18-0 Brighton 25-12-1940 (0038).

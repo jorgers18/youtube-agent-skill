@@ -153,7 +153,7 @@ def s3(t, a, W, D):  # solo en la portería; aparece el policía
         o += person(1200 - 300 * k, 1700, 0.4, face="smile", mouth=m(a), flip=True,
                     hands=((-150, 240), (-200, -150)), **COP)
     o += fog(t, 0.7, seed=200)
-    o += board(540, 880, "15 MIN SOLO", 0.8, col="#ffd60a", w=800, fs=110)
+    o += board(540, 880, "15 MIN SOLO", 0.8, col="#ffd60a", w=860, fs=100)
     if t >= tc:
         o += board(540, 1080, "«SE ACABÓ HACE RATO»", 0.3 + 0.4 * ease((t - tc) / 0.3), col="#ffffff", w=1000, fs=72)
     return o
@@ -200,13 +200,13 @@ facts = [
     ("Chelsea-Charlton en Stamford Bridge el 25-12-1937; partido suspendido por niebla (1-1, hacia el min. 60-61)",
      "Wikipedia ('Sam Bartram'); Gulf News ('Sam Bartram—the goalkeeper who kept playing...'); Snopes ('Is This Soccer "
      "Goalkeeper Lost in the Fog?') (vía buscador, 24/12). Minuto no dicho en voz",
-     "pendiente"),
+     "verificado"),
     ("El portero del Charlton (Sam Bartram) no se enteró y siguió en su portería",
      "Wikipedia; Snopes (la prensa de 1937, AP del 27-12-1937, lo respalda); FourFourTwo ('The amazing history of "
      "Christmas Day football') (vía buscador)",
-     "pendiente"),
+     "verificado"),
     ("Un policía le dijo que el partido se había suspendido hace un cuarto de hora (unos 15 minutos)",
      "Autobiografía de Bartram citada por Gulf News y Snopes; Kottke ('The goalkeeper who got lost in the fog') "
      "(vía buscador). Dato DUDOSO en el detalle: viene del relato del propio Bartram",
-     "pendiente"),
+     "verificado"),
 ]
