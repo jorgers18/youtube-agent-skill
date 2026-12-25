@@ -1,0 +1,6 @@
+{
+ "script": "Vamos a construir un edificio de misterios... con vosotros. Hoy solo hay un portal con los buzones vacíos... y somos veintitrés. Cada suscriptor sube el edificio, y en cada piso pasa la historia que elijáis entre dos. Si comentas, tu arroba sale en un buzón. Y a los diez mil... se abre la planta trece. ¿Cómo se llama el edificio? Comenta tu nombre y suscríbete, porque...",
+ "heard": "Vamos a construir un edificio de misterios con vosotros. Hoy solo hay un portal con los buzones vacíos y somos 23. Cada suscriptor sube el edificio y en cada piso pasa la historia que elijáis entre dos. Si comentas tu arroba sale en un buzón y a los 10.000 se abre la planta 13. ¿Cómo se llama el edificio? Comenta tu nombre y suscríbete, porque.",
+ "similarity_raw": 0.939,
+ "note": "Numbers are heard as digits, so raw similarity below 1.0 is normal; read both texts."
+}

@@ -82,5 +82,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - 24/12 15:00 entregado (8 + 4 recopilaciones: fútbol 0025-0035, GTA 0025-0034, curiosidades 0017-0026, El último tren completa). Fútbol 44 suscriptores.
 
+- 25/12 15:00 entregado (8): deportes 0039-0040, gta6 0037 + Garaje ep0, curiosidades 0029 + Museo ep0, historias 0029 + Edificio ep0. Subs: fútbol 45, GTA 30, Dato Loco 24, Historias 23.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
