@@ -45,7 +45,7 @@ con al menos 2 días (4 tandas) planificados por delante. Nunca repetir tema ent
 | 2026-12-23 | 15:00 | A 0033-gol-en-propia-para-ganar + B 0035-se-quedaron-con-6 | A 0033-rana-pantano + B 0034-jefe-escondido | A 0025-manana-mides-1cm-mas + B 0026-isla-cambia-de-pais | A 0025-ultimo-tren-final + B 0026-ventana-piso-9 | entregado |
 | 2026-12-24 | 15:00 | A 0037-portero-en-la-niebla + B 0038-dieciocho-a-cero-navidad + recopilación 10 locuras | A 0035-remaster-del-remake + B 0036-meme-scooter-bros + recopilación | A 0027-papa-noel-codigo-postal + B 0028-nariz-respira-por-turnos + recopilación | A 0027-coche-sin-nieve + B 0028-llamada-propio-numero + El último tren completa | entregado |
 | 2026-12-25 | 15:00 | A 0039-diecisiete-goles-navidad + B 0040-dos-partidos-un-dia | A 0037-cromo-de-messi + B 0038-garaje-ep0 | A 0029-estomago-se-renueva + B 0030-museo-ep0 | A 0029-cartas-1960 + B 0030-edificio-ep0 | entregado |
-| 2026-12-26 | 15:00 | A 0041 + B 0042 (estadio ep. 2 si ≥50 subs o con comentarios nuevos) | A 0039 + B 0040 | A 0031 + B 0032 | A 0031 + B 0032 historias completas (piso 2…) | planificado |
+| 2026-12-26 | 15:00 | A 0041 + B 0042 ESTADIO ep. 2 CÉSPED (55 subs, meta 50 cruzada; barra 55/100) | A 0039 + B 0040 | A 0031 + B 0032 | A 0031 + B 0032 historias completas (piso 2…) | planificado |
 | 2026-12-27 | 15:00 | A 0043 + B 0044 | A 0041 + B 0042 GARAJE ep. 1 si hay comentarios | A 0033 + B 0034 MUSEO ep. 1 si hay comentarios | A 0033 + B 0034 EDIFICIO ep. 1 si hay comentarios | planificado |
 
 > Desde el 9/12/2026: una sola tanda diaria, entregada a las 15:00 (Madrid).

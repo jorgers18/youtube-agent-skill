@@ -47,3 +47,4 @@
 - 23/12: fútbol 44 suscriptores (de 32 el 22/12, tras el episodio 0 del estadio). Si el 24/12 hay ≥50, el B es el episodio 1 (césped).
 - 24/12: recopilaciones fútbol 0025-0033+0035, GTA 0025-0034, curiosidades 0017-0026, historias El último tren (0022-0025). Próximas: fútbol desde 0037, GTA desde 0035, curiosidades desde 0027, historias cada 10 historias completas (desde 0026).
 - 25/12: series de comunidad en GTA (Garaje), Dato Loco (Museo) e Historias (Edificio); ep. 0 el 25/12 como B. Ver studio/COMUNIDAD.md. Desde entonces todos los Shorts cierran con su barra.
+- 25/12 noche: el dueño dice que las series de comunidad funcionan muy bien en todos los canales (más seguidores que en todo lo anterior). Subs: fútbol 55 (cruzó 50 → estadio ep. 2 CÉSPED el 26/12), GTA 31, Dato Loco 38, Historias 26. Prioridad: mantener los episodios de comunidad.
