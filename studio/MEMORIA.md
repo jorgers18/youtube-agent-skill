@@ -46,3 +46,4 @@
 - 22/12: enlaces de los 4 canales en CRECIMIENTO.md §12. Historias pasa a historias completas de un Short desde el 24/12 (los capítulos 2+ tenían 0 visitas).
 - 23/12: fútbol 44 suscriptores (de 32 el 22/12, tras el episodio 0 del estadio). Si el 24/12 hay ≥50, el B es el episodio 1 (césped).
 - 24/12: recopilaciones fútbol 0025-0033+0035, GTA 0025-0034, curiosidades 0017-0026, historias El último tren (0022-0025). Próximas: fútbol desde 0037, GTA desde 0035, curiosidades desde 0027, historias cada 10 historias completas (desde 0026).
+- 25/12: series de comunidad en GTA (Garaje), Dato Loco (Museo) e Historias (Edificio); ep. 0 el 25/12 como B. Ver studio/COMUNIDAD.md. Desde entonces todos los Shorts cierran con su barra.

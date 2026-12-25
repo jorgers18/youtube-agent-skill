@@ -44,7 +44,7 @@ con al menos 2 días (4 tandas) planificados por delante. Nunca repetir tema ent
 | 2026-12-22 | 15:00 | A 0031-iniesta-amarilla + B 0032-balotelli-fuego | A 0031-anuncio-accion-gracias + B 0032-meme-gta-7 | A 0023-navidad-prohibida-inglaterra + B 0024-flamencos-nacen-grises | A cap 2 + B cap 3 El último tren (0023, 0024) | entregado |
 | 2026-12-23 | 15:00 | A 0033-gol-en-propia-para-ganar + B 0035-se-quedaron-con-6 | A 0033-rana-pantano + B 0034-jefe-escondido | A 0025-manana-mides-1cm-mas + B 0026-isla-cambia-de-pais | A 0025-ultimo-tren-final + B 0026-ventana-piso-9 | entregado |
 | 2026-12-24 | 15:00 | A 0037-portero-en-la-niebla + B 0038-dieciocho-a-cero-navidad + recopilación 10 locuras | A 0035-remaster-del-remake + B 0036-meme-scooter-bros + recopilación | A 0027-papa-noel-codigo-postal + B 0028-nariz-respira-por-turnos + recopilación | A 0027-coche-sin-nieve + B 0028-llamada-propio-numero + El último tren completa | entregado |
-| 2026-12-25 | 15:00 | A 0039 + B 0040 | A 0037 + B 0038 | A 0029 + B 0030 | A 0029 + B 0030 historias completas | planificado |
+| 2026-12-25 | 15:00 | A 0039 + B 0040 | A 0037 + B 0038 EL GARAJE ep. 0 (COMUNIDAD.md) | A 0029 + B 0030 EL MUSEO ep. 0 (COMUNIDAD.md) | A 0029 historia completa + B 0030 EL EDIFICIO ep. 0 (COMUNIDAD.md) | planificado |
 | 2026-12-26 | 15:00 | A 0041 + B 0042 (estadio ep. 2 si ≥50 subs) | A 0039 + B 0040 | A 0031 + B 0032 | A 0031 + B 0032 historias completas | planificado |
 
 > Desde el 9/12/2026: una sola tanda diaria, entregada a las 15:00 (Madrid).
