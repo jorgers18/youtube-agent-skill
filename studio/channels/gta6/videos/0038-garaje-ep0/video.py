@@ -73,9 +73,6 @@ def bg_garage(seed=0, sky=("#12002b", "#5a189a")):
     o += '<rect x="40" y="620" width="1000" height="40" fill="#1b1b2f"/>'
     o += f'<rect x="90" y="690" width="900" height="{FLOOR - 690}" fill="#3d405b"/>'  # hueco sin portón
     o += f'<path d="M90 690 h900" stroke="{CYAN}" stroke-width="8" stroke-dasharray="30 20"/>'  # guía donde irá el portón
-    # cartel de neón vacío (el nombre se vota)
-    o += (f'<rect x="290" y="545" width="500" height="110" rx="20" fill="#0d0f16" stroke="{PINK}" stroke-width="8" '
-          f'opacity=".95"/><text x="540" y="620" {FONT} font-size="50" fill="{PINK}" opacity=".55">GARAJE ????</text>')
     # suelo con plazas pintadas
     o += f'<rect x="0" y="{FLOOR}" width="1080" height="{1920 - FLOOR}" fill="#1b1b2f"/>'
     o += f'<rect x="0" y="{FLOOR}" width="1080" height="10" fill="{PINK}"/>'
@@ -87,10 +84,10 @@ def bg_garage(seed=0, sky=("#12002b", "#5a189a")):
 
 
 def hook_sign():
-    return (f'<g transform="translate(540,1000)"><rect x="-450" y="-170" width="900" height="300" rx="30" fill="#0d0f16" '
+    return (f'<g transform="translate(540,1040)"><rect x="-450" y="-150" width="900" height="270" rx="30" fill="#0d0f16" '
             f'stroke="{CYAN}" stroke-width="10" opacity=".93"/>'
-            f'<text x="0" y="-60" {FONT} font-size="62" fill="#ffffff">UN GARAJE QUE CRECE</text>'
-            f'<text x="0" y="70" {FONT} font-size="96" fill="{PINK}">CONTIGO</text></g>')
+            f'<text x="0" y="-60" {FONT} font-size="58" fill="#ffffff">CADA SUSCRIPTOR</text>'
+            f'<text x="0" y="70" {FONT} font-size="84" fill="{PINK}">= +GARAJE</text></g>')
 
 
 # ------------------------------------------------------------------ piezas animadas
@@ -269,18 +266,18 @@ def s4(t, a, W, D):  # votación + cierre del garaje; bucle: termina en la image
         lines = [("¿CÓMO SE LLAMA", -70, 56, "#ffffff"), ("EL GARAJE?", 0, 56, "#ffffff")]
         if t >= tc:
             lines += [(f"GARAJE {cur}______", 88, 50, GOLD)]
-        o += card(540, 1300, 860, 250, lines, 0.4 + 0.6 * k)
+        o += card(540, 1295, 860, 250, lines, 0.4 + 0.6 * k)
     elif t < D - 0.35:
         o += garage_bar(t, tb, y=1350)
     return o
 
 
 SCENES = [
-    dict(bg=bg_garage(0) + hook_sign(), fn=s0, big="30/50", h="Un garaje que crece contigo"),
+    dict(bg=bg_garage(0) + hook_sign(), fn=s0, big="30/50", h="Un garaje que crece con cada suscriptor"),
     dict(bg=bg_garage(1, ("#0b0028", "#3c096c")), fn=s1, h="Hoy: un garaje vacío", sub="y un escúter solitario"),
-    dict(bg=bg_garage(2, ("#03045e", "#7209b7")), fn=s2, h="Cada suscriptor = +garaje"),
+    dict(bg=bg_garage(2, ("#03045e", "#7209b7")), fn=s2, h="Las metas del garaje"),
     dict(bg=bg_garage(3, ("#370617", "#9d0208")), fn=s3, h="¿Comentas? Tu coche entra", sub="con tu @ · episodio 1"),
-    dict(bg=bg_garage(0) + hook_sign(), fn=s4, big="30/50", h="Un garaje que crece contigo"),
+    dict(bg=bg_garage(0) + hook_sign(), fn=s4, big="30/50", h="Un garaje que crece con cada suscriptor"),
 ]
 
 META = dict(

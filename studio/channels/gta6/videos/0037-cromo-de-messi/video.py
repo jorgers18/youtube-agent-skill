@@ -34,7 +34,7 @@ SUBS, GOAL = 30, 50
 
 LINES = [
     # Fonética: "Ge te a seis" = GTA 6; "Rocstar".
-    "Ge te a seis esconde a Messi en un cromo.",
+    "¿Ge te a seis esconde a Messi en un cromo?",
     "Entre los cromos de fútbol del juego hay un delantero que se llama León Correo.",
     "Y juega en el Vice City Club de Fútbol: un club inventado de Miami... ¿Te suena?",
     "Rocstar no lo ha confirmado: lo encontraron los jugadores.",
@@ -84,7 +84,7 @@ def card(x, y, s=1.0, rot=0.0, name=True, shine=0.0):
          f'<rect x="-230" y="-330" width="460" height="660" rx="30" fill="{GOLD}" stroke="#111" stroke-width="10"/>'
          f'<rect x="-200" y="-300" width="400" height="460" rx="18" fill="{CYAN}"/>'
          f'<rect x="-200" y="40" width="400" height="120" fill="{PINK}" opacity=".85"/>')
-    o += player(0, 120, 0.42, skin="light", hair="buzz", haircol="#5a3a1a", shirt="#ffffff", shirt2=PINK, stripes=True,
+    o += player(0, 40, 0.38, skin="light", hair="buzz", haircol="#5a3a1a", shirt="#ffffff", shirt2=PINK, stripes=True,
                 shorts="#111", num="9", numcol="#111", face="joy")
     o += crest(150, -230, 0.55)
     if name:
@@ -177,18 +177,18 @@ def s4(t, a, W, D):  # pregunta + cierre del garaje; bucle: termina en la imagen
 
 
 SCENES = [
-    dict(bg=bg_neon_city(37), fn=s0, big="¿MESSI?", h="GTA 6 esconde a Messi en un cromo"),
+    dict(bg=bg_neon_city(37), fn=s0, big="¿MESSI?", h="¿GTA 6 esconde a Messi en un cromo?"),
     dict(bg='<rect width="1080" height="1920" fill="#3a0ca3"/>', fn=s1, h="Cromos de fútbol", sub="dentro del juego"),
     dict(bg=bg_beach_sunset(), fn=s2, h="Vice City C.F.", sub="¿A quién te recuerda?"),
     dict(bg='<rect width="1080" height="1920" fill="#2d6a4f"/>', fn=s3, h="¿Guiño de Rockstar?",
          sub="Lo encontraron los jugadores"),
-    dict(bg=bg_neon_city(37), fn=s4, big="¿MESSI?", h="GTA 6 esconde a Messi en un cromo"),
+    dict(bg=bg_neon_city(37), fn=s4, big="¿MESSI?", h="¿GTA 6 esconde a Messi en un cromo?"),
 ]
 
 META = dict(
-    title="GTA 6 esconde a Messi en un cromo",
+    title="¿GTA 6 esconde a Messi en un cromo?",
     thumb="#37 ¿MESSI?",
-    description="GTA 6 esconde a Messi en un cromo: entre los cromos de fútbol del juego hay un delantero inventado "
+    description="¿GTA 6 esconde a Messi en un cromo? entre los cromos de fútbol del juego hay un delantero inventado "
                 "llamado León Correo, del Vice City Club de Fútbol (Vice City es el Miami del juego). Rockstar no lo ha "
                 "confirmado: lo encontraron los jugadores y lo cuentan Vandal y Kotaku en Español. Easter egg #37 de la "
                 "serie. Sin spoilers. Arte propio, sin capturas ni personajes del juego.\n\n"
