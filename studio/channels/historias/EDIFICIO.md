@@ -1,0 +1,50 @@
+# El Edificio de los Misterios — estado de la serie de comunidad
+
+Reglas generales en `studio/COMUNIDAD.md`. Episodios: Ep. 0 = presentación; luego cada 2-3 días y siempre que se cruce
+una meta (el B del día). Todos los Shorts del canal cierran con ~2 s de la barra del edificio + "¡Comenta y tu nombre
+sale en un buzón!".
+
+## Suscriptores
+| Fecha | Subs | Nota |
+|---|---|---|
+| 25/12/2026 | 23 | Ep. 0 (0030-edificio-ep0) |
+
+## Metas (plantas)
+| Subs | Se abre | Estado |
+|---|---|---|
+| 50 | Portal + buzones con nombre | pendiente (barra 23/50) |
+| 100 | Planta 1 | pendiente |
+| 250 | Planta 2 | pendiente |
+| 500 | Azotea | pendiente |
+| 1.000 | Placa con el nombre votado | pendiente |
+| 2.500 | Sótano | pendiente |
+| 5.000 | Ascensor | pendiente |
+| 10.000 | Planta 13 (guiño a "el ascensor marcó la 13") | pendiente |
+
+## Reglas que se dicen en los episodios
+1. Cada suscriptor sube el edificio.
+2. Cada comentarista sale con su @ en un buzón del portal (solo el @, filtrado: nada ofensivo ni nombres reales completos).
+3. En cada episodio se vota qué historia pasa en el siguiente piso (dos títulos).
+4. A los 10.000 se abre la planta 13.
+Los @ pueden salir de fondo (buzones, timbres), nunca como personajes malos. Nada de terror.
+
+## Buzones (@ de comentaristas)
+Ninguno todavía. Se rellenan en el Ep. 1 con los comentarios del Ep. 0 (el dueño manda captura).
+
+## Votaciones
+| Episodio | Pregunta | Opciones | Resultado |
+|---|---|---|---|
+| Ep. 0 (25/12) | ¿Cómo se llama el edificio? | libre (comentarios) | pendiente |
+
+## Historias por piso
+| Piso | Historia | Vídeo | Fecha |
+|---|---|---|---|
+| Piso 1 | Recibe cartas para un hombre que murió en 1960 (Clara, piso 1; Remedios, vecina del 3.º) | 0029-cartas-1960 | 25/12/2026 |
+
+Nota: la del piso 1 es un avance (la planta 1 se "abre" a los 100). Desde el Ep. 1, cada piso nuevo se vota entre
+dos títulos.
+
+## Episodios
+| Ep. | Vídeo | Fecha | Contenido |
+|---|---|---|---|
+| 0 | 0030-edificio-ep0 | 25/12/2026 | Portal con buzones vacíos, planta 13 en la niebla, barra 23/50, votación del nombre |

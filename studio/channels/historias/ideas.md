@@ -23,4 +23,4 @@ todo (humano, sin violencia), pregunta para comentar + "Sígueme: cada día una 
 | H7 | Cada mañana, su coche aparecía limpio de nieve | Lo limpiaba el vecino anciano al que ella saludaba cada día; era su forma de dar las gracias | **usada**: 0027-coche-sin-nieve (24/12/2026, Nochebuena, preview OK) |
 | H8 | El último pasajero del autobús no tenía reflejo | El "pasajero" era un maniquí que el conductor llevaba a casa para el escaparate de su hija | pendiente |
 | H9 | La llamaron desde su propio número | Era su móvil viejo, en el cajón de su madre, que lo usaba para escucharle el buzón de voz | **usada**: 0028-llamada-propio-numero (24/12/2026, preview OK) |
-| H10 | Su buzón recibe cartas para alguien que murió en 1960 | Cada año las escribe la vecina del 3º: son las cartas que su novio le escribió y ella le contesta | pendiente |
+| H10 | Su buzón recibe cartas para alguien que murió en 1960 | Cada año las escribe la vecina del 3º: son las cartas que su novio le escribió y ella le contesta | **usada**: 0029-cartas-1960 (25/12/2026, Navidad, piso 1 del Edificio, preview OK) |
