@@ -33,3 +33,8 @@ Reglas de los episodios:
 - Metas: 50 portal + buzones · 100 planta 1 · 250 planta 2 · 500 azotea · 1.000 placa con el nombre votado · 2.500 sótano · 5.000 ascensor · 10.000 planta 13.
 - Votación: qué historia pasa en el próximo piso (el público elige entre 2 títulos).
 - Cierre: "Comenta y tu nombre aparece en un buzón".
+
+## Leer comentarios (desde 25/12, sin captura del dueño)
+`python3 studio/engine/comentarios.py @handle 8` → comentarios públicos de los 8 últimos Shorts (reintenta si YouTube redirige).
+Handles: @futbolen30segundoos, @leonidaaaldiaa, @eldatolocooo, @elproximocapituloo.
+Filtrar: fuera los comentarios del propio canal, los insultos y los @ ofensivos. Cuenta votos solo si nombran una opción.
