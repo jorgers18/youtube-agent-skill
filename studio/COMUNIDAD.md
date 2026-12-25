@@ -38,3 +38,9 @@ Reglas de los episodios:
 `python3 studio/engine/comentarios.py @handle 8` → comentarios públicos de los 8 últimos Shorts (reintenta si YouTube redirige).
 Handles: @futbolen30segundoos, @leonidaaaldiaa, @eldatolocooo, @elproximocapituloo.
 Filtrar: fuera los comentarios del propio canal, los insultos y los @ ofensivos. Cuenta votos solo si nombran una opción.
+
+## Comprobación final (orden del dueño, 25/12): JUSTO ANTES de mandar la tanda
+1. Volver a leer los suscriptores (curl) y los comentarios (comentarios.py) de los 4 canales.
+2. Si los suscriptores han cambiado: actualizar SUBS/la barra en los video.py del día y volver a ejecutar solo `make.py render` (no cambia la voz y es rápido). Si cambia también lo que se dice en voz, `make.py all`.
+3. Si hay comentaristas nuevos en el último episodio y hoy toca episodio: añadir sus @ a la grada, placas, coches o buzones y volver a ejecutar render.
+4. En el mensaje al dueño, una línea con los suscriptores actuales y los comentarios nuevos.

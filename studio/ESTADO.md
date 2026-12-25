@@ -84,5 +84,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - 25/12 15:00 entregado (8): deportes 0039-0040, gta6 0037 + Garaje ep0, curiosidades 0029 + Museo ep0, historias 0029 + Edificio ep0. Subs: fútbol 45, GTA 30, Dato Loco 24, Historias 23.
 
+- Regla del dueño (25/12): justo antes de mandar la tanda, volver a comprobar suscriptores y comentarios y actualizar los vídeos (COMUNIDAD.md, "Comprobación final").
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
