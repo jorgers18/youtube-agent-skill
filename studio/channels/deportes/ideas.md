@@ -51,3 +51,4 @@ Formato: idea · por qué engancha · fuentes a comprobar · estado
 - 23/12/2026: Barbados 4-2 Granada (1994) -> guion 0033-gol-en-propia-para-ganar (Locuras #33). Sheffield United-West Brom 2002 (se quedan con 6) -> guion 0035-se-quedaron-con-6 (Locuras #35). Australia 31-0 ya estaba hecho (0006-trece-goles): no repetir.
 
 - Usados 24/12: Sam Bartram niebla 25-12-1937 (0037), Norwich 18-0 Brighton 25-12-1940 (0038).
+- Usados 25/12 (Navidad): Tranmere 13-4 Oldham 26-12-1935, 9 goles de Bunny Bell y penalti fallado (0039-diecisiete-goles-navidad, Locuras #39); Len Shackleton, dos partidos con dos clubes el 25-12-1940 (0040-dos-partidos-un-dia, Locuras #40). Descartado: Marius Cioară "por salchichas" (no aparece en fuentes fiables).
