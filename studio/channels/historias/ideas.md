@@ -14,11 +14,11 @@ todo (humano, sin violencia), pregunta para comentar + "Sígueme: cada día una 
 
 | # | Título (situación imposible) | Giro final | Estado |
 |---|------------------------------|------------|--------|
-| H1 | Su casa tiene 3 cuartos… y el plano dibuja 4 | Tras el armario, el cuarto tapiado donde su abuelo guardaba las cartas que nunca envió a su hija: ella | pendiente |
+| H1 | Su casa tiene 3 cuartos… y el plano dibuja 4 | Tras el armario, el cuarto tapiado donde su abuelo guardaba las cartas que nunca envió a su hija: ella | **usada** (reescrita: 30 regalos de cumpleaños del abuelo tras la puerta tapiada): 0032-cuarto-del-plano (26/12/2026, piso 3 del Edificio, preview OK) |
 | H2 | Su perro ladra cada noche a las 3:33… a una pared | Detrás, un reloj de cuco olvidado que solo suena a esa hora; dentro, una foto del primer dueño del perro | pendiente |
 | H3 | Le llegó un mensaje de su abuela… que no tiene móvil | La abuela lleva un mes aprendiendo a escondidas con el nieto del vecino para felicitarle el cumpleaños | pendiente |
 | H4 | Su reloj se paraba cada día a la misma hora | Era la hora a la que nació; su padre lo trucó años atrás para que nunca la olvidara | pendiente |
-| H5 | Compró un libro usado… y llevaba su nombre dentro | La dedicatoria era de su madre a su padre antes de que él naciera: le pusieron el nombre del libro | pendiente |
+| H5 | Compró un libro usado… y llevaba su nombre dentro | La dedicatoria era de su madre a su padre antes de que él naciera: le pusieron el nombre del libro | **usada**: 0031-libro-con-su-nombre (26/12/2026, piso 2 del Edificio, preview OK) |
 | H6 | En la foto de clase hay un alumno que nadie recuerda | Es el profesor de jóvenes, que se coló en la foto el día que se jubiló su maestro | pendiente |
 | H7 | Cada mañana, su coche aparecía limpio de nieve | Lo limpiaba el vecino anciano al que ella saludaba cada día; era su forma de dar las gracias | **usada**: 0027-coche-sin-nieve (24/12/2026, Nochebuena, preview OK) |
 | H8 | El último pasajero del autobús no tenía reflejo | El "pasajero" era un maniquí que el conductor llevaba a casa para el escaparate de su hija | pendiente |

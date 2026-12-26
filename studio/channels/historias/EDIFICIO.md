@@ -8,6 +8,7 @@ sale en un buzón!".
 | Fecha | Subs | Nota |
 |---|---|---|
 | 25/12/2026 | 23 | Ep. 0 (0030-edificio-ep0) |
+| 26/12/2026 | 27 | Barra 27/50 en 0031 y 0032 |
 
 ## Metas (plantas)
 | Subs | Se abre | Estado |
@@ -40,6 +41,8 @@ Ninguno todavía. Se rellenan en el Ep. 1 con los comentarios del Ep. 0 (el due�
 | Piso | Historia | Vídeo | Fecha |
 |---|---|---|---|
 | Piso 1 | Recibe cartas para un hombre que murió en 1960 (Clara, piso 1; Remedios, vecina del 3.º) | 0029-cartas-1960 | 25/12/2026 |
+| Piso 2 | Compró un libro usado y dentro ponía su nombre (Martín, piso 2) | 0031-libro-con-su-nombre | 26/12/2026 |
+| Piso 3 | Su piso tiene 3 cuartos… y el plano dibuja 4 (Nuria, piso 3, otra puerta del rellano de Remedios) | 0032-cuarto-del-plano | 26/12/2026 |
 
 Nota: la del piso 1 es un avance (la planta 1 se "abre" a los 100). Desde el Ep. 1, cada piso nuevo se vota entre
 dos títulos.
