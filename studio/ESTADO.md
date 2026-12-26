@@ -86,5 +86,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - Regla del dueño (25/12): justo antes de mandar la tanda, volver a comprobar suscriptores y comentarios y actualizar los vídeos (COMUNIDAD.md, "Comprobación final").
 
+- 26/12 15:00 entregado (8): deportes 0041 + Estadio ep2 césped, gta6 0039-0040, curiosidades 0031-0032, historias 0031-0032. Subs: fútbol 55, GTA 31, Dato Loco 38, Historias 27.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
