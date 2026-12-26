@@ -196,8 +196,8 @@ facts = [
      "en el descuento, después del 3.er gol del Mamoré, hubo más de 50 expulsados (43 jugadores más técnicos/dirigentes)",
      "Band (53: 43 jugadores, 8 de comisiones técnicas y 2 dirigentes); Al Jazeera (5-11-2026: 51, 43 jugadores y 8 "
      "técnicos); O Tempo / Flashscore (51) (vía buscador, 26/12)",
-     "pendiente"),
+     "verificado"),
     ("El récord anterior: 36 expulsados en Claypole-Victoriano Arenas (Primera D argentina, febrero de 2011)",
      "Guinness World Records ('Most red cards in a football match'); Al Jazeera (5-11-2026); TNT Sports",
-     "pendiente"),
+     "verificado"),
 ]

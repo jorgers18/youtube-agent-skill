@@ -34,13 +34,21 @@ Nombre, arte, títulos y miniaturas propios (la mecánica no tiene copyright; no
 ## Aficionados en la grada
 - Desde el episodio 1 (comentarios del ep. 0, captura del dueño 23/12/2026): @VanessaGòmez-b1f · @TheAnnggelitto ·
   @ElJoelinton777 · @gabrielaherrera666.
+- Desde el episodio 2 (comentarios del ep. 1, pasados por el dueño 26/12/2026), 9 nuevos: @agustinlopez3402 ·
+  @sellamapereira · @Joantube_hispanohablante12 · @Mateofisic · @justoanamaria4099 · @Tiziano-h3t ·
+  @HugoGarciaJiménez-q5p · @Anouar-s6e5u · @Lospinguinoslocos. Total en la grada: 13.
 
 ## Votación abierta: nombre del estadio (desde el episodio 1)
 - Opciones: Santiago (@VanessaGòmez-b1f) · Hugo (@TheAnnggelitto) · Joel (@ElJoelinton777) · Mayco (@gabrielaherrera666).
 - Se vota en comentarios; el ganador sale en el marcador de la meta de 1.000.
 - 23/12/2026: 44 suscriptores (barra 44/50; faltan 6 para el césped).
+- Recuento al ep. 2 (26/12/2026): Santiago 2 · Joel 2 · Hugo 1 · Mayco 0 ("Bernabéu" propuesto fuera de lista: no cuenta).
+  Empate Santiago-Joel: la votación sigue abierta y se decide en el episodio 3.
+- 26/12/2026: 55 suscriptores: meta de 50 (césped) CRUZADA. Barra 55/100; siguiente meta 100 = porterías y banquillos.
 
 ## Calendario
 - Episodio 0 "Empieza la obra": tanda del 23/12/2026 como vídeo B de fútbol (en lugar de Locuras #34).
 - Episodio 1 "Ya hay 4 aficionados en mi estadio": videos/0036-estadio-ep1 (44/50).
-- Siguientes: cada 2-3 días, y siempre al cruzar una meta.
+- Episodio 2 "Mi estadio ya tiene césped (55/100)": videos/0042-estadio-ep2 (tanda del 26/12/2026): césped que crece,
+  13 en la grada, empate Santiago-Joel. Cierre: "comenta y sales en la grada del episodio 3".
+- Siguientes: cada 2-3 días, y siempre al cruzar una meta. Episodio 3: desempate del nombre.

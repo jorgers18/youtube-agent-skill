@@ -52,3 +52,4 @@ Formato: idea · por qué engancha · fuentes a comprobar · estado
 
 - Usados 24/12: Sam Bartram niebla 25-12-1937 (0037), Norwich 18-0 Brighton 25-12-1940 (0038).
 - Usados 25/12 (Navidad): Tranmere 13-4 Oldham 26-12-1935, 9 goles de Bunny Bell y penalti fallado (0039-diecisiete-goles-navidad, Locuras #39); Len Shackleton, dos partidos con dos clubes el 25-12-1940 (0040-dos-partidos-un-dia, Locuras #40). Descartado: Marius Cioară "por salchichas" (no aparece en fuentes fiables).
+- Usado 26/12: Uberlândia-Mamoré (Mineiro Sub-20, 1-11-2026), más de 50 expulsados, supera los 36 de Claypole-Victoriano Arenas 2011 (0041-cincuenta-expulsados, Locuras #41). El total exacto varía (50-53 según fuente): en voz "más de cincuenta".
