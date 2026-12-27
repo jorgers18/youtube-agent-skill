@@ -32,7 +32,7 @@ TAG = "EL EDIFICIO · EP. 1"
 
 LINES = [
     "El primer buzón de mi edificio ya tiene dueño.",
-    "Es de Jimena García, que propone llamarlo: A Renzo. ¿Tienes otro nombre?",
+    "Es de nuestra primera vecina, que propone llamarlo: A Renzo. ¿Tienes otro nombre?",
     "Ya somos veintisiete, y ya han pasado historias en los pisos uno, dos y tres.",
     "Próximo piso, vota: A, una llave de un piso que no existe. O B, un ascensor que para solo.",
     "Comenta y tu nombre sale en un buzón en el episodio dos.",
