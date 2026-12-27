@@ -52,3 +52,10 @@ Nombre, arte, títulos y miniaturas propios (la mecánica no tiene copyright; no
 - Episodio 2 "Mi estadio ya tiene césped (55/100)": videos/0042-estadio-ep2 (tanda del 26/12/2026): césped que crece,
   13 en la grada, empate Santiago-Joel. Cierre: "comenta y sales en la grada del episodio 3".
 - Siguientes: cada 2-3 días, y siempre al cruzar una meta. Episodio 3: desempate del nombre.
+
+## Comentarios en el ep. 2 (leídos el 27/12, para el ep. 3 del 28/12)
+- Fútbol: 67 suscriptores.
+- Nuevos para la grada: @neymarjunior-v9g8s (pide "jugador con la 19"), @NeizanFuentes-y7z, @JocelineVargas-m8d, @yosoydario5974, @Mateofandecristiano, @Genacapo.
+- Votos nuevos: Santiago +1 (@NeizanFuentes-y7z).
+- Recuento acumulado: Santiago 3 · Joel 2 · Hugo 1 · Mayco 0.
+- Fuera de la lista: "fernando", "Custter", "Genarooo".
