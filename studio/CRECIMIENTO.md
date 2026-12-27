@@ -91,3 +91,17 @@ Reglas desde el 23/12 (todos los canales, adaptado a cada nicho):
 ## Registro
 - 18/12/2026: plan creado. Recopilaciones hechas: Mensaje de mañana completa, Planta 13 completa, 16 datos locos,
   24 curiosidades del fútbol, 10 Easter eggs de GTA 6.
+
+## 13. Auditoría + análisis viral (27/12/2026, con yt-audit y yt-viral)
+Datos propios: casi todos los Shorts de los 4 canales se paran en ~1.000-1.300 visitas (es la tanda de prueba de YouTube y casi nada la supera). Los que la superaron: "Perdieron 149-0" 2,9k, "2 balones" 2,7k, "Tres amarillas" 2,1k, "Himno sin letra" 1,9k, "GTA 6 se retrasó DOS veces" 1,6k. Los suscriptores llegan con las series de comunidad (fútbol 32→67 en 5 días).
+
+**ARREGLO PRINCIPAL: GTA 6.** Es el canal que más baja: los guiños que solo entiende el fan (remasters 281, Messi 292, jefe 398, anuncio 323) se quedan en ~300; los que sí funcionan llevan algo que todo el mundo reconoce (Jurassic Park, Fast & Furious, Red Dead: ~1,2k) o una cifra o noticia grande (retraso 1,6k; 99 en Metacritic 924; 3.790 M 474 en pocas horas). En el nicho, lo que multiplica x10-x22 es **lo útil**: "coche GRATIS de la Ultimate Edition" (x12), "glitch de dinero" (x22, NO lo hacemos: exploits), "resuelto el misterio más grande" (x11).
+→ GTA desde el 28/12: un vídeo al día "útil", del tipo "cómo conseguir X gratis", "el coche más rápido", "dónde está lo más caro", "lo que nadie sabe hacer" (verificado en dos medios; sí se pueden usar guías de medios serios para DÓNDE está algo, pero el dato principal necesita dos medios). El otro, de franquicia reconocible o cifra oficial. Nada de guiños oscuros.
+
+**Fútbol** (lo que funciona en el nicho: guncris5, x5-x15): selecciones pequeñas o "la peor de la historia", la cenicienta que tumba al grande, el equipo que pasó con 0 puntos, conexión con el Mundial 2026. Encaja con la cifra absurda → meter 2-3 por semana de "selección pequeña / la peor / la que eliminó al gigante".
+**Dato Loco** (Cocóptero Datos x18, CuriosoBen x12, Planeta Total x5): geografía visual (mapas, formas de países, cómo reconocer idiomas, pueblos aislados) y animales con imagen potente. Llívia e isla de los Faisanes ya van en esa línea → 2-3 por semana de mapas o geografía visual.
+**Historias**: los canales pequeños de ficción del nicho tienen una mediana de ~13 visitas; nosotros, ~1k. Lo que más destaca en el nicho es lo emotivo-cotidiano con objeto imposible (caja de música que suena sola, ventana encendida). Seguir con historias completas emotivas + el Edificio.
+
+**Lo que ya funciona (no romperlo):** cifra o imposible desde el fotograma 0; series de comunidad con @ (generan comentarios y suscriptores); historias completas (Radio Somonte por capítulos tenía 0-2 visitas; ahora cada historia arranca con 300-1.000).
+**Lo que NO hacer todavía:** cambiar las voces o el estilo de arte; subir más de 2 al día por canal; vídeos largos fuera de las recopilaciones; glitches o exploits en GTA.
+**Pendiente:** retención de YouTube Studio (el dueño debe mandar captura) para afinar los primeros 3 s.
