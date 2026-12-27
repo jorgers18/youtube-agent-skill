@@ -2,11 +2,11 @@
 
 Serie de comunidad del canal GTA 6 (@leonidaaaldiaa). Reglas comunes en `studio/COMUNIDAD.md`.
 
-## Estado (25/12/2026)
-- Suscriptores: **30** (dato del dueño, 25/12/2026). Próxima meta: 50 (faltan 20).
-- Garaje: vacío, sin portón, un escúter solitario (guiño al meme "Scooter Bros" del #36).
-- Coches aparcados: **ninguno todavía**.
-- Votación abierta: **nombre del garaje** (desde el ep. 0).
+## Estado (27/12/2026)
+- Suscriptores: **32** (dato del dueño, 27/12/2026; 30 en el ep. 0). Próxima meta: 50 (faltan 18).
+- Garaje: sin portón, el escúter del ep. 0 al fondo y el **primer coche aparcado** (ep. 1).
+- Coches aparcados: 1 (@merysrourlachal).
+- Votación abierta: **nombre del garaje**. Primera propuesta: "LIONES" (@merysrourlachal).
 
 ## Reglas
 - Cada suscriptor hace crecer el garaje.
@@ -30,14 +30,19 @@ Serie de comunidad del canal GTA 6 (@leonidaaaldiaa). Reglas comunes en `studio/
 ## Votaciones
 | Votación | Abierta en | Estado | Resultado |
 |---|---|---|---|
-| Nombre del garaje | ep. 0 (0038-garaje-ep0) | abierta | — |
+| Nombre del garaje | ep. 0 (0038-garaje-ep0) | abierta; propuestas: LIONES (@merysrourlachal, ep. 1) | — |
 | Color del neón | — | pendiente | — |
-| Primer coche | — | pendiente (escúter como guiño) | — |
+| Primer coche | — | resuelto por el primer comentario: superdeportivo (ep. 1) | superdeportivo en cuña verde lima, diseño propio |
 
 ## Episodios
 | Ep. | Carpeta | Subs | Estado |
 |---|---|---|---|
 | 0 | videos/0038-garaje-ep0 | 30 | guion + preview (25/12/2026) |
+| 1 | videos/0042-garaje-ep1 | 32 | guion + preview (27/12/2026) |
 
 ## Coches aparcados (@ de comentaristas)
-Ninguno todavía. Añadir aquí los @ de la captura de comentarios del dueño antes del ep. 1.
+| @ | Pidió | Coche en el vídeo | Desde |
+|---|---|---|---|
+| @merysrourlachal | Lamborghini Huracán; nombre "Liones" | superdeportivo en cuña verde lima con franja rosa y alerón, SIN marca ni rasgos de Lamborghini | ep. 1 |
+
+Añadir aquí los @ de los comentarios antes de cada episodio.

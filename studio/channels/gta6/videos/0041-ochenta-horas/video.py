@@ -117,11 +117,11 @@ def sofa(x, y, s=1.0):
 
 
 def hook_image(t, a, talk=True):
-    o = clock(540, 1000, 1.0 + 0.03 * math.sin(t * 5), t)
+    o = clock(540, 1150, 0.82 + 0.03 * math.sin(t * 5), t)
     o += sofa(540, 1760, 0.9)
     o += person(540, 1800, 0.38, face="shock", mouth=m(a) if talk else None,
-                hands=((-90, -200), (90, -200)), **GAMER)
-    o += gamepad(540, 1640, 0.8)
+                **GAMER)
+    o += gamepad(540, 1870, 0.6)
     return o
 
 
@@ -149,15 +149,15 @@ def s2(t, a, W, D):  # historia + algunas opcionales; el 100 % queda lejos
     pct = 100 if t >= tc else 0
     o = (f'<rect x="90" y="900" width="900" height="110" rx="55" fill="#0d0f16" stroke="#fff" stroke-width="8"/>'
          f'<rect x="100" y="910" width="{560 * k:.0f}" height="90" rx="45" fill="{LIME}"/>'
-         f'<text x="540" y="980" {FONT} font-size="56" text-anchor="middle" fill="#fff" stroke="#111" stroke-width="3" '
+         f'<text x="540" y="980" {FONT} font-size="44" text-anchor="middle" fill="#fff" stroke="#111" stroke-width="3" '
          f'paint-order="stroke">HISTORIA + ALGUNAS EXTRA</text>')
     if pct:
         q = ease((t - tc) / 0.3)
         o += (f'<g transform="translate(860,1200) scale({q:.2f})"><rect x="-150" y="-80" width="300" height="160" rx="24" '
               f'fill="{PINK}" stroke="#111" stroke-width="8"/><text y="30" {FONT} font-size="90" text-anchor="middle" '
               f'fill="#fff">100 %</text><path d="M-130 -60 L130 60" stroke="#111" stroke-width="16"/></g>')
-    o += person(300, 1800, 0.45, face="shock", mouth=m(a), hands=((-80, -220), (80, -220)), **GAMER)
-    o += gamepad(300, 1600, 0.9)
+    o += person(300, 1800, 0.45, face="shock", mouth=m(a), **GAMER)
+    o += gamepad(300, 1880, 0.65)
     return o
 
 
@@ -174,8 +174,8 @@ def s3(t, a, W, D):  # 80 horas = más de 3 días sin dormir
               f'<text y="100" {FONT} font-size="150" text-anchor="middle" fill="#111">{i + 1}</text></g>')
     o += badge(540, 1350, ease((t - D * 0.65) / 0.3), "¡+3 DÍAS SIN DORMIR!", fill=GOLD, fs=60, rot=3 * math.sin(t * 6))
     o += sofa(540, 1760, 0.9)
-    o += person(540, 1800, 0.38, face="sad", mouth=m(a), hands=((-90, -200), (90, -200)), **GAMER)
-    o += gamepad(540, 1640, 0.8)
+    o += person(540, 1800, 0.38, face="sad", mouth=m(a), **GAMER)
+    o += gamepad(540, 1870, 0.6)
     for i in range(3):  # zetas de sueño
         z = (t * 0.8 + i * 0.33) % 1
         o += (f'<text x="{640 + 40 * i}" y="{1500 - z * 200:.0f}" {FONT} font-size="{50 + 20 * i}" fill="#fff" '
