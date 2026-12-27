@@ -92,16 +92,16 @@ def s0(t, a, W, D):  # gancho: "96 METROS" desde el fotograma 0
     o = hook_image(t, a)
     tp = wa(W, ["portero"], D * 0.4)
     if t >= tp:
-        o += board(540, 960, "¡Y ERA EL PORTERO!", 0.3 + 0.55 * ease((t - tp) / 0.3), col="#3ddc97", w=1100, fs=100)
+        o += board(540, 960, "¡Y ERA EL PORTERO!", 0.3 + 0.5 * ease((t - tp) / 0.3), col="#3ddc97", w=1200, fs=100)
     return o
 
 
 def s1(t, a, W, D):  # Inglaterra 2021, saque de puerta con viento
     tv = wa(W, ["viento"], D * 0.7)
-    o = board(540, 520, "INGLATERRA · 2021", 0.75, col="#ffffff", w=1150, fs=96)
+    o = board(540, 640, "INGLATERRA · 2021", 0.75, col="#ffffff", w=1150, fs=96)
     if t >= tv:
         k = ease((t - tv) / 0.3)
-        o += board(540, 760, "VIENTO A FAVOR", 0.3 + 0.45 * k, col="#8ecae6", w=1150, fs=96)
+        o += board(540, 870, "VIENTO A FAVOR", 0.3 + 0.45 * k, col="#8ecae6", w=1150, fs=96)
         for i in range(5):  # rachas de viento
             x = (t * 900 + i * 230) % 1300 - 150
             o += f'<path d="M{x:.0f} {1000 + i * 60} q60 -30 120 0 t120 0" stroke="#ffffff" stroke-width="10" fill="none" opacity=".6"/>'
@@ -124,19 +124,19 @@ def s2(t, a, W, D):  # cruza el campo y supera al otro portero
     y = 600 + 1000 * p - 420 * 4 * p * (1 - p) * 0.6
     o += ball_svg(x, y, 34, rot=t * 400)
     if t >= tc:
-        o += board(540, 560, "¡GOOOL!", 0.3 + 0.6 * ease((t - tc) / 0.3), col="#3ddc97", w=800, fs=140)
+        o += board(540, 700, "¡GOOOL!", 0.3 + 0.6 * ease((t - tc) / 0.3), col="#3ddc97", w=800, fs=140)
     return o
 
 
 def s3(t, a, W, D):  # Guinness: 96,01 m, el gol más largo
     tm = wa(W, ["noventa"], D * 0.45)
-    o = board(540, 520, "RÉCORD GUINNESS", 0.8, col="#ffffff", w=1100, fs=96)
+    o = board(540, 640, "RÉCORD GUINNESS", 0.8, col="#ffffff", w=1100, fs=96)
     if t >= tm:
         k = ease((t - tm) / 1.0)
-        o += board(540, 800, f"{96.01 * k:.2f} m".replace(".", ","), 0.4 + 0.5 * ease((t - tm) / 0.3), col="#ffd60a", w=900, fs=140)
+        o += board(540, 900, f"{96.01 * k:.2f} m".replace(".", ","), 0.4 + 0.5 * ease((t - tm) / 0.3), col="#ffd60a", w=900, fs=140)
     th = wa(W, ["historia"], D * 0.85)
     if t >= th:
-        o += board(540, 1060, "EL GOL MÁS LARGO", 0.3 + 0.45 * ease((t - th) / 0.3), col="#3ddc97", w=1200, fs=96)
+        o += board(540, 1150, "EL GOL MÁS LARGO", 0.3 + 0.45 * ease((t - th) / 0.3), col="#3ddc97", w=1200, fs=96)
     o += player(540, 1720, 0.38, face="joy", mouth=m(a), pose="celebrate", **GK)
     return o
 
@@ -158,7 +158,7 @@ def s4(t, a, W, D):  # pregunta + "comenta" -> barra del estadio; bucle: imagen 
 SCENES = [
     dict(bg=HOOK_BG, fn=s0),
     dict(bg=bg_stadium(night=False, seed=2021), fn=s1, h="Saque de puerta", sub="Inglaterra, enero de 2021"),
-    dict(bg=bg_pitch(), fn=s2, h="De portería a portería"),
+    dict(bg=bg_pitch(), fn=s2, h="¡Hasta la otra portería!"),
     dict(bg=bg_stadium(night=True, seed=9601), fn=s3, h="Récord del mundo"),
     dict(bg=bg_scoreboard("KING 2021", "BEGOVIC 2013", "96", "92", "#ffb703", "#7b2cbf", "METROS: GOLES MÁS LARGOS"), fn=s4),
 ]
@@ -183,10 +183,10 @@ facts = [
     ("Tom King, portero del Newport County, marcó de saque de puerta desde su área en el Cheltenham 1-1 Newport "
      "(League Two, 19-1-2021), con el viento a favor; el balón superó al portero rival",
      "Sky Sports ('Newport keeper's goal confirmed as world record'); ESPN; ITV Wales; FourFourTwo (vía buscador, 27/12)",
-     "pendiente"),
+     "verificado"),
     ("Guinness World Records lo midió en 96,01 m (105 yardas) y lo homologó como el gol más largo (21-1-2021); "
      "récord anterior: Asmir Begovic, Stoke-Southampton 2013, 91,9 m",
      "Guinness World Records (news/2021/1 'British goalkeeper Tom King breaks record for longest football goal'); "
      "ESPN Deportes; Sky Sports (vía buscador, 27/12)",
-     "pendiente"),
+     "verificado"),
 ]

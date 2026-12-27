@@ -9,11 +9,12 @@ sale en un buzón!".
 |---|---|---|
 | 25/12/2026 | 23 | Ep. 0 (0030-edificio-ep0) |
 | 26/12/2026 | 27 | Barra 27/50 en 0031 y 0032 |
+| 27/12/2026 | 27 | Ep. 1 (0034-edificio-ep1) y 0033 |
 
 ## Metas (plantas)
 | Subs | Se abre | Estado |
 |---|---|---|
-| 50 | Portal + buzones con nombre | pendiente (barra 23/50) |
+| 50 | Portal + buzones con nombre | pendiente (barra 27/50) |
 | 100 | Planta 1 | pendiente |
 | 250 | Planta 2 | pendiente |
 | 500 | Azotea | pendiente |
@@ -30,12 +31,17 @@ sale en un buzón!".
 Los @ pueden salir de fondo (buzones, timbres), nunca como personajes malos. Nada de terror.
 
 ## Buzones (@ de comentaristas)
-Ninguno todavía. Se rellenan en el Ep. 1 con los comentarios del Ep. 0 (el dueño manda captura).
+| Buzón | @ | Desde | Nota |
+|---|---|---|---|
+| 1 | @jimenagarcia6990 | Ep. 1 (0034, 27/12/2026) | Primera en comentar el Ep. 0; propuso el nombre «A Renzo» |
+
+Los siguientes se rellenan en el Ep. 2 con los comentarios del Ep. 1 (el dueño manda captura).
 
 ## Votaciones
 | Episodio | Pregunta | Opciones | Resultado |
 |---|---|---|---|
-| Ep. 0 (25/12) | ¿Cómo se llama el edificio? | libre (comentarios) | pendiente |
+| Ep. 0 (25/12) | ¿Cómo se llama el edificio? | libre (comentarios) | 1.ª propuesta: «A Renzo» (@jimenagarcia6990); en el Ep. 1 se piden más. Sigue abierta |
+| Ep. 1 (27/12) | ¿Qué historia pasa en el piso 5? | A) Encontró una llave en su buzón… de un piso que no existe · B) El ascensor para cada noche en su piso… y nadie lo llama | pendiente (el ganador se hace en un próximo vídeo) |
 
 ## Historias por piso
 | Piso | Historia | Vídeo | Fecha |
@@ -43,6 +49,7 @@ Ninguno todavía. Se rellenan en el Ep. 1 con los comentarios del Ep. 0 (el due�
 | Piso 1 | Recibe cartas para un hombre que murió en 1960 (Clara, piso 1; Remedios, vecina del 3.º) | 0029-cartas-1960 | 25/12/2026 |
 | Piso 2 | Compró un libro usado y dentro ponía su nombre (Martín, piso 2) | 0031-libro-con-su-nombre | 26/12/2026 |
 | Piso 3 | Su piso tiene 3 cuartos… y el plano dibuja 4 (Nuria, piso 3, otra puerta del rellano de Remedios) | 0032-cuarto-del-plano | 26/12/2026 |
+| Piso 4 | Su abuela no tiene móvil… y le escribió un mensaje (Lucas, piso 4; abuela Carmen) | 0033-abuela-sin-movil | 27/12/2026 |
 
 Nota: la del piso 1 es un avance (la planta 1 se "abre" a los 100). Desde el Ep. 1, cada piso nuevo se vota entre
 dos títulos.
@@ -51,3 +58,4 @@ dos títulos.
 | Ep. | Vídeo | Fecha | Contenido |
 |---|---|---|---|
 | 0 | 0030-edificio-ep0 | 25/12/2026 | Portal con buzones vacíos, planta 13 en la niebla, barra 23/50, votación del nombre |
+| 1 | 0034-edificio-ep1 | 27/12/2026 | Buzón n.º 1 = @jimenagarcia6990, 1.ª propuesta de nombre «A Renzo» (se piden más), 23→27, repaso pisos 1-3, votación piso 5 (llave / ascensor), barra 27/50 |

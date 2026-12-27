@@ -102,8 +102,8 @@ def phone(x, y, s=1.0, k=1.0, sender="Desconocido", msg=("FELIZ CUMPLEAÑOS", "C
              '<circle cx="-195" cy="-390" r="38" fill="#adb5bd"/>'
              f'<text x="-140" y="-375" {FONT} font-size="40" fill="#fff">{sender}</text>')
     if k:
-        o.append(f'<g transform="translate(-225,-280) scale({0.6 + 0.4 * k:.2f})" opacity="{k:.2f}">'
-                 '<rect x="0" y="0" width="450" height="270" rx="24" fill="#fff" stroke="#111" stroke-width="4"/>')
+        o.append(f'<g transform="translate(-240,-280) scale({0.6 + 0.4 * k:.2f})" opacity="{k:.2f}">'
+                 '<rect x="0" y="0" width="480" height="270" rx="24" fill="#fff" stroke="#111" stroke-width="4"/>')
         for i, ln in enumerate(msg):
             o.append(f'<text x="24" y="{70 + i * 75}" {FONT} font-size="38" fill="#111">{ln}</text>')
         o.append('</g>')
