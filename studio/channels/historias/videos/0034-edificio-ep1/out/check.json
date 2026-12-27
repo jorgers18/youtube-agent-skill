@@ -1,0 +1,6 @@
+{
+ "script": "El primer buzón de mi edificio ya tiene dueño. Es de nuestra primera vecina, que propone llamarlo: A Renzo. ¿Tienes otro nombre? Ya somos veintisiete, y ya han pasado historias en los pisos uno, dos y tres. Próximo piso, vota: A, una llave de un piso que no existe. O B, un ascensor que para solo. Comenta y tu nombre sale en un buzón en el episodio dos.",
+ "heard": "El primer buzón de mi edificio ya tiene dueño. Es de nuestra primera vecina que propone llamarlo a Renzo, tienes otro nombre. Ya somos 27 y ya han pasado historias en los pisos 1, 2 y 3. Próximo piso bota a una llave de un piso que no existe o ve un ascensor que para solo. Comenta y tu nombre sale en un buzón en el episodio 2.",
+ "similarity_raw": 0.897,
+ "note": "Numbers are heard as digits, so raw similarity below 1.0 is normal; read both texts."
+}

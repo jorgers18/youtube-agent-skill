@@ -88,5 +88,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - 26/12 15:00 entregado (8): deportes 0041 + Estadio ep2 césped, gta6 0039-0040, curiosidades 0031-0032, historias 0031-0032. Subs: fútbol 55, GTA 31, Dato Loco 38, Historias 27.
 
+- 27/12 15:00 entregado (8): deportes 0043-0044, gta6 0041 + Garaje ep1, curiosidades 0033 + Museo ep1, historias 0033 + Edificio ep1. Subs: fútbol 67, GTA 32, Dato Loco 45, Historias 27.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
