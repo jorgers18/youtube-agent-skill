@@ -49,3 +49,4 @@
 - 25/12: series de comunidad en GTA (Garaje), Dato Loco (Museo) e Historias (Edificio); ep. 0 el 25/12 como B. Ver studio/COMUNIDAD.md. Desde entonces todos los Shorts cierran con su barra.
 - 25/12 noche: el dueño dice que las series de comunidad funcionan muy bien en todos los canales (más seguidores que en todo lo anterior). Subs: fútbol 55 (cruzó 50 → estadio ep. 2 CÉSPED el 26/12), GTA 31, Dato Loco 38, Historias 26. Prioridad: mantener los episodios de comunidad.
 - 25/12: ya puedo leer los comentarios yo mismo con studio/engine/comentarios.py (no hace falta captura del dueño).
+- 28/12: auditoría yt-audit + yt-viral (CRECIMIENTO §13): GTA pasa a vídeos "útiles". Estadio ep3: gana SANTIAGO (3-2-1-0); nueva votación de color de camiseta. Museo: comentarios nuevos @Racin131 (oso polar piel negra → Short "Dato de @Racin131") y @ManuelSánchez-f1d2b ("el globo tiene helio"), añadidos en pantalla a 0035-0036.

@@ -50,3 +50,4 @@ Nuevas placas: con la captura de comentarios que manda el dueño; salen en el ep
 |---|---|---|---|
 | 0 | `videos/0030-museo-ep0` | 25/12/2026 | Presentación: museo vacío, reglas, metas, votación del nombre |
 | 1 | `videos/0034-museo-ep1` | 27/12/2026 | Primeras placas (@LuDevargas-t6v, @MariselaSantiagoSilva), 45/50, faltan 5; primer dato verdadero = vitrina + Short |
+- 28/12: nuevos @Racin131 (dato oso polar, pendiente Short) y @ManuelSánchez-f1d2b. Subs 48/50.

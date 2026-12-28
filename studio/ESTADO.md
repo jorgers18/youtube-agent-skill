@@ -90,5 +90,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - 27/12 15:00 entregado (8): deportes 0043-0044, gta6 0041 + Garaje ep1, curiosidades 0033 + Museo ep1, historias 0033 + Edificio ep1. Subs: fútbol 67, GTA 32, Dato Loco 45, Historias 27.
 
+- 28/12: tanda de 8 entregada. Subs: fútbol 71, GTA 32, Dato Loco 48, historias 27. Estadio = ESTADIO SANTIAGO.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
