@@ -201,8 +201,8 @@ def bg_landing():
 def bg_room():
     """Elena's bedroom (the old 5.º C): blue wall, window with afternoon light."""
     return ('<rect width="1080" height="1920" fill="#a8dadc"/>'
-            '<rect x="620" y="300" width="340" height="420" fill="#ffe8a3" stroke="#fff" stroke-width="18"/>'
-            '<line x1="790" y1="300" x2="790" y2="720" stroke="#fff" stroke-width="12"/>'
+            '<rect x="660" y="760" width="320" height="400" fill="#ffe8a3" stroke="#fff" stroke-width="18"/>'
+            '<line x1="820" y1="760" x2="820" y2="1160" stroke="#fff" stroke-width="12"/>'
             '<rect x="0" y="1550" width="1080" height="370" fill="#bc8a5f"/>')
 
 
@@ -253,7 +253,7 @@ def s5(t, a, W, D):  # twist: her bedroom was 5.º C; the key belongs to Julián
         return (flat_door(540, 1150, 0.95, "C") + elena(840, 1720, 0.38, flip=True, face="shock")
                 + text_pop("SU DORMITORIO", 540, 420, ease(t / 0.3), size=100, fill=PINK))
     k = ease((t - tj) / 0.3)
-    return (julian(380, 1700, 0.48, face="smile") + key(760, 1050, 0.75, rot=-20, glow=0.5)
+    return (julian(380, 1700, 0.48, face="smile") + key(640, 1300, 0.7, rot=-20, glow=0.5)
             + text_pop("NACIÓ AHÍ", 540, 420, k, size=110, fill=GOLD)
             + text_pop("70 AÑOS CON LA LLAVE", 540, 560, ease((t - tj - 0.5) / 0.3), size=64, fill="#fff"))
 

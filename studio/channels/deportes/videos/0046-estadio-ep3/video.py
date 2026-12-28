@@ -167,22 +167,22 @@ def workers(t, a, talk=0, wave=True):
     return o
 
 
-def entrance_sign(y=560, scale=1.0):
+def entrance_sign(y=640, scale=1.0):
     """Entrada del estadio con el cartel provisional ESTADIO SANTIAGO (marcador definitivo a los 1.000)."""
     return (f'<g transform="translate(540,{y}) scale({scale:.2f})">'
             f'<rect x="-430" y="-60" width="40" height="560" fill="#8d99ae" stroke="#333" stroke-width="5"/>'
             f'<rect x="390" y="-60" width="40" height="560" fill="#8d99ae" stroke="#333" stroke-width="5"/>'
-            f'<rect x="-480" y="-250" width="960" height="300" rx="20" fill="#f1e3c6" stroke="#6b4226" stroke-width="12"/>'
-            f'<rect x="-480" y="-250" width="960" height="300" rx="20" fill="none" stroke="#c9a46b" stroke-width="4" '
+            f'<rect x="-480" y="-250" width="960" height="330" rx="20" fill="#f1e3c6" stroke="#6b4226" stroke-width="12"/>'
+            f'<rect x="-480" y="-250" width="960" height="330" rx="20" fill="none" stroke="#c9a46b" stroke-width="4" '
             f'stroke-dasharray="14 10" transform="translate(0,0)"/>'
-            f'<text x="0" y="-160" {FONT} font-size="52" fill="#6b4226">MI ESTADIO YA SE LLAMA</text>'
-            f'<text x="0" y="-50" {FONT} font-size="118" fill="#d62828" stroke="#111" stroke-width="4" '
+            f'<text x="0" y="-175" {FONT} font-size="52" fill="#6b4226">MI ESTADIO YA SE LLAMA</text>'
+            f'<text x="0" y="-70" {FONT} font-size="100" fill="#d62828" stroke="#111" stroke-width="4" '
             f'paint-order="stroke">ESTADIO</text>'
-            f'<text x="0" y="40" {FONT} font-size="118" fill="#d62828" stroke="#111" stroke-width="4" '
+            f'<text x="0" y="50" {FONT} font-size="100" fill="#d62828" stroke="#111" stroke-width="4" '
             f'paint-order="stroke">SANTIAGO</text>'
-            f'<g transform="translate(330,-235) rotate(12)"><rect x="-120" y="-26" width="240" height="52" fill="#ffd60a" '
+            f'<g transform="translate(360,-262) rotate(10)"><rect x="-120" y="-26" width="240" height="52" fill="#ffd60a" '
             f'stroke="#111" stroke-width="4"/><text x="0" y="12" {FONT} font-size="30" fill="#111">PROVISIONAL</text></g>'
-            f'<text x="0" y="110" {FONT} font-size="44" fill="#ffffff" stroke="#111" stroke-width="8" paint-order="stroke">'
+            f'<text x="0" y="140" {FONT} font-size="44" fill="#ffffff" stroke="#111" stroke-width="8" paint-order="stroke">'
             f'{SUBS} SUSCRIPTORES</text></g>')
 
 
@@ -212,7 +212,7 @@ def grass_k(t, t0=0.0, dur=1.2):
 
 # ------------------------------------------------------------------ grada con los 19 @
 # 9 filas de 2 + 1 fila sola (la arroba más larga). Los 6 nuevos: borde amarillo y "★".
-ROW0, DY = 560, 92
+ROW0, DY = 620, 90
 
 
 def seat_pos():
@@ -251,10 +251,10 @@ def grada(t, pop=None):
     return o
 
 
-def fan19(x, y, t, a=None, s=0.3):
+def fan19(x, y, t, a=None, s=0.32):
     """@neymarjunior-v9g8s: aficionado con la camiseta del 19, como pidió."""
     o = player(x, y, s, face="joy", mouth=a, hands=((-150, -200), (150, -200 + 30 * math.sin(t * 6))), **FAN19)
-    o += (f'<g transform="translate({x},{y - 560 * s / 0.3 * 0.62:.0f})"><rect x="-230" y="-40" width="460" height="62" rx="14" '
+    o += (f'<g transform="translate({x},1580)"><rect x="-230" y="-40" width="460" height="62" rx="14" '
           f'fill="#ffd60a" stroke="#111" stroke-width="5"/><text x="0" y="5" {FONT} font-size="32" fill="#111">'
           f'★ @neymarjunior-v9g8s</text></g>')
     return o
@@ -292,15 +292,15 @@ def s1(t, a, W, D):  # 55 -> 71 y los 19 en la grada (+ el del 19)
     k = ease(t / 1.4)
     val = PREV + (SUBS - PREV) * k
     o = grass(t, 1)
-    o += (f'<rect x="90" y="330" width="900" height="80" rx="40" fill="#0d0f16" stroke="#ffffff" stroke-width="7"/>'
-          f'<rect x="97" y="337" width="{886 * val / GOAL:.0f}" height="66" rx="33" fill="#3ddc97"/>'
-          f'<text x="540" y="390" {FONT} font-size="48" fill="#ffffff" stroke="#111" stroke-width="3" paint-order="stroke">'
+    o += (f'<rect x="90" y="420" width="900" height="80" rx="40" fill="#0d0f16" stroke="#ffffff" stroke-width="7"/>'
+          f'<rect x="97" y="427" width="{886 * val / GOAL:.0f}" height="66" rx="33" fill="#3ddc97"/>'
+          f'<text x="540" y="480" {FONT} font-size="48" fill="#ffffff" stroke="#111" stroke-width="3" paint-order="stroke">'
           f'{round(val)} / {GOAL}</text>')
     o += grada(t, pop=0.2)
-    o += (f'<text x="330" y="1560" {FONT} font-size="60" fill="#ffd60a" stroke="#111" stroke-width="10" '
+    o += (f'<text x="290" y="1660" {FONT} font-size="56" fill="#ffd60a" stroke="#111" stroke-width="10" '
           f'paint-order="stroke">19 EN LA GRADA</text>')
-    o += fan19(860, 1850, t)
-    o += person(250, 1860, 0.22, face="joy", mouth=m(a), hands=((-150, 240), (190, -40 + 30 * math.sin(t * 6))), **OB2)
+    o += fan19(800, 1760, t)
+    o += person(290, 1820, 0.22, face="joy", mouth=m(a), hands=((-150, 240), (190, -40 + 30 * math.sin(t * 6))), **OB2)
     return o
 
 
@@ -318,10 +318,10 @@ def s2(t, a, W, D):  # votación cerrada: ¡gana Santiago!
     tg = wa(W, ["gana"], D * 0.3)
     if t >= tg:
         kg = ease((t - tg) / 0.3)
-        o += (f'<g transform="translate(540,1290) rotate(-6) scale({0.4 + 0.6 * kg:.2f})"><rect x="-380" y="-70" '
-              f'width="760" height="140" rx="18" fill="#ffffff" stroke="#ff2d95" stroke-width="12"/><text x="0" y="32" {FONT} '
-              f'font-size="86" fill="#ff2d95">¡GANA SANTIAGO!</text></g>')
-        o += (f'<text x="540" y="1440" {FONT} font-size="40" fill="#ffffff" stroke="#111" stroke-width="8" '
+        o += (f'<g transform="translate(540,1290) rotate(-6) scale({0.4 + 0.6 * kg:.2f})"><rect x="-440" y="-70" '
+              f'width="880" height="140" rx="18" fill="#ffffff" stroke="#ff2d95" stroke-width="12"/><text x="0" y="32" {FONT} '
+              f'font-size="84" fill="#ff2d95">¡GANA SANTIAGO!</text></g>')
+        o += (f'<text x="540" y="1440" {FONT} font-size="46" fill="#ffffff" stroke="#111" stroke-width="8" '
               f'paint-order="stroke">GRACIAS A @VanessaGòmez-b1f</text>'
               f'<text x="540" y="1490" {FONT} font-size="32" fill="#ffffff" stroke="#111" stroke-width="7" '
               f'paint-order="stroke">QUE LO PROPUSO</text>')

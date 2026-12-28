@@ -10,6 +10,7 @@ sale en un buzón!".
 | 25/12/2026 | 23 | Ep. 0 (0030-edificio-ep0) |
 | 26/12/2026 | 27 | Barra 27/50 en 0031 y 0032 |
 | 27/12/2026 | 27 | Ep. 1 (0034-edificio-ep1) y 0033 |
+| 28/12/2026 | 27 | Barra 27/50 en 0035 y 0036 |
 
 ## Metas (plantas)
 | Subs | Se abre | Estado |
@@ -41,7 +42,7 @@ Los siguientes se rellenan en el Ep. 2 con los comentarios del Ep. 1 (el dueño 
 | Episodio | Pregunta | Opciones | Resultado |
 |---|---|---|---|
 | Ep. 0 (25/12) | ¿Cómo se llama el edificio? | libre (comentarios) | 1.ª propuesta: «A Renzo» (@jimenagarcia6990); en el Ep. 1 se piden más. Sigue abierta |
-| Ep. 1 (27/12) | ¿Qué historia pasa en el piso 5? | A) Encontró una llave en su buzón… de un piso que no existe · B) El ascensor para cada noche en su piso… y nadie lo llama | pendiente (el ganador se hace en un próximo vídeo) |
+| Ep. 1 (27/12) | ¿Qué historia pasa en el piso 5? | A) Encontró una llave en su buzón… de un piso que no existe · B) El ascensor para cada noche en su piso… y nadie lo llama | sin votos al 28/12: se hizo la A (0035, piso 5, título acortado «Una llave en su buzón… de un piso que no existe»); la B (ascensor) queda para mañana si se vota (anunciada en el pinned de 0035 y 0036) |
 
 ## Historias por piso
 | Piso | Historia | Vídeo | Fecha |
@@ -50,6 +51,8 @@ Los siguientes se rellenan en el Ep. 2 con los comentarios del Ep. 1 (el dueño 
 | Piso 2 | Compró un libro usado y dentro ponía su nombre (Martín, piso 2) | 0031-libro-con-su-nombre | 26/12/2026 |
 | Piso 3 | Su piso tiene 3 cuartos… y el plano dibuja 4 (Nuria, piso 3, otra puerta del rellano de Remedios) | 0032-cuarto-del-plano | 26/12/2026 |
 | Piso 4 | Su abuela no tiene móvil… y le escribió un mensaje (Lucas, piso 4; abuela Carmen) | 0033-abuela-sin-movil | 27/12/2026 |
+| Piso 5 | Una llave en su buzón… de un piso que no existe (Elena, piso 5; su dormitorio era el antiguo 5.º C; Julián, que nació allí; el portero y los planos de 1958) | 0035-llave-piso-inexistente | 28/12/2026 |
+| Piso 6 | Una caja de música rota… empezó a sonar sola (Sara, piso 6, recién mudada; su padre la arregló con un relojero y la programó a las 21:00, la hora de la nana de su madre) | 0036-caja-de-musica | 28/12/2026 |
 
 Nota: la del piso 1 es un avance (la planta 1 se "abre" a los 100). Desde el Ep. 1, cada piso nuevo se vota entre
 dos títulos.

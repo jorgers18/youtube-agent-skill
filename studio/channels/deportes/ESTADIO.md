@@ -59,3 +59,12 @@ Nombre, arte, títulos y miniaturas propios (la mecánica no tiene copyright; no
 - Votos nuevos: Santiago +1 (@NeizanFuentes-y7z).
 - Recuento acumulado: Santiago 3 · Joel 2 · Hugo 1 · Mayco 0.
 - Fuera de la lista: "fernando", "Custter", "Genarooo".
+
+## Episodio 3 (tanda del 28/12/2026): videos/0046-estadio-ep3 "Mi estadio ya tiene nombre (71/100)"
+- 71 suscriptores (eran 55 en el ep. 2): faltan 29 para los 100 (porterías y banquillos).
+- Grada: 19 (13 de antes + 6 nuevos con ★: @NeizanFuentes-y7z · @JocelineVargas-m8d · @yosoydario5974 ·
+  @Mateofandecristiano · @Genacapo · @neymarjunior-v9g8s, dibujado con la camiseta del 19 como pidió).
+- Votación del nombre CERRADA (un voto por persona): Santiago 3 · Joel 2 · Hugo 1 · Mayco 0 -> **ESTADIO SANTIAGO**
+  (propuesto por @VanessaGòmez-b1f). Cartel provisional sobre la entrada; el marcador definitivo, a los 1.000.
+- Votación abierta: color de las camisetas del equipo del estadio: A azul · B rojo · C verde · D negro.
+- Cierre: "comenta y sales en la grada del episodio 4". Episodio 4: resultado del color.

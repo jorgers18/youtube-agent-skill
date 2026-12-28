@@ -101,8 +101,8 @@ def s0(t, a, W, D):  # gancho: "156.000 HABITANTES" desde el fotograma 0
 
 
 def s1(t, a, W, D):  # Curazao, isla del Caribe; más pequeño que Islandia
-    o = board(540, 560, "CURAZAO", 0.85, col="#ffd60a", w=900, fs=130)
-    o += island(540, 900 + 6 * math.sin(t * 2), 1.3)
+    o = board(540, 720, "CURAZAO", 0.85, col="#ffd60a", w=900, fs=130)
+    o += island(540, 1010 + 6 * math.sin(t * 2), 1.3)
     ti = wa(W, ["islandia"], D * 0.75)
     if t >= ti:
         k = ease((t - ti) / 0.5)
@@ -120,10 +120,10 @@ def s1(t, a, W, D):  # Curazao, isla del Caribe; más pequeño que Islandia
 
 
 def s2(t, a, W, D):  # invictos; 0-0 en Jamaica
-    o = board(540, 560, "INVICTOS", 0.85, col="#3ddc97", w=900, fs=130)
+    o = board(540, 720, "INVICTOS", 0.85, col="#3ddc97", w=900, fs=130)
     tj = wa(W, ["jamaica", "empate"], D * 0.6)
     if t >= tj:
-        o += board(540, 820, "JAMAICA 0-0 CURAZAO", 0.3 + 0.45 * ease((t - tj) / 0.3), col="#ffffff", w=1300, fs=96)
+        o += board(540, 960, "JAMAICA 0-0 CURAZAO", 0.3 + 0.45 * ease((t - tj) / 0.3), col="#ffffff", w=1300, fs=96)
         o += confetti(seed=45)
     o += player(320, 1700, 0.38, face="joy", mouth=m(a), pose="celebrate", **CUR)
     o += player(760, 1700, 0.38, face="joy", flip=True, hands=((-170, -200), (170, -200)), **GKC)
@@ -140,10 +140,10 @@ def s3(t, a, W, D):  # Mundial: el portero lo para todo, 0-0 con Ecuador, primer
                 hands=((-180, -120), (180, -260)) if dive else ((-160, -60), (160, -60)), **GKC)
     te = wa(W, ["ecuador", "empate"], D * 0.45)
     if t >= te:
-        o += board(540, 600, "ECUADOR 0-0 CURAZAO", 0.3 + 0.45 * ease((t - te) / 0.3), col="#ffffff", w=1300, fs=96)
+        o += board(540, 700, "ECUADOR 0-0 CURAZAO", 0.3 + 0.45 * ease((t - te) / 0.3), col="#ffffff", w=1300, fs=96)
     tp = wa(W, ["punto", "primer"], D * 0.75)
     if t >= tp:
-        o += board(540, 860, "¡1.er PUNTO DE SU HISTORIA!", 0.3 + 0.45 * ease((t - tp) / 0.3), col="#ffd60a",
+        o += board(540, 940, "¡1.er PUNTO DE SU HISTORIA!", 0.3 + 0.45 * ease((t - tp) / 0.3), col="#ffd60a",
                    w=1400, fs=80)
     return o
 

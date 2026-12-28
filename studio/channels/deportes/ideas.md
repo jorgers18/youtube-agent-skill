@@ -42,6 +42,7 @@ Formato: idea · por qué engancha · fuentes a comprobar · estado
 ## Banco "cifra absurda / situación imposible" (22/12/2026, VERIFICAR con 2 fuentes antes de usar)
 - Barbados - Granada (Copa del Caribe 1994): Barbados se marca en propia a propósito para forzar la prórroga (gol de oro valía doble).
 - Australia 31-0 Samoa Americana (2001): récord de goleada internacional; Archie Thompson marca 13.
+- Curazao (~156.000 hab.): el país menos poblado en jugar un Mundial (2026; antes Islandia 2018); 0-0 con Ecuador = primer punto. Guion escrito (0045-mundial-con-156000-habitantes).
 - Partido de la Liga escocesa/inglesa suspendido porque un equipo se quedó con 6 (Sheffield United - WBA 2002, "Batalla de Bramall Lane").
 - Jugador traspasado a cambio de comida (Marius Cioară, 2006, "por 15 kg de salchichas"; comprobar que no sea solo un bulo).
 - Portero que marcó de cabeza en el último minuto para salvar al equipo (casos verificables).
