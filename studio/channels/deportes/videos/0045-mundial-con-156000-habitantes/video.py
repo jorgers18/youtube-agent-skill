@@ -191,10 +191,10 @@ facts = [
     ("Curazao (~156.000 habitantes) se clasificó para el Mundial 2026 con un 0-0 en Kingston ante Jamaica "
      "(18-11-2025), invicta en su grupo; es el país menos poblado en clasificarse, superando a Islandia (2018, ~350.000)",
      "ESPN ('Curacao become smallest ever nation to qualify for World Cup'); RTÉ; Fox Sports; Africanews (vía buscador, 28/12)",
-     "pendiente"),
+     "verificado"),
     ("En el Mundial 2026 (grupo E) Curazao empató 0-0 con Ecuador (20-6-2026), su primer punto en un Mundial; el "
      "portero Eloy Room fue la figura",
      "Fox Sports México ('Curazao resiste, hace historia y suma su primer punto'); El Heraldo; NTN24; Flashscore "
      "(vía buscador, 28/12)",
-     "pendiente"),
+     "verificado"),
 ]
