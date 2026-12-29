@@ -170,9 +170,9 @@ facts = [
      "árbitro anuló además varios goles; mayor resultado del fútbol británico de primera categoría",
      "Arbroath FC (arbroathfc.co.uk/36-0); The Courier ('Arbroath FC marks 130th anniversary of famous 36-0 win'); "
      "Guinness WR 64291 ('Most goals by a team in one match'); These Football Times (vía buscador, 29/12)",
-     "pendiente"),
+     "verificado"),
     ("El mismo día y en la misma ronda, Dundee Harp 35-0 Aberdeen Rovers",
      "These Football Times ('The day a 36-0 win (probably) wasn't the biggest scoreline of the day'); The Courier "
      "('The Scottish Cup scoring duel which made Arbroath FC world famous') (vía buscador, 29/12)",
-     "pendiente"),
+     "verificado"),
 ]

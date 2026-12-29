@@ -179,7 +179,7 @@ def s0(t, a, W, D):  # gancho: descapotable rojo + claqueta desde el fotograma 0
 
 def s1(t, a, W, D):  # lo encontraron los jugadores; motel de Ocean Beach; escena de película
     tm = wa(W, ["película"], D * 0.75)
-    o = motel(540, 1150, 1.0, t)
+    o = motel(540, 1300, 1.0, t)
     o += badge(540, 700, ease(t / 0.35), "LO ENCONTRARON LOS JUGADORES", fill=LIME, fs=44, rot=-2)
     if t >= tm:
         o += clapper(540, 1620, ease((t - tm) / 0.3), rot=6 * math.sin(t * 5))
@@ -217,12 +217,14 @@ def s4(t, a, W, D):  # pregunta + cierre del garaje; bucle: termina en la imagen
     return o
 
 
+BIG = '<span style="font-size:160px">SCARFACE</span>'  # 1500/8 = 187 px no cabe; 160 px >= 140 (§11)
+
 SCENES = [
-    dict(bg=bg_neon_city(46), fn=s0, big="SCARFACE", h="El coche de Scarface en GTA 6"),
+    dict(bg=bg_neon_city(46), fn=s0, big=BIG, h="El coche de Scarface en GTA 6"),
     dict(bg=bg_neon_city(7), fn=s1, h="Motel de Ocean Beach", sub="escena de película"),
     dict(bg=bg_beach_sunset(), fn=s2, h="Muelle de Waxman Island", sub="descapotable rojo"),
     dict(bg='<rect width="1080" height="1920" fill="#14213d"/>', fn=s3, h="En el maletero", sub="su camisa hawaiana"),
-    dict(bg=bg_neon_city(46), fn=s4, big="SCARFACE", h="El coche de Scarface en GTA 6"),
+    dict(bg=bg_neon_city(46), fn=s4, big=BIG, h="El coche de Scarface en GTA 6"),
 ]
 
 META = dict(

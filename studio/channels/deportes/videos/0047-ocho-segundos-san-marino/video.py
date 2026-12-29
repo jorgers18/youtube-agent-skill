@@ -25,7 +25,7 @@ TAG = "LOCURAS DEL FÚTBOL #47"
 LINES = [
     "Ocho segundos: San Marino marcó a Inglaterra.",
     "San Marino, una de las selecciones más débiles del mundo, jugaba contra Inglaterra en 1993, y un pase atrás se quedó corto.",
-    "Gualtieri la robó y marcó a los ocho segundos: el gol más rápido de la historia de los Mundiales durante veintitrés años.",
+    "Gualtieri la robó y marcó a los ocho segundos: el gol más rápido de un partido de Mundial, contando la clasificación, durante veintitrés años.",
     "Inglaterra remontó y ganó siete a uno... pero aun así se quedó sin Mundial.",
     "¿Qué selección pequeña te ha sorprendido más? Comenta y sales en la grada... porque solo fueron...",
 ]
@@ -163,7 +163,7 @@ META = dict(
     thumb="¡GOL ANTES DE TOCARLA!",
     description="17 de noviembre de 1993, Bolonia: San Marino, una de las selecciones más débiles del mundo, recibe a "
                 "Inglaterra en la clasificación para el Mundial 94. Un pase atrás de Stuart Pearce se queda corto, Davide "
-                "Gualtieri lo roba y marca a los 8 segundos: el gol más rápido de la historia de los Mundiales hasta "
+                "Gualtieri lo roba y marca a los 8 segundos: el gol más rápido de un partido de Mundial (contando la clasificación) hasta "
                 "2016 (Benteke). Inglaterra ganó 7-1... y aun así se quedó sin Mundial. Locuras del fútbol #47.\n"
                 "Y comenta: sales en la grada del Estadio Santiago.\n"
                 "#shorts #futbol #sanmarino #inglaterra #curiosidadesfutbol",
@@ -180,9 +180,9 @@ facts = [
      "tras un pase atrás corto de Stuart Pearce; Inglaterra se quedó sin Mundial",
      "UEFA.com ('The goal San Marino will never forget' y 'England v San Marino background'); FourFourTwo (entrevista "
      "a Gualtieri); The FA ('Gualtieri stuns England'); FSGC (federación de San Marino, 30.º aniversario) (vía buscador, 29/12)",
-     "pendiente"),
+     "verificado"),
     ("Fue el gol más rápido de la historia de los Mundiales (clasificación o fase final) hasta Benteke, 7 s ante "
      "Gibraltar el 10-10-2016",
      "Guinness WR 446584 ('Fastest goal scored in a FIFA World Cup qualifier'); UEFA.com; NZ Herald (vía buscador, 29/12)",
-     "pendiente"),
+     "verificado"),
 ]
