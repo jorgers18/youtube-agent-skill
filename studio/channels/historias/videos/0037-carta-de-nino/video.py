@@ -237,7 +237,7 @@ def s3(t, a, W, D):  # he doesn't remember; family didn't send it
     tn = wt(W, "nadie", D * 0.5)
     o = [hugo(540, 1700, 0.55, face="shock"),
          text_pop("?", 300, 900, ease(t / 0.3), size=220, fill="#fff"),
-         text_pop("?", 790, 820, ease((t - 0.3) / 0.3), size=180, fill="#fff")]
+         text_pop("?", 640, 760, ease((t - 0.3) / 0.3), size=180, fill="#fff")]
     if t >= tn:
         o.append(text_pop("NADIE LA ENVIÓ", 540, 500, ease((t - tn) / 0.3), size=96, fill=PINK))
     return "".join(o)
@@ -270,7 +270,7 @@ def s6(t, a, W, D):  # Pilar today, 89, sending them one by one; "eras el últim
     if t < tl:
         n = max(1, 6 - int(t * 2))
         o = [pilar(300, 1720, 0.5, face="joy"), stack_letters(780, 1500, 1.0, n),
-             text_pop("89 AÑOS", 540, 470, ease(t / 0.3), size=110, fill="#fff")]
+             text_pop("89 AÑOS", 540, 620, ease(t / 0.3), size=110, fill="#fff")]
         if t >= tu:
             o.append(note(540, 1050, 1.0, ease((t - tu) / 0.4), lines=("Eras el último.", "Pilar")))
         return "".join(o)

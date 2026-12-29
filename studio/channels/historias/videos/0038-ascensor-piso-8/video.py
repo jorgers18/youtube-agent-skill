@@ -138,7 +138,7 @@ def indicator(x, y, txt, s=1.0, col=AMBER):
             f'text-anchor="middle">{txt}</text></g>')
 
 
-def lift(open_k, inner="", warm=True, label="8"):
+def lift(open_k, inner="", warm=True, label="8", ind=True):
     """Lift doors (240..840 x 620..1600) sliding open over an empty, lit cabin (+ optional inner svg)."""
     k = ease(max(0.0, min(1.0, open_k)))
     w = 300 * (1 - k)
@@ -148,7 +148,7 @@ def lift(open_k, inner="", warm=True, label="8"):
          '<rect x="260" y="1480" width="560" height="120" fill="#bc8a5f"/>', inner,
          f'<rect x="240" y="620" width="{w:.0f}" height="980" fill="#adb5bd" stroke="#6c757d" stroke-width="4"/>',
          f'<rect x="{840 - w:.0f}" y="620" width="{w:.0f}" height="980" fill="#adb5bd" stroke="#6c757d" stroke-width="4"/>',
-         indicator(540, 470, label, 0.8)]
+         indicator(540, 470, label, 0.8) if ind else ""]
     return "".join(o)
 
 
@@ -206,15 +206,15 @@ def bg_memory():
 
 # ---------------------------------------------------------------- scenes
 def s0(t, a, W, D):  # hook: doors open on an empty cabin + big sign from frame 0
-    return (lift(0.6 + 0.4 * min(1.0, t / 1.2)) + banner("22:00", 330, 200, "#fff")
-            + banner("¿Y NO HAY NADIE?", 1800, 100, GOLD))
+    return (lift(0.6 + 0.4 * min(1.0, t / 1.2), ind=False) + banner("22:00", 1000, 230, "#fff")
+            + banner("¿Y NO HAY", 1250, 130, GOLD) + banner("NADIE?", 1400, 130, GOLD))
 
 
 def s1(t, a, W, D):  # Lucía on the 8th floor landing; 22:00, doors open, nobody
     tp = wt(W, "puertas", D * 0.6)
     k = ease((t - tp) / 0.8) if t >= tp else 0.0
     o = [lift(k), lucia(960, 1800, 0.34, flip=True, face="shock" if k > 0.5 else "smile"),
-         wall_clock(130, 330, 80)]
+         wall_clock(105, 1150, 70)]
     if k > 0.6:
         o.append(text_pop("NADIE", 540, 1150, ease((t - tp - 0.5) / 0.3), size=150, fill=PINK))
     return "".join(o)
@@ -241,42 +241,44 @@ def s3(t, a, W, D):  # technician: programmed in 1986, signed Ramón
 def s4(t, a, W, D):  # Ramón = her grandfather, installed it; grandma nurse, left at 22:00
     te = wt(W, "enfermera", D * 0.5)
     o = [ramon(300, 1780, 0.45, face="joy"),
-         text_pop("SU ABUELO", 540, 470, ease(t / 0.3), size=120, fill=GOLD)]
+         text_pop("SU ABUELO", 540, 620, ease(t / 0.3), size=120, fill=GOLD)]
     if t >= te:
         k = ease((t - te) / 0.3)
         o.append(f'<g opacity="{k:.2f}">' + abuela(760, 1780, 0.45, flip=True, face="joy")
-                 + nurse_cap(760, 1780 - 0.45 * 470, 0.45 * 1.6) + '</g>')
+                 + nurse_cap(760, 1780 - 0.45 * 225, 0.45 * 1.3) + '</g>')
         o.append(wall_clock(540, 980, 110))
     return "".join(o)
 
 
 def s5(t, a, W, D):  # so she'd never have to wait: grandma steps into the waiting lift
     k = min(1.0, t / max(0.1, D * 0.7))
-    o = [lift(1.0, inner=abuela(540 - 60 * (1 - k), 1580, 0.38, face="joy")),
+    o = [lift(1.0, inner=abuela(540 - 60 * (1 - k), 1580, 0.38, face="joy")
+              + nurse_cap(540 - 60 * (1 - k), 1580 - 0.38 * 225, 0.38 * 1.3), ind=False),
          ramon(130, 1800, 0.3, face="joy"),
-         text_pop("PARA QUE NUNCA", 540, 260, ease(t / 0.3), size=88, fill=PINK),
-         text_pop("ESPERARA", 540, 370, ease(t / 0.3), size=88, fill=PINK)]
+         text_pop("PARA QUE NUNCA", 540, 340, ease(t / 0.3), size=88, fill=PINK),
+         text_pop("ESPERARA", 540, 450, ease(t / 0.3), size=88, fill=PINK)]
     return "".join(o)
 
 
 def s6(t, a, W, D):  # Lucía, night nurse today, says no: now it waits for her
     tn = wt(W, "ahora", D * 0.7)
     if t < tn:
-        return (lucia(380, 1760, 0.5, face="smile") + nurse_cap(380, 1760 - 0.5 * 470, 0.8)
-                + person(800, 1800, 0.4, skin="tan", hair="short", haircol="#111", shirt="#f4a261", flip=True,
+        return (lucia(330, 1780, 0.6, face="smile") + nurse_cap(330, 1780 - 0.6 * 225, 0.6 * 1.3)
+                + person(780, 1800, 0.55, skin="tan", hair="short", haircol="#111", shirt="#f4a261", flip=True,
                          face="smile", cap="#264653")
-                + text_pop("¿LO QUITO?", 760, 900, ease(t / 0.3), size=90, fill="#fff")
-                + text_pop("NO", 380, 1000, ease((t - 1.6) / 0.3), size=170, fill=GREEN))
+                + text_pop("¿LO QUITO?", 700, 800, ease(t / 0.3), size=90, fill="#fff")
+                + text_pop("NO", 330, 1150, ease((t - 1.6) / 0.3), size=170, fill=GREEN))
     k = ease((t - tn) / 0.3)
-    return (lift(1.0, inner=lucia(540, 1580, 0.38, face="joy") + nurse_cap(540, 1580 - 0.38 * 470, 0.6))
-            + text_pop("AHORA LA ESPERA", 540, 260, k, size=88, fill=PINK)
-            + text_pop("A ELLA", 540, 370, k, size=88, fill=PINK))
+    return (lift(1.0, inner=lucia(540, 1580, 0.38, face="joy") + nurse_cap(540, 1580 - 0.38 * 225, 0.38 * 1.3),
+                 ind=False)
+            + text_pop("AHORA LA ESPERA", 540, 340, k, size=88, fill=PINK)
+            + text_pop("A ELLA", 540, 450, k, size=88, fill=PINK))
 
 
 def s7(t, a, W, D):  # loop: doors open at 22:00 + question + follow, then building bar (~2 s)
-    o = [lift(1.0),
-         text_pop("¿QUÉ DETALLE DE", 540, 230, ease(t / 0.3), size=76, fill=GOLD),
-         text_pop("TUS ABUELOS SIGUE?", 540, 330, ease(t / 0.3), size=76, fill=GOLD),
+    o = [lift(1.0, ind=False),
+         text_pop("¿QUÉ DETALLE DE", 540, 340, ease(t / 0.3), size=76, fill=GOLD),
+         text_pop("TUS ABUELOS SIGUE?", 540, 440, ease(t / 0.3), size=76, fill=GOLD),
          text_pop("COMENTA", 540, 1150, ease((t - 0.4) / 0.3), size=110, fill="#fff"),
          text_pop("CADA DÍA UNA HISTORIA", 540, 1800, ease((t - 0.8) / 0.3), size=64, fill=PINK)]
     o.append(edificio_bar(t, D))

@@ -6,6 +6,8 @@ videogameschronicle.com no accesibles desde el entorno):
     velocidad 7,6 / aceleración 8,3; por delante de la Lectro de Emilio (7,4) y la SFB 1000 de KD (7,1).
   - Está aparcada en el garaje abierto de una mansión en el sureste de Starfish Island (Vice City), en la misma zona
     que el Thrax de Andrew Node (#43). No se vende; no lleva localizador; registrarla cuesta 9.150 $.
+  - GamesRadar, "The fastest bikes in GTA 6 and where to find them" (Alvino, velocidad 7,6, la más rápida).
+  - GameSpot, "Best Standout Vehicles To Find In GTA 6" (gratis, Starfish Island, registro ~9.000 $).
   - Vice, "Fastest motorcycle in GTA 6" (vice.com/en/article/fastest-motorcycle-in-gta-6).
   - Insider Gaming, "Principe Burnished Alvino GTA 6" y "Top 10 fastest motorcycles GTA 6".
   - También: Dexerto (wiki), AlcastHQ, Red Bull, Critical Hits (BR), Playnews (FR).
@@ -236,7 +238,7 @@ META = dict(
 facts = [
     ("La Principe Burnished Alvino es la moto más rápida de GTA 6 por estadística (velocidad 7,6, aceleración 8,3; "
      "Lectro de Emilio 7,4; SFB 1000 de KD 7,1)",
-     "Vice ('Fastest motorcycle in GTA 6'); Insider Gaming ('Principe Burnished Alvino GTA 6', 'Top 10 fastest "
+     "GamesRadar ('The fastest bikes in GTA 6'); GameSpot ('Best Standout Vehicles'); también Vice, Insider Gaming ('Top 10 fastest "
      "motorcycles'); también Dexerto (wiki), AlcastHQ, Red Bull, Critical Hits",
      "consultado 2026-12-29 por resúmenes de búsqueda (insider-gaming.com y videogameschronicle.com no accesibles)"),
     ("Está en el garaje abierto de una mansión en el sureste de Starfish Island, cerca del Thrax de Andrew Node; no se "
