@@ -255,8 +255,8 @@ def s5(t, a, W, D):  # so she'd never have to wait: grandma steps into the waiti
     o = [lift(1.0, inner=abuela(540 - 60 * (1 - k), 1580, 0.38, face="joy")
               + nurse_cap(540 - 60 * (1 - k), 1580 - 0.38 * 225, 0.38 * 1.3), ind=False),
          ramon(130, 1800, 0.3, face="joy"),
-         text_pop("PARA QUE NUNCA", 540, 340, ease(t / 0.3), size=88, fill=PINK),
-         text_pop("ESPERARA", 540, 450, ease(t / 0.3), size=88, fill=PINK)]
+         text_pop("PARA QUE NUNCA", 540, 430, ease(t / 0.3), size=88, fill=PINK),
+         text_pop("ESPERARA", 540, 540, ease(t / 0.3), size=88, fill=PINK)]
     return "".join(o)
 
 
