@@ -1,29 +1,54 @@
-"""DATO LOCO #37 — Baarle-Hertog (Bélgica) / Baarle-Nassau (Países Bajos): el término belga está partido en 22 enclaves
-dentro de los Países Bajos, y dentro de algunos de ellos hay 7 contraenclaves neerlandeses. La frontera atraviesa calles,
-cafés y casas; cada casa es del país donde cae su puerta principal (Loveren 2: la raya pasa por mitad de la puerta).
+"""HISTORIA COMPLETA — "Le llegó una carta… que escribió él con 8 años". Ficción original de un solo Short, con giro
+final y sin continuación (CRECIMIENTO.md §12-13: emotivo-cotidiano con objeto imposible). Pasa en "el piso 7" del
+Edificio de los Misterios.
 
-Ganchos candidatos (CRECIMIENTO.md §11-13: geografía visual, mapa grande desde el fotograma 0, imposible en 6 palabras):
-  1. "En este pueblo la frontera cruza las casas."   (imposible visual, 42 caracteres)   <- ELEGIDO
-  2. "Este pueblo tiene 30 trozos de dos países."     (cifra, menos imagen)
-  3. "Duermes en Bélgica y cenas en Holanda."         (bueno, pero no se entiende sin contexto)
-Bucle: la última frase acaba en "porque" -> "En este pueblo...". La escena final vuelve a la imagen del gancho y la barra del
-museo desaparece en los últimos 0,35 s.
-Duración objetivo: 18-24 s, 5 frases.
+Hugo (38 años, piso 7) recibe en su buzón una carta con su propia letra de niño: un dibujo y «Hugo, si estás triste,
+llama a mamá». No recuerda haberla escrito y nadie de su familia la ha enviado. El remite: Colegio San Blas, 3.º B,
+1996. Giro: su maestra, doña Pilar, hizo a la clase escribir a su yo del futuro y guardó las cartas treinta años; hoy,
+con 89, las ha ido enviando una a una. Detrás: «Eras el último». Y Hugo llama a su madre. Sin terror, sin Navidad.
+
+Ganchos candidatos:
+  1. "Le llegó una carta escrita por él mismo… con ocho años."  <- elegido (imposible + cotidiano, se entiende en 1 s)
+  2. "En su buzón había una carta con su letra… de cuando tenía ocho años."
+  3. "Alguien le escribió con su letra de niño… treinta años después."
+Bucle: acaba con el sobre infantil en pantalla; empieza con el mismo sobre.
+Cartel desde el fotograma 0 (sin fundido): "SU LETRA" / "¿CON 8 AÑOS?".
+Cierre: barra del edificio SUBS/50 + "¡Comenta y tu nombre sale en un buzón!" en los últimos ~2 s (copiada de 0036).
 """
 import math
-from core import ease, wt, confetti_fall
+from art import person
+from core import ease, wt
 
-SUBS, GOAL = 48, 50  # suscriptores del canal (29/12/2026) / meta de la 1.ª sala
+SUBS = 27  # suscriptores del canal para la barra del edificio (actualizar en cada tanda)
 
-TAG = "DATO LOCO #37"
+TAG = "HISTORIA COMPLETA"
 
 LINES = [
-    "En este pueblo la frontera cruza las casas.",
-    "Es Bárle: un trozo de Bélgica partido en veintidós islas dentro de los Países Bajos.",
-    "Y dentro de algunas islas belgas hay otras islas holandesas, como una muñeca rusa.",
-    "La raya pasa por cafés y salones, y tu casa es del país donde cae tu puerta.",
-    "Faltan dos para abrir el museo: comenta un dato. Sígueme, porque",
+    "Le llegó una carta escrita por él mismo… con ocho años.",
+    "Hugo vive en el piso siete del Edificio de los Misterios. La letra del sobre era la suya, de niño.",
+    "Dentro había un dibujo y una frase: Hugo, si estás triste, llama a mamá.",
+    "Él no recordaba haberla escrito. Y nadie de su familia la había enviado.",
+    "En el sobre había un remite: Colegio San Blas, tercero B, mil novecientos noventa y seis.",
+    "Su maestra, doña Pilar, les hizo escribir a su yo del futuro. Y guardó las cartas treinta años.",
+    "Hoy tiene ochenta y nueve, y las ha ido enviando una a una. Detrás ponía: eras el último. Y Hugo llamó a su madre.",
+    "¿Qué te dirías a ti mismo con ocho años? Comenta. Sígueme: cada día una historia nueva.",
 ]
+
+RED, GOLD, CYAN, PINK, GREEN = "#e63946", "#ffd166", "#4cc9f0", "#f72585", "#80ed99"
+FONT = 'font-family="DejaVu Sans" font-weight="bold"'
+HAND = 'font-family="DejaVu Serif" font-style="italic"'
+KID = 'font-family="DejaVu Sans" font-style="italic"'
+HUGO = dict(skin="light", hair="short", haircol="#3d2b1f", shirt="#3a86ff", pants="#22223b", shoes="#111")
+PILAR = dict(skin="light", hair="curly", haircol="#e9ecef", shirt="#9d4edd", pants="#3d405b", shoes="#5e3023")
+
+
+def hugo(x, y, s=1.0, flip=False, **kw):
+    return person(x, y, s, flip=flip, **{**HUGO, **kw})
+
+
+def pilar(x, y, s=1.0, flip=False, **kw):
+    return person(x, y, s, flip=flip, glasses=True, **{**PILAR, **kw})
+
 
 # ---------------------------------------------------------------- helpers (barra del edificio copiada de 0032)
 def text_pop(txt, x, y, k, size=120, fill=PINK):
@@ -99,140 +124,199 @@ def bg_night():
             '<circle cx="540" cy="1150" r="650" fill="#ffd166" opacity=".07"/>')
 
 
-
-
-# ---------------------------------------------------------------- dibujos propios
-NL, BE = "#f77f00", "#ffd60a"
-
-
-def blob(cx, cy, r, seed, fill, sw=8):
-    """Mancha irregular (enclave) de radio aproximado r."""
-    pts = []
-    for i in range(12):
-        a = math.radians(i * 30)
-        rr = r * (0.75 + 0.25 * math.sin(seed * 3.1 + i * 1.7))
-        pts.append(f"{cx + rr * math.cos(a):.0f},{cy + rr * math.sin(a):.0f}")
-    return f'<polygon points="{" ".join(pts)}" fill="{fill}" stroke="#111" stroke-width="{sw}" stroke-linejoin="round"/>'
-
-
-ENCL = [(-250, -200, 95, 1), (-40, -260, 70, 2), (180, -170, 110, 3), (-280, 60, 80, 4), (10, 0, 150, 5),
-        (260, 90, 75, 6), (-150, 240, 90, 7), (150, 260, 70, 8), (-10, 330, 45, 9), (330, -300, 40, 10)]
-
-
-def mapa(x, y, k, t=0.0, contra=0.0, flags=True):
-    """Mapa del pueblo: fondo neerlandés (naranja) con islas belgas (amarillas) y, con contra>0, islas
-    neerlandesas dentro de las belgas."""
-    o = [f'<g transform="translate({x:.0f},{y:.0f}) scale({k:.2f})">',
-         f'<rect x="-430" y="-430" width="860" height="860" rx="36" fill="{NL}" stroke="#111" stroke-width="12"/>']
-    for i in range(7):  # calles
-        o.append(f'<path d="M-430 {-360 + i * 120} L430 {-330 + i * 115}" stroke="#fff" stroke-width="10" opacity=".35"/>')
-    for (cx, cy, r, s) in ENCL:
-        o.append(blob(cx, cy, r, s, BE))
-    if contra > 0:
-        kk = ease(min(1, contra))
-        for (cx, cy, r) in [(10, 0, 55), (180, -170, 38), (-250, -200, 30)]:
-            o.append(f'<g transform="translate({cx},{cy}) scale({kk:.2f})">{blob(0, 0, r, cx % 7, NL, 6)}</g>')
-    if flags:
-        o.append(f'<text x="-330" y="-360" {FONT} font-size="56" fill="#fff" stroke="#111" stroke-width="7" '
-                 'paint-order="stroke">NL</text>'
-                 f'<text x="10" y="20" {FONT} font-size="60" fill="#111">B</text>')
+# ---------------------------------------------------------------- props
+def envelope(x, y, s, back=False, glow=True, t=0.0):
+    """Envelope addressed in a child's wobbly handwriting (front) or with the school sender (back)."""
+    o = [f'<g transform="translate({x},{y}) scale({s}) rotate({2 * math.sin(t * 2):.2f})">']
+    if glow:
+        o.append(f'<circle cx="0" cy="0" r="420" fill="{GOLD}" opacity="{0.10 + 0.05 * math.sin(t * 4):.2f}"/>')
+    o.append('<rect x="-330" y="-210" width="660" height="420" rx="16" fill="#fdf0d5" stroke="#3a2010" stroke-width="8"/>')
+    if not back:
+        o.append('<rect x="190" y="-180" width="110" height="130" fill="#e63946" stroke="#fff" stroke-width="6" '
+                 'stroke-dasharray="10 6"/><circle cx="245" cy="-115" r="30" fill="#ffd166"/>'
+                 f'<text x="-40" y="20" {KID} font-size="66" fill="#1d3557" text-anchor="middle" '
+                 'transform="rotate(-3)">Para Hugo</text>'
+                 f'<text x="-40" y="110" {KID} font-size="46" fill="#1d3557" text-anchor="middle" '
+                 'transform="rotate(2)">(el de mayor)</text>')
+    else:
+        o.append('<path d="M-330 -210 L0 40 L330 -210" fill="none" stroke="#3a2010" stroke-width="6"/>'
+                 f'<text x="0" y="110" {FONT} font-size="40" fill="#1d3557" text-anchor="middle">Colegio San Blas</text>'
+                 f'<text x="0" y="170" {FONT} font-size="40" fill="#1d3557" text-anchor="middle">3.º B · 1996</text>')
     o.append('</g>')
     return "".join(o)
 
 
-def casa(x, y, k, t=0.0, puerta=False):
-    """Casa partida por la frontera: mitad belga, mitad neerlandesa, raya blanca con cruces B / NL."""
-    p = 0.5 + 0.5 * math.sin(t * 6)
-    o = [f'<g transform="translate({x:.0f},{y:.0f}) scale({k:.2f})" stroke="#111" stroke-linejoin="round">',
-         '<path d="M-330 -60 L0 -330 L0 300 L-330 300 Z" fill="#ffe8a3" stroke-width="10"/>',
-         '<path d="M330 -60 L0 -330 L0 300 L330 300 Z" fill="#ffc285" stroke-width="10"/>',
-         '<path d="M-380 -40 L0 -360 L380 -40" fill="none" stroke="#9d0208" stroke-width="34"/>',
-         '<rect x="-250" y="-10" width="120" height="110" fill="#90e0ef" stroke-width="8"/>',
-         '<rect x="130" y="-10" width="120" height="110" fill="#90e0ef" stroke-width="8"/>',
-         '<rect x="-75" y="120" width="150" height="180" rx="10" fill="#6d4c41" stroke-width="8"/>',
-         '<circle cx="45" cy="215" r="10" fill="#ffd60a" stroke-width="4"/>']
-    o.append(f'<path d="M0 -420 L0 420" stroke="#fff" stroke-width="16" stroke-dasharray="40 22" opacity="{0.6 + 0.4 * p:.2f}"/>')
-    o.append(f'<text x="-170" y="400" {FONT} font-size="70" fill="{BE}" stroke="#111" stroke-width="8" paint-order="stroke">B</text>'
-             f'<text x="170" y="400" {FONT} font-size="70" fill="{NL}" stroke="#111" stroke-width="8" paint-order="stroke">NL</text>')
-    if puerta:
-        s = 1 + 0.08 * math.sin(t * 7)
-        o.append(f'<g transform="translate(0,210) scale({s:.2f})"><rect x="-110" y="-120" width="220" height="240" rx="20" '
-                 'fill="none" stroke="#e63946" stroke-width="12" stroke-dasharray="22 12"/></g>')
+def kid_drawing(x, y, s, k=1.0):
+    """Crayon drawing: house, sun, a boy and his mum + the sentence."""
+    k = max(0.0, min(1.0, k))
+    return (f'<g transform="translate({x},{y}) scale({s * (0.7 + 0.3 * k):.2f}) rotate(-2)" opacity="{k:.2f}">'
+            '<rect x="-400" y="-430" width="800" height="860" fill="#fff" stroke="#111" stroke-width="6"/>'
+            '<circle cx="250" cy="-300" r="70" fill="#ffd166" stroke="#f4a261" stroke-width="10"/>'
+            '<path d="M-330 -80 L-200 -220 L-70 -80 Z" fill="#e63946" stroke="#111" stroke-width="6"/>'
+            '<rect x="-310" y="-80" width="220" height="170" fill="#f4a261" stroke="#111" stroke-width="6"/>'
+            '<circle cx="60" cy="-80" r="40" fill="none" stroke="#111" stroke-width="8"/>'
+            '<path d="M60 -40 V60 M60 60 L30 130 M60 60 L90 130 M20 0 H180" stroke="#111" stroke-width="8" fill="none"/>'
+            '<circle cx="200" cy="-110" r="50" fill="none" stroke="#9d4edd" stroke-width="8"/>'
+            '<path d="M200 -60 L140 130 H260 Z" fill="none" stroke="#9d4edd" stroke-width="8"/>'
+            f'<text x="0" y="260" {KID} font-size="54" fill="#1d3557" text-anchor="middle">Hugo, si estás triste,</text>'
+            f'<text x="0" y="340" {KID} font-size="54" fill="#1d3557" text-anchor="middle">llama a mamá</text></g>')
+
+
+def mailboxes(x, y, s=1.0):
+    """Portal mailboxes 3.º-8.º, the 7.º highlighted."""
+    o = [f'<g transform="translate({x},{y}) scale({s})">']
+    for i in range(6):
+        cx, cy = -260 + (i % 3) * 260, -120 + (i // 3) * 220
+        hi = i == 4
+        o.append(f'<rect x="{cx - 110}" y="{cy - 90}" width="220" height="180" rx="10" '
+                 f'fill="{"#e9c46a" if hi else "#8d99ae"}" stroke="#111" stroke-width="6"/>'
+                 f'<rect x="{cx - 70}" y="{cy - 60}" width="140" height="16" fill="#111"/>'
+                 f'<text x="{cx}" y="{cy + 50}" {FONT} font-size="44" fill="#111" text-anchor="middle">{3 + i}.º</text>')
     o.append('</g>')
     return "".join(o)
 
 
-def hook_image(t):
-    return mapa(540, 1300, 0.92, t) + casa(800, 1560, 0.42, t) + card(540, 1840, 1, "¡B | NL!", "#ffd60a", "#111", 60, 420)
+def stack_letters(x, y, s, n_left):
+    o = [f'<g transform="translate({x},{y}) scale({s})">']
+    for i in range(n_left):
+        o.append(f'<rect x="{-150 + (i % 2) * 8}" y="{-i * 26}" width="300" height="180" rx="8" fill="#fdf0d5" '
+                 'stroke="#3a2010" stroke-width="5"/>')
+    o.append('</g>')
+    return "".join(o)
 
 
-# ---------------------------------------------------------------- escenas
-def s0(t, a, W, D):  # gancho: mapa grande + casa partida desde el fotograma 0
-    return hook_image(t)
+# ---------------------------------------------------------------- backgrounds
+def bg_portal():
+    return ('<rect width="1080" height="1920" fill="#cdb4db"/>'
+            '<rect x="0" y="1550" width="1080" height="370" fill="#6d6875"/>')
 
 
-def s1(t, a, W, D):  # 22 islas belgas
-    out = mapa(540, 1300, 0.95, t)
-    out += card(540, 1840, ease(min(1, t / 0.3)), "22 ISLAS BELGAS", BE, "#111", 58, 640)
-    return out
+def bg_flat():
+    """Piso 7: warm green wall, window, wooden floor."""
+    return ('<rect width="1080" height="1920" fill="#a3b18a"/>'
+            '<rect x="760" y="700" width="260" height="380" fill="#0b2545" stroke="#fff" stroke-width="18"/>'
+            '<circle cx="840" cy="790" r="30" fill="#fefae0"/>'
+            '<rect x="0" y="1550" width="1080" height="370" fill="#7f5539"/>')
 
 
-def s2(t, a, W, D):  # islas holandesas dentro de las belgas
-    tm = wa(W, ["holandesas", "islas"], D * 0.3)
-    out = mapa(540, 1300, 0.95, t, contra=max(0.0, (t - tm) / 0.6))
-    lab = "ISLAS DENTRO DE ISLAS" if t >= tm else "Y DENTRO..."
-    out += card(540, 1840, 1, lab, NL, "#fff", 54, 760)
-    return out
+def bg_class():
+    """Sepia classroom 1996: blackboard 'Querido yo del futuro'."""
+    return ('<rect width="1080" height="1920" fill="#e9d8a6"/>'
+            '<rect x="90" y="560" width="900" height="420" fill="#2d6a4f" stroke="#7f5539" stroke-width="20"/>'
+            f'<text x="540" y="740" {HAND} font-size="64" fill="#fff" text-anchor="middle">Querido yo</text>'
+            f'<text x="540" y="840" {HAND} font-size="64" fill="#fff" text-anchor="middle">del futuro:</text>'
+            '<rect x="0" y="1550" width="1080" height="370" fill="#bb9457"/>'
+            '<rect x="20" y="20" width="1040" height="1880" fill="none" stroke="#7f5539" stroke-width="14" opacity=".4"/>')
 
 
-def s3(t, a, W, D):  # la raya cruza la casa; manda la puerta
-    tp = wa(W, ["puerta"], D * 0.6)
-    out = casa(540, 1300, 1.05, t, puerta=t >= tp)
-    lab = "LA RAYA CRUZA EL SALÓN" if t < tp else "MANDA LA PUERTA"
-    out += card(540, 1840, 1, lab, "#fff" if t < tp else "#e63946", "#111" if t < tp else "#fff", 52, 800)
-    return out
+def bg_pilar():
+    return ('<rect width="1080" height="1920" fill="#f2cc8f"/>'
+            '<rect x="80" y="620" width="300" height="400" fill="#bde0fe" stroke="#fff" stroke-width="16"/>'
+            '<rect x="0" y="1550" width="1080" height="370" fill="#9c6644"/>')
 
 
-def s4(t, a, W, D):  # CTA + barra del museo; bucle: termina en la imagen del gancho
-    tc = wa(W, ["Faltan", "faltan"], 0.0)
-    out = confetti_fall(t, 37, 30) + hook_image(t)
-    if t < D - 0.35:
-        out += museum_bar(t, tc, y=1180)
-    return out
+# ---------------------------------------------------------------- scenes
+def s0(t, a, W, D):  # hook: the child's envelope + big sign from frame 0
+    return (envelope(540, 1250, 1.2, t=t) + banner("SU LETRA", 560, 190, "#fff") + banner("¿CON 8 AÑOS?", 730, 120, GOLD))
+
+
+def s1(t, a, W, D):  # Hugo at the mailboxes, piso 7; it's his handwriting
+    tm = wt(W, "suya", D * 0.75)
+    o = [mailboxes(540, 1000, 1.0), hugo(780, 1760, 0.42, flip=True, face="shock" if t >= tm else "smile"),
+         envelope(330, 1480, 0.45, glow=False, t=t)]
+    if t >= tm:
+        o.append(text_pop("SU LETRA DE NIÑO", 540, 520, ease((t - tm) / 0.3), size=86, fill=GOLD))
+    return "".join(o)
+
+
+def s2(t, a, W, D):  # the drawing + sentence
+    return kid_drawing(540, 1050, 1.0, ease(t / 0.5)) + hugo(880, 1800, 0.3, flip=True, face="sad")
+
+
+def s3(t, a, W, D):  # he doesn't remember; family didn't send it
+    tn = wt(W, "nadie", D * 0.5)
+    o = [hugo(540, 1700, 0.55, face="shock"),
+         text_pop("?", 300, 900, ease(t / 0.3), size=220, fill="#fff"),
+         text_pop("?", 790, 820, ease((t - 0.3) / 0.3), size=180, fill="#fff")]
+    if t >= tn:
+        o.append(text_pop("NADIE LA ENVIÓ", 540, 500, ease((t - tn) / 0.3), size=96, fill=PINK))
+    return "".join(o)
+
+
+def s4(t, a, W, D):  # back of the envelope: sender
+    tr = wt(W, "remite", D * 0.2)
+    o = [envelope(540, 1050, 1.25, back=True, t=t), hugo(850, 1780, 0.32, flip=True, face="shock")]
+    if t >= tr:
+        o.append(text_pop("REMITE: SU COLEGIO", 540, 480, ease((t - tr) / 0.3), size=80, fill=GOLD))
+    return "".join(o)
+
+
+def s5(t, a, W, D):  # 1996 classroom: write to your future self; kept 30 years
+    tt = wt(W, "treinta", D * 0.75)
+    o = [pilar(860, 1700, 0.45, flip=True, face="joy")]
+    for i, x in enumerate((180, 400, 620)):
+        o.append(person(x, 1760, 0.26, skin=("light", "tan", "light")[i], hair=("short", "curly", "slick")[i],
+                        haircol=("#3d2b1f", "#111", "#7f4f24")[i], shirt=("#3a86ff", "#ef476f", "#06d6a0")[i],
+                        face="joy"))
+        o.append(f'<rect x="{x - 70}" y="1560" width="140" height="30" fill="#fff" stroke="#111" stroke-width="4"/>')
+    if t >= tt:
+        o.append(text_pop("30 AÑOS GUARDADAS", 540, 450, ease((t - tt) / 0.3), size=84, fill=PINK))
+    return "".join(o)
+
+
+def s6(t, a, W, D):  # Pilar today, 89, sending them one by one; "eras el último"; Hugo calls his mum
+    tu = wt(W, "último", D * 0.6)
+    tl = wt(W, "llamó", D * 0.8)
+    if t < tl:
+        n = max(1, 6 - int(t * 2))
+        o = [pilar(300, 1720, 0.5, face="joy"), stack_letters(780, 1500, 1.0, n),
+             text_pop("89 AÑOS", 540, 470, ease(t / 0.3), size=110, fill="#fff")]
+        if t >= tu:
+            o.append(note(540, 1050, 1.0, ease((t - tu) / 0.4), lines=("Eras el último.", "Pilar")))
+        return "".join(o)
+    k = ease((t - tl) / 0.3)
+    return (phone_call(620, 1000, 1.0, name="Mamá") + hugo(250, 1720, 0.4, face="joy")
+            + text_pop("Y LLAMÓ A SU MADRE", 540, 430, k, size=84, fill=PINK))
+
+
+def s7(t, a, W, D):  # loop: the envelope + question + follow, then building bar (~2 s)
+    o = [envelope(540, 1300, 0.95, t=t),
+         text_pop("¿QUÉ TE DIRÍAS", 540, 420, ease(t / 0.3), size=84, fill=GOLD),
+         text_pop("CON 8 AÑOS?", 540, 520, ease(t / 0.3), size=84, fill=GOLD),
+         text_pop("COMENTA", 540, 650, ease((t - 0.4) / 0.3), size=90, fill="#fff"),
+         text_pop("CADA DÍA UNA HISTORIA", 540, 1850, ease((t - 0.8) / 0.3), size=64, fill=PINK)]
+    o.append(edificio_bar(t, D))
+    return "".join(o)
 
 
 SCENES = [
-    dict(bg=bg_soft("#003049", "#0077b6", 1), fn=s0, big="LA FRONTERA", h="cruza las casas"),
-    dict(bg=bg_soft("#6a040f", "#f48c06", 2), fn=s1, h="Baarle", sub="Bélgica dentro de Países Bajos"),
-    dict(bg=bg_soft("#3c096c", "#c77dff", 3), fn=s2, h="Islas dentro", sub="de islas"),
-    dict(bg=bg_soft("#1b4332", "#95d5b2", 4), fn=s3, h="¿De qué país es?", sub="manda la puerta"),
-    dict(bg=bg_soft("#003049", "#0077b6", 5), fn=s4, big="LA FRONTERA", h="cruza las casas"),
+    dict(bg=bg_night(), fn=s0),
+    dict(bg=bg_portal(), fn=s1, h="Piso 7", sub="El Edificio de los Misterios"),
+    dict(bg=bg_flat(), fn=s2),
+    dict(bg=bg_flat(), fn=s3),
+    dict(bg=bg_night(), fn=s4),
+    dict(bg=bg_class(), fn=s5, h="1996"),
+    dict(bg=bg_pilar(), fn=s6, h="Hoy"),
+    dict(bg=bg_night(), fn=s7),
 ]
 
 META = dict(
-    title="En este pueblo la frontera cruza las casas",
-    thumb="LA FRONTERA CRUZA TU CASA",
-    description="Baarle es un pueblo partido entre Bélgica (Baarle-Hertog) y los Países Bajos (Baarle-Nassau): la parte "
-                "belga son 22 islas dentro de territorio neerlandés, y dentro de algunas hay 7 islas neerlandesas. La "
-                "frontera cruza calles, cafés y casas, y cada casa pertenece al país donde está su puerta principal.\n\n"
-                "Comenta un dato y sales en EL MUSEO DEL DATO LOCO con tu @. ¡Faltan 2 para abrir la primera sala!\n"
-                "#shorts #geografia #mapas #fronteras #curiosidades #datoscuriosos",
-    tags=["Baarle", "Baarle-Hertog", "Baarle-Nassau", "enclaves", "frontera", "Bélgica", "Países Bajos", "mapas",
-          "geografía", "dato loco", "datos curiosos", "shorts"],
+    title="Le llegó una carta… que escribió él con 8 años",
+    thumb="¿SU LETRA CON 8 AÑOS?",
+    description="En el buzón de Hugo hay una carta con su propia letra… de cuando tenía ocho años. Él no recuerda "
+                "haberla escrito y nadie de su familia la ha enviado. Historia completa con giro final, en un solo "
+                "vídeo. Pasa en el piso 7 de El Edificio de los Misterios. Ficción original. "
+                "#shorts #misterio #historias #giroinesperado",
+    tags=["historia completa", "misterio", "historias", "historia con giro final", "giro inesperado",
+          "carta al futuro", "carta a mi yo del futuro", "maestra", "cápsula del tiempo", "historia emotiva",
+          "historia bonita", "el edificio de los misterios", "historias cortas", "ficción", "shorts"],
+    pinned="¿Qué te dirías a ti mismo con 8 años? Te leo. "
+           "Esta noche, el piso 8: el ascensor que para solo. Y comenta: tu nombre puede salir en un buzón",
+    related="Una caja de música rota… empezó a sonar sola",
     made_for_kids=False,
-    pinned="¿Lo sabías? 🗺️ Esta noche, el dato de un seguidor. Faltan 2 para abrir la primera sala",
-    related="Dato loco #35: Esta frontera española mide solo 85 metros (0035-frontera-85-metros)",
 )
 
 facts = [
-    ("Baarle-Hertog (Bélgica) está formado por 22 enclaves dentro de los Países Bajos; dentro de ellos hay 7 "
-     "contraenclaves de Baarle-Nassau (Países Bajos); 30 enclaves en total contando el neerlandés en Bélgica",
-     "Wikipedia EN 'Baarle-Hertog'; DutchNews.nl 'Dutch destinations: untangle the history of Baarle' (2021); "
-     "Euronews (21/03/2018) — consultadas el 29/12/2026",
-     "verificado"),
-    ("La frontera atraviesa casas, tiendas y cafés; la nacionalidad de cada casa la decide dónde está su puerta "
-     "principal (Loveren 2: la raya cruza la puerta y tiene dos números)",
-     "Brussels Times 'Hidden Belgium: the house with a border running through the front door'; Atlas Obscura "
-     "'House with two numbers'; Wikipedia EN 'Baarle-Hertog' — 29/12/2026",
-     "verificado"),
+    ("Ficción original: personajes inventados (Hugo, doña Pilar, su madre; el Colegio San Blas es inventado); "
+     "sin personas ni casos reales", "—", "no requiere verificación de datos"),
 ]

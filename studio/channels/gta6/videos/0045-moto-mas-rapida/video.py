@@ -222,7 +222,7 @@ META = dict(
     description="La moto más rápida de GTA 6 por estadística es la Burnished Alvino (velocidad 7,6 de 10): no se vende "
                 "ni lleva localizador. Está aparcada en el garaje de una mansión en la esquina sureste de Starfish "
                 "Island, en Vice City, cerca del Thrax de Andrew Node, el coche más rápido. Ojo: registrarla en Moses "
-                "cuesta unos 9.150 $. Lo recogen las guías de Vice e Insider Gaming. Sin glitches ni trampas. Arte "
+                "cuesta unos 9.150 $. Lo recogen las guías de GamesRadar y GameSpot. Sin glitches ni trampas. Arte "
                 "propio, sin capturas ni logotipos.\n\n"
                 "Y comenta: tu coche entra en El Garaje de Leonida, el garaje que construimos entre todos.\n"
                 "#shorts #gta6 #gtavi #motomasrapida #starfishisland",
