@@ -25,3 +25,6 @@ Todos siguen `studio/CRECIMIENTO.md`. Nombres: `zips/entregas/AAAA-MM-DD_15h_<Ca
    Si alguno no está, manda los que haya y di en una línea cuál falta y por qué.
 5. **Cerrar**: marca el día como "entregado" en `CALENDARIO.md`, añade filas para que siempre haya 2 días (4 tandas)
    planificados, actualiza `ESTADO.md` e `ideas.md`, commit + push a la rama.
+
+## Orden del dueño (28/12): el mensaje de entrega lleva TODO el texto
+Por cada vídeo, en el mismo mensaje que los vídeos y en bloques de código para copiar: título, descripción COMPLETA, etiquetas y comentario fijado (tal cual de `out/upload.md`), más la hora. Nunca mandar solo una tabla resumen.

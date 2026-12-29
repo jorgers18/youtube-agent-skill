@@ -68,3 +68,9 @@ Nombre, arte, títulos y miniaturas propios (la mecánica no tiene copyright; no
   (propuesto por @VanessaGòmez-b1f). Cartel provisional sobre la entrada; el marcador definitivo, a los 1.000.
 - Votación abierta: color de las camisetas del equipo del estadio: A azul · B rojo · C verde · D negro.
 - Cierre: "comenta y sales en la grada del episodio 4". Episodio 4: resultado del color.
+
+### Votos camiseta (ep. 3), lectura 29/12
+- B rojo: @agustinlopez3402, @EliasEnriqueCassagneRondon → 2
+- D negro: @Maloka-e3y (pide ser "el número 20") → 1
+- @vanessafernandezgonzalez2805 "B o D o C": voto múltiple, no cuenta (sí sale en la grada)
+- Nuevos para la grada del ep. 4: @Maloka-e3y (camiseta 20), @EliasEnriqueCassagneRondon, @vanessafernandezgonzalez2805
