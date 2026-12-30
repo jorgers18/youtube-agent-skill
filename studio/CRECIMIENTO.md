@@ -105,3 +105,6 @@ Datos propios: casi todos los Shorts de los 4 canales se paran en ~1.000-1.300 v
 **Lo que ya funciona (no romperlo):** cifra o imposible desde el fotograma 0; series de comunidad con @ (generan comentarios y suscriptores); historias completas (Radio Somonte por capítulos tenía 0-2 visitas; ahora cada historia arranca con 300-1.000).
 **Lo que NO hacer todavía:** cambiar las voces o el estilo de arte; subir más de 2 al día por canal; vídeos largos fuera de las recopilaciones; glitches o exploits en GTA.
 **Pendiente:** retención de YouTube Studio (el dueño debe mandar captura) para afinar los primeros 3 s.
+
+## 14. Ajuste historias (30/12/2026)
+Las historias emotivas o tiernas (carta de niño 86, ascensor 133, llave 135, caja de música 277) rinden mucho peor que las de misterio inquietante con algo imposible y personal (ventana del 9º 1,1k, propio número 961, plano con 4 cuartos 725, abuela sin móvil 651). Desde el 30/12, las historias vuelven a ese tono: gancho imposible y concreto (tu número, tu ventana, tu foto, tu voz), tensión, y un giro final sorprendente y lógico. Sin terror gráfico.
