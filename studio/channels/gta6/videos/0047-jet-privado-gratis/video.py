@@ -14,7 +14,7 @@ primera misión: 10.000 $); responder a los mensajes de Andy para que aparezca; 
 del todo); nombre exacto de la mansión (Cecilia); lista de las 5 misiones.
 
 Ganchos (CRECIMIENTO.md §1, §11 y §13):
-  1. "Ge te a seis: el jet privado es GRATIS."                    <- ELEGIDO (útil + gratis; formato del #43, título en voz)
+  1. "Ge te a seis: así consigues un jet privado."                    <- ELEGIDO (útil + gratis; formato del #43, título en voz)
   2. "En Ge te a seis puedes robar un jet y la policía ni se entera." (suena a delito; peor para la portada)
   3. "El avión más caro de Ge te a seis no cuesta nada."          (no hay precio oficial del avión: no lo podemos decir)
 Bucle: la última frase acaba en "porque..." y vuelve al gancho; la escena final es la imagen del gancho.
@@ -32,7 +32,7 @@ SUBS, GOAL = 33, 50
 
 LINES = [
     # Fonética: "Ge te a seis" = GTA 6; "Rocstar". Cifras en letra para el TTS.
-    "Ge te a seis: el jet privado es GRATIS.",
+    "Ge te a seis: así consigues un jet privado.",
     "Es un Cellerica Shamal, y no se compra: te lo ganas con las misiones de Andy.",
     "Juega con Lucía en el capítulo tres y termina toda la cadena de Cellerica, en Belville.",
     "Ve a la pista al norte de Belville: cero estrellas de policía, y si lo estrellas, vuelve a aparecer.",
@@ -156,7 +156,7 @@ def no_stars(x, y, s):
 def hook_image(t, a, talk=True):
     o = clouds(t, 450)
     o += jet(540 + 12 * math.sin(t * 3), 1050 + 18 * math.sin(t * 4), 1.15, rot=-6, trail=True)
-    o += badge(540, 1480, 0.95 + 0.04 * math.sin(t * 5), "GRATIS", fill=GOLD, fs=110, rot=-4)
+    o += badge(540, 1480, 0.95 + 0.04 * math.sin(t * 5), "¡SIN POLICÍA!", fill=GOLD, fs=84, rot=-4)
     o += person(170, 1860, 0.34, face="shock", mouth=m(a) if talk else None, **PILOT)
     return o
 
@@ -168,8 +168,8 @@ def s0(t, a, W, D):  # gancho: jet en grande desde el fotograma 0
 def s1(t, a, W, D):  # Cellerica Shamal; no se compra; misiones de Andy
     tm = wa(W, ["misiones", "Andy"], D * 0.6)
     o = clouds(t, 500)
-    o += jet(540, 950, 0.95, rot=0)
-    o += badge(540, 560, ease(t / 0.35), "CELLERICA SHAMAL", fill=GOLD, fs=56, rot=-2)
+    o += jet(540, 1050, 0.95, rot=0)
+    o += badge(540, 720, ease(t / 0.35), "CELLERICA SHAMAL", fill=GOLD, fs=56, rot=-2)
     if t < tm:
         o += badge(540, 1380, ease(t / 0.35), "NO SE COMPRA", fill="#ffffff", ink="#d00000", fs=64, rot=3)
     else:
@@ -181,12 +181,12 @@ def s1(t, a, W, D):  # Cellerica Shamal; no se compra; misiones de Andy
 def s2(t, a, W, D):  # Lucía, capítulo 3, toda la cadena de Cellerica en Belville
     tc = wa(W, ["termina", "cadena"], D * 0.45)
     if t < tc:
-        o = chapter_card(540, 900, ease(t / 0.4), t)
+        o = chapter_card(540, 1000, ease(t / 0.4), t)
     else:
-        o = badge(540, 520, ease((t - tc) / 0.3), "TODA LA CADENA", fill=GOLD, fs=60)
-        o += checklist(540, 680, t - tc)
-    o += badge(540, 1500, ease(t / 0.35), "BELVILLE", fill=PINK, ink="#fff", fs=64, rot=-3)
-    o += person(170, 1860, 0.32, face="smile", mouth=m(a), skin="tan", hair="long", haircol="#2b1a10",
+        o = badge(540, 640, ease((t - tc) / 0.3), "TODA LA CADENA", fill=GOLD, fs=60)
+        o += checklist(540, 780, t - tc)
+    o += badge(540, 1460, ease(t / 0.35), "BELVILLE", fill=PINK, ink="#fff", fs=64, rot=-3)
+    o += person(170, 1860, 0.32, face="smile", mouth=m(a), skin="tan", hair="curly", haircol="#2b1a10",
                 shirt="#ffd60a", pants="#22223b")
     return o
 
@@ -194,9 +194,8 @@ def s2(t, a, W, D):  # Lucía, capítulo 3, toda la cadena de Cellerica en Belvi
 def s3(t, a, W, D):  # pista al norte; 0 estrellas; si lo estrellas, reaparece
     ts = wa(W, ["estrellas,", "estrellas"], D * 0.35)
     tr = wa(W, ["aparecer", "vuelve"], D * 0.75)
-    o = mansion(540, 700, 0.9)
+    o = mansion(540, 860, 0.8)
     o += runway(1300)
-    o += badge(540, 300, ease(t / 0.3), "PISTA AL NORTE", fill=GOLD, fs=60)
     if t < tr:
         k = ease(t / 0.5)
         o += jet(540, 1340, 0.8 * k + 0.05)
@@ -205,7 +204,7 @@ def s3(t, a, W, D):  # pista al norte; 0 estrellas; si lo estrellas, reaparece
         o += jet(540, 1340, 0.85, color="#f8f9fa")
         o += badge(540, 1720, k, "¡REAPARECE!", fill=LIME, fs=64, rot=-3)
     if t >= ts:
-        o += no_stars(540, 1000, ease((t - ts) / 0.3))
+        o += no_stars(540, 1130, ease((t - ts) / 0.3))
     return o
 
 
@@ -213,7 +212,7 @@ def s4(t, a, W, D):  # pregunta + cierre del garaje; bucle: termina en la imagen
     tc = wa(W, ["Comenta", "comenta"], D * 0.3)
     o = hook_image(t, a, talk=True)
     if t < tc:
-        o += badge(540, 300, ease(t / 0.3), "¿JET O COCHE?", fill=GOLD, fs=64, rot=3 * math.sin(t * 2))
+        o += badge(540, 1690, ease(t / 0.3), "¿JET O COCHE?", fill=GOLD, fs=64, rot=3 * math.sin(t * 2))
     elif t < D - 0.35:
         o += garage_bar(t, tc, y=1350)
     return o
@@ -221,17 +220,17 @@ def s4(t, a, W, D):  # pregunta + cierre del garaje; bucle: termina en la imagen
 
 SKY = '<rect width="1080" height="1920" fill="#48cae4"/>'
 SCENES = [
-    dict(bg=bg_beach_sunset(), fn=s0, big="GRATIS", h="El jet privado de GTA 6"),
+    dict(bg=bg_beach_sunset(), fn=s0, big="JET", h="El jet privado de GTA 6"),
     dict(bg=SKY, fn=s1, h="Cellerica Shamal", sub="no se compra"),
     dict(bg='<rect width="1080" height="1920" fill="#14213d"/>', fn=s2, h="Lucía · capítulo 3", sub="misiones de Cellerica"),
     dict(bg=SKY, fn=s3, h="Pista al norte de Belville", sub="0 estrellas"),
-    dict(bg=bg_beach_sunset(), fn=s4, big="GRATIS", h="El jet privado de GTA 6"),
+    dict(bg=bg_beach_sunset(), fn=s4, big="JET", h="El jet privado de GTA 6"),
 ]
 
 META = dict(
-    title="GTA 6: el jet privado es GRATIS",
-    thumb="#47 JET GRATIS",
-    description="En GTA 6 puedes tener un jet privado gratis: el Cellerica Shamal. Juega con Lucía el capítulo 3 y "
+    title="GTA 6: así consigues un jet privado",
+    thumb="#47 TU JET",
+    description="En GTA 6 puedes tener un jet privado sin comprarlo: el Cellerica Shamal. Juega con Lucía el capítulo 3 y "
                 "completa toda la cadena de misiones de Cellerica de Andy, en Belville. Después, el jet te espera en "
                 "la pista privada al norte de Belville: los guardias no llaman a la policía, así que no da estrellas, y "
                 "si lo estrellas vuelve a aparecer. Ojo: los aviones no se pueden registrar, y la cadena pide pagar "
