@@ -12,6 +12,7 @@ sale en un buzón!".
 | 27/12/2026 | 27 | Ep. 1 (0034-edificio-ep1) y 0033 |
 | 28/12/2026 | 27 | Barra 27/50 en 0035 y 0036 |
 | 29/12/2026 | 27 | Barra 27/50 en 0037 y 0038 |
+| 30/12/2026 | 27 | Barra 27/50 en 0039 y 0040 |
 
 ## Metas (plantas)
 | Subs | Se abre | Estado |
@@ -57,7 +58,10 @@ Los siguientes se rellenan en el Ep. 2 con los comentarios del Ep. 1 (el dueño 
 | Piso 7 | Le llegó una carta… que escribió él con 8 años (Hugo, piso 7, 38 años; su maestra doña Pilar guardó 30 años las cartas al «yo del futuro» de 3.º B de 1996 del Colegio San Blas y, con 89, las envía una a una: «Eras el último»; Hugo llama a su madre) | 0037-carta-de-nino | 29/12/2026 |
 | Piso 8 | El ascensor para cada noche en su piso… sin nadie (opción B del Ep. 1; Lucía, piso 8, enfermera de noche; parada fija a las 22:00 programada en 1986 por su abuelo Ramón, que instaló el ascensor, para que su abuela, enfermera, nunca esperara al salir a su turno; Lucía no deja que la quiten) | 0038-ascensor-piso-8 | 29/12/2026 |
 
-Siguiente: piso 9 (anunciado en el pinned de 0038).
+| Piso 9 | Llamó a su casa vacía… y contestó su propia voz (Marta, piso 9, recién comprado; el contestador de 1994 es de su madre, también Marta, con su misma voz, que vivió allí hasta que nació ella; último mensaje de 1996 de la abuela: «llámame cuando llegues del hospital con la niña») | 0039-contestador-su-voz | 30/12/2026 |
+| Piso 10 | Vive solo… y cada noche cantan dentro de su casa (Diego, piso 10, panadero de noche; Marta, la del 9, le oye cantar una nana a las 3:00; es un vigilabebés de los 90 olvidado en su armario que capta al padre primerizo del piso 11; Diego le deja una nota en el buzón) | 0040-nana-de-las-tres | 30/12/2026 |
+
+Siguiente: piso 11 (anunciado en el pinned de 0040; ya hay vecino: el padre primerizo con bebé). Desde el 30/12, vuelta al misterio inquietante (las tiernas rendían 86-277 visitas).
 
 Nota: la del piso 1 es un avance (la planta 1 se "abre" a los 100). Desde el Ep. 1, cada piso nuevo se vota entre
 dos títulos.
