@@ -51,3 +51,4 @@
 - 25/12: ya puedo leer los comentarios yo mismo con studio/engine/comentarios.py (no hace falta captura del dueño).
 - 28/12: auditoría yt-audit + yt-viral (CRECIMIENTO §13): GTA pasa a vídeos "útiles". Estadio ep3: gana SANTIAGO (3-2-1-0); nueva votación de color de camiseta. Museo: comentarios nuevos @Racin131 (oso polar piel negra → Short "Dato de @Racin131") y @ManuelSánchez-f1d2b ("el globo tiene helio"), añadidos en pantalla a 0035-0036.
 - 29/12: entregados 0047-0048 fútbol, 0045-0046 GTA (moto Alvino: GamesRadar+GameSpot; Scarface: VGC+GIGA), 0037-0038 curiosidades (primer «Dato de @usuario»: @Racin131), 0037-0038 historias (votación ep.1 cerrada). Entrega ahora con texto completo en bloques (orden del dueño 28/12).
+- 30/12: estadio ep4 (gana rojo, vota escudo). Historias vuelven a misterio inquietante (CRECIMIENTO §14). GTA jet: título sin «GRATIS» por cuota de la cadena.
