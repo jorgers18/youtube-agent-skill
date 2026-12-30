@@ -24,3 +24,6 @@ título/portada, temas del momento, `META["pinned"]` y `META["related"]`).
    Dibujos nuevos dentro del `video.py`; ambiente de misterio sin violencia explícita.
 3. `python3 studio/engine/make.py preview <carpeta>` y revisa `out/preview.png`. La producción (`all`) la lanza el estudio.
 4. Actualiza la ficha de la serie (qué se ha revelado) e `ideas.md`. No toques `voice` de `channel.json`.
+
+## Calidad de imagen (desde el 31/12/2026)
+Aplica `studio/CRECIMIENTO.md` §15: protagonista grande (40-60 % del ancho), degradados y sombras en cada forma importante, tres planos de profundidad, 2-3 detalles por objeto, movimiento continuo, y `META["thumb"]` de 2-4 palabras con gancho (sale como portada en el fotograma 0, no repitas el titular de la escena 1). Usa nombres únicos en el scratchpad.

@@ -22,7 +22,11 @@ CSS = """body{margin:0;width:1080px;height:1920px;overflow:hidden;font-family:'D
 .big{font-weight:900;font-size:210px;color:var(--accent,#ffd60a);line-height:1;margin-top:30px;-webkit-text-stroke:6px #111;paint-order:stroke fill;text-shadow:0 10px 0 rgba(0,0,0,.35)}
 .h{font-weight:900;font-size:84px;color:#fff;line-height:1.12;margin-top:28px;-webkit-text-stroke:10px #111;paint-order:stroke fill}
 .sub{display:inline-block;font-weight:800;font-size:52px;color:#111;background:#fff;padding:10px 26px;border-radius:16px;margin-top:28px;line-height:1.2}
-#bgs{transform-origin:50% 50%} #txt{transform-origin:50% 0}"""
+#bgs{transform-origin:50% 50%} #txt{transform-origin:50% 0}
+#bgs[data-d]{filter:saturate(1.12) contrast(1.05) blur(1.2px) brightness(.93)}
+#fg[data-d]{filter:drop-shadow(0 14px 10px rgba(0,0,0,.38)) saturate(1.1)}
+.vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 75% 62% at 50% 46%,rgba(0,0,0,0) 55%,rgba(0,0,0,.42) 100%)}
+.glow{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,.10) 0%,rgba(255,255,255,0) 22%,rgba(0,0,0,0) 70%,rgba(0,0,0,.25) 100%)}"""
 
 
 def ease(x):
@@ -66,12 +70,14 @@ def envelope(path):
     return [min(1.0, (x / m) * 1.4) for x in e]
 
 
-def scene_html(bg, tag, big, h, sub, chip="#ffd60a", accent="#ffd60a"):
+def scene_html(bg, tag, big, h, sub, chip="#ffd60a", accent="#ffd60a", depth=True):
     t = (f'<div class="chip">{tag}</div>' + (f'<div class="big" style="font-size:{min(210, int(1500 / max(1, len(str(big)))))}px">{big}</div>' if big else '')
          + (f'<div class="h">{h}</div>' if h else '') + (f'<div class="sub">{sub}</div>' if sub else ''))
+    d = 'data-d="1" ' if depth else ''
+    ov = '<div class="glow"></div><div class="vig"></div>' if depth else ''
     svg = 'class="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"'
     return (f'<html><head><style>:root{{--chip:{chip};--accent:{accent}}}{CSS}</style></head><body>'
-            f'<svg id="bgs" {svg}>{bg}</svg><svg id="fg" {svg}></svg><div class="t" id="txt">{t}</div></body></html>')
+            f'<svg id="bgs" {d}{svg}>{bg}</svg><svg id="fg" {d}{svg}></svg>{ov}<div class="t" id="txt">{t}</div></body></html>')
 
 
 def load_video(video_dir):

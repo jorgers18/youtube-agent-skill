@@ -108,3 +108,13 @@ Datos propios: casi todos los Shorts de los 4 canales se paran en ~1.000-1.300 v
 
 ## 14. Ajuste historias (30/12/2026)
 Las historias emotivas o tiernas (carta de niño 86, ascensor 133, llave 135, caja de música 277) rinden mucho peor que las de misterio inquietante con algo imposible y personal (ventana del 9º 1,1k, propio número 961, plano con 4 cuartos 725, abuela sin móvil 651). Desde el 30/12, las historias vuelven a ese tono: gancho imposible y concreto (tu número, tu ventana, tu foto, tu voz), tensión, y un giro final sorprendente y lógico. Sin terror gráfico.
+
+## 15. Calidad de imagen v3 (31/12/2026, orden del dueño "haz eso")
+El motor ya pone a todos los vídeos: fondo con profundidad (algo desenfocado y con más contraste), sombra bajo los dibujos, viñeta y luz arriba, música, efectos, transiciones y PORTADA en el fotograma 0 (el texto `thumb` del META en grande; se salta si repite el titular de la escena 1).
+Los productores, además, al dibujar:
+- **Personajes y objetos grandes** (que el protagonista ocupe 40-60 % del ancho, nunca diminuto ni cortado por abajo).
+- **Sombreado:** cada forma importante con un degradado (`linearGradient`/`radialGradient`) o una segunda capa más oscura abajo, y un brillo arriba; sombra elíptica en el suelo.
+- **Tres planos:** fondo (lejos), medio y primer plano, con algún elemento delante que dé profundidad.
+- **Detalle:** 2-3 detalles por objeto (tornillos, costuras, reflejos, texturas), en vez de formas planas.
+- **Movimiento continuo:** nada quieto; un leve balanceo, parpadeo, partículas o luz en cada escena.
+- `META["thumb"]`: 2-4 palabras con gancho (es la portada del fotograma 0), distinto del titular de la escena 1.

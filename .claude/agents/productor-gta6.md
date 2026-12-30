@@ -30,3 +30,6 @@ animación `studio/channels/deportes/videos/0001-sukur/video.py`.
 ## Límites
 - Nada de enlaces de descarga, piratería, "GTA 6 gratis", trucos que pidan datos de cuenta.
 - No uses "GTA"/"Rockstar" en el nombre o avatar del canal. Nunca publiques ni pidas credenciales.
+
+## Calidad de imagen (desde el 31/12/2026)
+Aplica `studio/CRECIMIENTO.md` §15: protagonista grande (40-60 % del ancho), degradados y sombras en cada forma importante, tres planos de profundidad, 2-3 detalles por objeto, movimiento continuo, y `META["thumb"]` de 2-4 palabras con gancho (sale como portada en el fotograma 0, no repitas el titular de la escena 1). Usa nombres únicos en el scratchpad.

@@ -60,11 +60,36 @@ def prepare_audio(vd):
     return out
 
 
+def cover_svg(thumb, accent, op):
+    """Portada (calidad v2): the thumb text, huge and centred, on a dark band; shown on the first frames."""
+    txt = re.sub(r"^#\d+\s*", "", str(thumb or "")).strip().upper()
+    if not txt or op <= 0:
+        return ""
+    words = txt.split(); lines, cur = [], ""
+    for w in words:
+        if cur and len(cur) + 1 + len(w) > 11:
+            lines.append(cur); cur = w
+        else:
+            cur = (cur + " " + w).strip()
+    lines.append(cur); lines = lines[:3]
+    fs = min(160, int(960 / (0.7 * max(6, max(len(l) for l in lines)))))
+    h = len(lines) * fs * 1.05 + 80; y0 = 1010 - h / 2
+    esc = lambda x: x.replace("&", "&amp;").replace("<", "&lt;")
+    t = "".join(f'<text x="540" y="{y0 + 50 + (k + 0.85) * fs * 1.05:.0f}" font-family="DejaVu Sans" font-weight="900" '
+                f'font-size="{fs}" text-anchor="middle" fill="{accent if k == len(lines) - 1 else "#ffffff"}" stroke="#111" '
+                f'stroke-width="16" stroke-linejoin="round" paint-order="stroke">{esc(l)}</text>' for k, l in enumerate(lines))
+    return (f'<g opacity="{max(0, min(1, op)):.3f}"><rect x="0" y="{y0:.0f}" width="1080" height="{h:.0f}" fill="#000" '
+            f'opacity="0.93"/>{t}</g>')
+
+
 def cmd_render(vd):
     b, o = paths(vd); v = core.load_video(vd); ch = core.load_channel(vd)
     style = ch.get("style", {}); audio = prepare_audio(vd)
     n_sc = len(v.SCENES); gaps = [style.get("gap", 0.35)] * (n_sc - 1) + [style.get("end_hold", 1.0)]
     parts = []; cuts = []; t0 = 0.0
+    _n = lambda x: re.sub(r"[^a-z0-9ñáéíóúü]", "", str(x or "").lower())
+    _th = _n(re.sub(r"^#\d+\s*", "", str(getattr(v, "META", {}).get("thumb", ""))))
+    use_cover = style.get("cover", True) and bool(_th) and _th not in (_n(v.SCENES[0].get("big")) + _n(v.SCENES[0].get("h")))
     for i, sc in enumerate(v.SCENES):
         pcm, words, D = audio[i]; e = core.envelope(pcm)
         T = D + gaps[i]; n = int(round(T * core.FPS)); fr = []
@@ -77,13 +102,17 @@ def cmd_render(vd):
                 z = 1 + 0.07 * (1 - core.ease(t / 0.22))
                 svg = (f'<g transform="translate(540 960) scale({z:.4f}) translate(-540 -960)">{svg}</g>'
                        + (f'<rect width="1080" height="1920" fill="#fff" opacity="{0.55 * (1 - t / 0.07):.3f}"/>' if t < 0.07 else ""))
+            if i == 0 and use_cover and t < 0.5:  # portada: frame 0 = cover with the thumb text
+                svg += cover_svg(getattr(v, "META", {}).get("thumb", ""), style.get("accent", "#ffd60a"),
+                                 1.0 if t < 0.35 else 1 - (t - 0.35) / 0.15)
             if cap:
                 svg += captions.svg(cap, t, style.get("captions_y", 1430), style.get("accent", "#ffd60a"))
-            fr.append({"svg": svg, "ts": 0.6 + 0.4 * core.ease(t / 0.25),
-                       "to": min(1, t / 0.12), "bz": 1 + 0.05 * t / T})
+            first = i == 0 and use_cover
+            fr.append({"svg": svg, "ts": 1.0 if first else 0.6 + 0.4 * core.ease(t / 0.25),
+                       "to": 1.0 if first else min(1, t / 0.12), "bz": 1 + 0.05 * t / T})
         html = os.path.abspath(os.path.join(b, f"s{i}.html"))
         open(html, "w").write(core.scene_html(sc["bg"], v.TAG, sc.get("big"), sc.get("h"), sc.get("sub"),
-                                              style.get("chip", "#ffd60a"), style.get("accent", "#ffd60a")))
+                                              style.get("chip", "#ffd60a"), style.get("accent", "#ffd60a"), style.get("depth", True)))
         fj = os.path.join(b, f"fr{i}.json"); json.dump(fr, open(fj, "w"))
         d = os.path.join(b, "frames", f"s{i}"); shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
         sh("node", os.path.join(ENGINE, "frames.js"), html, fj, d)
