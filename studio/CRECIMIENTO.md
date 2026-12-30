@@ -118,3 +118,8 @@ Los productores, además, al dibujar:
 - **Detalle:** 2-3 detalles por objeto (tornillos, costuras, reflejos, texturas), en vez de formas planas.
 - **Movimiento continuo:** nada quieto; un leve balanceo, parpadeo, partículas o luz en cada escena.
 - `META["thumb"]`: 2-4 palabras con gancho (es la portada del fotograma 0), distinto del titular de la escena 1.
+
+## 16. Calidad v4: fondos y personajes (31/12/2026, orden del dueño)
+- **Personajes** (`art.player`, `art.person`, `art.animal`, `art.car`): acabado cartoon automático con `art.toon()`: contorno oscuro, sombra en el lado inferior derecho y brillo arriba a la izquierda. Además, cara con blanco de ojos, cejas y brillo, cabeza con degradado y camiseta con sombreado. Los productores pueden envolver cualquier dibujo propio con `art.toon(svg)` para el mismo acabado.
+- **Fondos:** el estadio es nuevo (techo, tres gradas con filas y público, focos con haz de luz, neblina, vallas de publicidad y césped en perspectiva). La ciudad neón lleva reflejos en el asfalto y brillo del sol, y la playa nubes, olas y arena mojada. Todos los fondos llevan un grano fino de textura.
+- **Regla:** en los dibujos propios de cada vídeo, usa `art.toon()` en el protagonista y los objetos principales.

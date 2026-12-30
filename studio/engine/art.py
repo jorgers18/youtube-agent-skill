@@ -1,11 +1,28 @@
 # Cartoon scene builder: returns SVG strings 1080x1920
 import random
 W,H=1080,1920
+
+_TID=[0]
+def toon(inner, outline="#1a1420", ow=4):
+    """Calidad v4 (31/12/2026): cartoon finish for characters/objects: dark outline + shading on the lower-right
+    edges + light rim on the upper-left. Works on any SVG group."""
+    _TID[0]+=1; i=_TID[0]
+    f=(f'<filter id="tn{i}" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">'
+       f'<feMorphology in="SourceAlpha" operator="dilate" radius="{ow}" result="d"/>'
+       f'<feFlood flood-color="{outline}"/><feComposite in2="d" operator="in" result="ol"/>'
+       f'<feOffset in="SourceAlpha" dx="-12" dy="-16" result="o1"/><feGaussianBlur in="o1" stdDeviation="7" result="b1"/>'
+       f'<feComposite in="SourceAlpha" in2="b1" operator="out" result="m1"/>'
+       f'<feFlood flood-color="#000" flood-opacity=".30"/><feComposite in2="m1" operator="in" result="sh"/>'
+       f'<feOffset in="SourceAlpha" dx="9" dy="12" result="o2"/><feGaussianBlur in="o2" stdDeviation="5" result="b2"/>'
+       f'<feComposite in="SourceAlpha" in2="b2" operator="out" result="m2"/>'
+       f'<feFlood flood-color="#fff" flood-opacity=".28"/><feComposite in2="m2" operator="in" result="hl"/>'
+       f'<feMerge><feMergeNode in="ol"/><feMergeNode in="SourceGraphic"/><feMergeNode in="sh"/><feMergeNode in="hl"/></feMerge></filter>')
+    return f'<g><defs>{f}</defs><g filter="url(#tn{i})">{inner}</g></g>'
 SKIN={"light":"#F2C9A0","tan":"#D9A066","brown":"#8D5524","dark":"#5C3A1E"}
 def player(x,y,s=1.0,skin="light",hair="short",haircol="#2b1d14",shirt="#d62828",shirt2=None,stripes=False,shorts="#ffffff",num="9",numcol="#ffffff",pose="stand",face="smile",flip=False,ball=False,mouth=None,hands=None,tilt=0,legs=None,boots="#111"):
     sk=SKIN[skin]; t=f'translate({x},{y}) rotate({tilt}) scale({-s if flip else s},{s})'
     o=[f'<g transform="{t}">']
-    o.append('<ellipse cx="0" cy="430" rx="150" ry="26" fill="rgba(0,0,0,.28)"/>')
+    shadow=f'<g transform="{t}"><ellipse cx="0" cy="430" rx="150" ry="26" fill="rgba(0,0,0,.28)"/></g>'
     # legs + boots
     lc=legs or sk
     o.append(f'<rect x="-62" y="250" width="50" height="150" rx="22" fill="{lc}"/><rect x="12" y="250" width="50" height="150" rx="22" fill="{lc}"/>')
@@ -25,11 +42,13 @@ def player(x,y,s=1.0,skin="light",hair="short",haircol="#2b1d14",shirt="#d62828"
         o.append(f'<g clip-path="url(#c{num}{x})">'+"".join(f'<rect x="{-100+i*50+12}" y="40" width="25" height="190" fill="{shirt2}"/>' for i in range(4))+'</g>')
     elif shirt2:
         o.append(f'<rect x="-100" y="40" width="200" height="22" rx="10" fill="{shirt2}"/>')
-    o.append(sleeves)
+    o.append(f'<rect x="-100" y="40" width="200" height="190" rx="40" fill="url(#tg)"/>'); o.append(sleeves)
     o.append(f'<text x="0" y="175" font-family="DejaVu Sans" font-weight="bold" font-size="96" text-anchor="middle" fill="{numcol}" stroke="rgba(0,0,0,.25)" stroke-width="3" {"transform=scale(-1,1)" if flip else ""} >{num if not flip else ""}</text>' if not flip else f'<text x="0" y="175" font-family="DejaVu Sans" font-weight="bold" font-size="96" text-anchor="middle" fill="{numcol}" transform="scale(-1,1)">{num}</text>')
     # neck + head
     o.append(f'<rect x="-26" y="10" width="52" height="45" fill="{sk}"/>')
-    o.append(f'<circle cx="0" cy="-90" r="118" fill="{sk}"/>')
+    o.append(f'<circle cx="0" cy="-90" r="118" fill="{sk}"/><circle cx="0" cy="-90" r="118" fill="url(#hg)"/>')
+    o.insert(1,'<defs><radialGradient id="hg" cx=".38" cy=".3" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></radialGradient>'
+             '<linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>')
     o.append(f'<circle cx="-118" cy="-80" r="22" fill="{sk}"/><circle cx="118" cy="-80" r="22" fill="{sk}"/>')
     if hair=="short": o.append(f'<path d="M-118 -100 Q-120 -215 0 -212 Q120 -215 118 -100 Q100 -160 0 -165 Q-100 -160 -118 -100z" fill="{haircol}"/>')
     elif hair=="curly": o.append("".join(f'<circle cx="{cx}" cy="{cy}" r="34" fill="{haircol}"/>' for cx,cy in [(-95,-150),(-55,-190),(0,-205),(55,-190),(95,-150),(-112,-105),(112,-105)]))
@@ -48,7 +67,10 @@ def player(x,y,s=1.0,skin="light",hair="short",haircol="#2b1d14",shirt="#d62828"
         o.append('<path d="M-60 -95 q18 -22 36 0 M24 -95 q18 -22 36 0" stroke="#222" stroke-width="9" fill="none" stroke-linecap="round"/>')
         o.append('<path d="M-55 -45 Q0 25 55 -45 Z" fill="#5a1a1a"/><path d="M-40 -40 Q0 -30 40 -40 L38 -32 Q0 -22 -38 -32z" fill="#fff"/>')
     if face not in ("sad","shock","joy"):
-        o.append('<ellipse cx="-42" cy="-95" rx="13" ry="17" fill="#222"/><ellipse cx="42" cy="-95" rx="13" ry="17" fill="#222"/><circle cx="-38" cy="-101" r="5" fill="#fff"/><circle cx="46" cy="-101" r="5" fill="#fff"/>')
+        o.append('<ellipse cx="-42" cy="-95" rx="22" ry="25" fill="#fff"/><ellipse cx="42" cy="-95" rx="22" ry="25" fill="#fff"/>'
+                 '<ellipse cx="-39" cy="-92" rx="13" ry="16" fill="#2b1d14"/><ellipse cx="45" cy="-92" rx="13" ry="16" fill="#2b1d14"/>'
+                 '<circle cx="-35" cy="-98" r="5" fill="#fff"/><circle cx="49" cy="-98" r="5" fill="#fff"/>'
+                 f'<path d="M-66 -132 q24 -12 46 -2 M20 -134 q24 -10 46 2" stroke="{haircol}" stroke-width="9" fill="none" stroke-linecap="round"/>')
         if mouth is None: o.append('<path d="M-40 -40 Q0 -5 40 -40" stroke="#222" stroke-width="9" fill="none" stroke-linecap="round"/>')
     if mouth is not None and face in ("smile","joy"):
         if face=="joy": o.pop(); o.pop()
@@ -57,7 +79,7 @@ def player(x,y,s=1.0,skin="light",hair="short",haircol="#2b1d14",shirt="#d62828"
         if mouth>0.25: o.append(f'<ellipse cx="0" cy="{-30+hgt*0.15+hgt*0.28:.1f}" rx="{16+4*mouth:.1f}" ry="{hgt*0.16:.1f}" fill="#e05a6a"/>')
     o.append('<ellipse cx="-72" cy="-55" rx="18" ry="10" fill="rgba(255,90,90,.35)"/><ellipse cx="72" cy="-55" rx="18" ry="10" fill="rgba(255,90,90,.35)"/>')
     if ball: o.append(ball_svg(150,370,55))
-    o.append('</g>'); return "".join(o)
+    o.append('</g>'); return shadow+toon("".join(o))
 _BID=[0]
 def ball_svg(cx,cy,r,old=False,rot=0):
     import math
@@ -86,21 +108,52 @@ def ball_svg(cx,cy,r,old=False,rot=0):
     o.append(f'<ellipse cx="{cx-r*0.35}" cy="{cy-r*0.45}" rx="{r*0.28}" ry="{r*0.16}" fill="#fff" opacity=".7" transform="rotate(-30 {cx-r*0.35} {cy-r*0.45})"/>')
     return "<g>"+"".join(o)+"</g>"
 def bg_stadium(night=True,seed=1):
+    """Calidad v4: stadium with depth: sky glow, roof, three tiers of fans with rows, floodlight beams, haze,
+    perspective grass with mowing stripes, touchline and ad boards."""
     random.seed(seed)
-    top,mid="#0b1a3a","#1d3b6e"
-    o=[f'<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{top}"/><stop offset="1" stop-color="{mid}"/></linearGradient><radialGradient id="glow"><stop offset="0" stop-color="#fffbe0" stop-opacity=".9"/><stop offset="1" stop-color="#fffbe0" stop-opacity="0"/></radialGradient></defs>',
+    top,mid=("#081430","#1f3f78") if night else ("#5aa9e6","#bfe3ff")
+    o=[f'<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{top}"/><stop offset="1" stop-color="{mid}"/></linearGradient>'
+       '<radialGradient id="glow"><stop offset="0" stop-color="#fffbe0" stop-opacity=".95"/><stop offset=".35" stop-color="#fff6c8" stop-opacity=".35"/><stop offset="1" stop-color="#fffbe0" stop-opacity="0"/></radialGradient>'
+       '<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffbe0" stop-opacity=".28"/><stop offset="1" stop-color="#fffbe0" stop-opacity="0"/></linearGradient>'
+       '<linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b7d35"/><stop offset=".5" stop-color="#36a043"/><stop offset="1" stop-color="#2a8a37"/></linearGradient>'
+       '<linearGradient id="tier" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2440"/><stop offset="1" stop-color="#2c3a60"/></linearGradient>'
+       '<linearGradient id="haze" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe3ff" stop-opacity="0"/><stop offset="1" stop-color="#cfe3ff" stop-opacity=".22"/></linearGradient></defs>',
        '<rect width="1080" height="1920" fill="url(#sky)"/>']
-    for x in (140,940):
-        o.append(f'<rect x="{x-6}" y="300" width="12" height="600" fill="#2a3550"/><rect x="{x-80}" y="250" width="160" height="70" rx="8" fill="#e8ecf5"/><circle cx="{x}" cy="285" r="260" fill="url(#glow)"/>')
-    o.append('<path d="M0 700 Q540 560 1080 700 V1150 H0z" fill="#26324d"/>')
-    cols=["#e63946","#f1faee","#ffd166","#06d6a0","#118ab2","#ef476f"]
-    for i in range(420):
-        x=random.randint(0,1080); y=random.randint(700,1130)
-        if y < 700-(140*(1-((x-540)/540)**2))+60: continue
-        o.append(f'<circle cx="{x}" cy="{y}" r="9" fill="{random.choice(cols)}" opacity=".75"/>')
-    o.append('<rect x="0" y="1140" width="1080" height="780" fill="#2f8a3a"/>')
-    for i in range(0,780,110): o.append(f'<rect x="0" y="{1140+i}" width="1080" height="55" fill="#34983f"/>')
-    o.append('<line x1="0" y1="1140" x2="1080" y2="1140" stroke="#fff" stroke-width="8"/>')
+    if night:
+        for _ in range(40): o.append(f'<circle cx="{random.randint(0,1080)}" cy="{random.randint(20,420)}" r="{random.choice((1.5,2,2.5))}" fill="#fff" opacity="{random.uniform(.3,.8):.2f}"/>')
+    # roof
+    o.append('<path d="M-20 560 Q540 430 1100 560 L1100 610 Q540 485 -20 610Z" fill="#c9d3e6"/><path d="M-20 610 Q540 485 1100 610 L1100 640 Q540 515 -20 640Z" fill="#6b7896"/>')
+    for x in range(0,1081,90): o.append(f'<line x1="{x}" y1="{560-130*(1-((x-540)/540)**2)+40:.0f}" x2="{x}" y2="{640-125*(1-((x-540)/540)**2)+30:.0f}" stroke="#8a96b3" stroke-width="5"/>')
+    # floodlights + beams
+    for x in (130,950):
+        o.append(f'<polygon points="{x-70},300 {x+70},300 {x+360 if x<540 else x+120},1150 {x-120 if x<540 else x-360},1150" fill="url(#beam)"/>')
+        o.append(f'<rect x="{x-7}" y="320" width="14" height="380" fill="#3a4666"/><rect x="{x-90}" y="248" width="180" height="78" rx="10" fill="#2a3550"/>')
+        for k in range(3):
+            for j in range(2): o.append(f'<circle cx="{x-60+k*60}" cy="{270+j*34}" r="14" fill="#fffde8"/>')
+        o.append(f'<circle cx="{x}" cy="287" r="300" fill="url(#glow)"/>')
+    # three tiers of crowd (far = small/faded, near = bigger)
+    cols=["#e63946","#f1faee","#ffd166","#06d6a0","#118ab2","#ef476f","#ffffff","#ffb703"]
+    tiers=[(650,800,6,.55),(800,960,8,.72),(960,1120,10,.9)]
+    for k,(y0,y1,r,op) in enumerate(tiers):
+        o.append(f'<path d="M0 {y0+20} Q540 {y0-110} 1080 {y0+20} V{y1} H0z" fill="url(#tier)" opacity="{.85+.05*k:.2f}"/>')
+        for yy in range(y0, y1, int(r*2.6)):
+            o.append(f'<path d="M0 {yy+22} Q540 {yy-100} 1080 {yy+22}" stroke="#0f1830" stroke-width="2" fill="none" opacity=".35"/>')
+        for _ in range(int(260+90*k)):
+            x=random.randint(0,1080); y=random.randint(y0,y1-6)
+            if y < y0+20-130*(1-((x-540)/540)**2)+8: continue
+            c=random.choice(cols)
+            o.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}" opacity="{op}"/><circle cx="{x}" cy="{y-r*1.6:.0f}" r="{r*.7:.1f}" fill="#f2c9a0" opacity="{op*.8:.2f}"/>')
+    o.append('<rect x="0" y="640" width="1080" height="500" fill="url(#haze)"/>')
+    # ad boards
+    o.append('<rect x="0" y="1112" width="1080" height="34" fill="#11182c"/>')
+    for i,x in enumerate(range(0,1080,180)): o.append(f'<rect x="{x+6}" y="1116" width="168" height="26" rx="4" fill="{["#ffd60a","#4cc9f0","#f72585"][i%3]}" opacity=".85"/>')
+    # grass with perspective stripes
+    o.append('<rect x="0" y="1146" width="1080" height="774" fill="url(#grass)"/>')
+    ys=[1146]; h=26
+    while ys[-1]<1920: ys.append(ys[-1]+h); h*=1.22
+    for k in range(0,len(ys)-1,2): o.append(f'<rect x="0" y="{ys[k]:.0f}" width="1080" height="{ys[k+1]-ys[k]:.0f}" fill="#ffffff" opacity=".055"/>')
+    o.append('<line x1="0" y1="1150" x2="1080" y2="1150" stroke="#fff" stroke-width="7" opacity=".9"/>')
+    o.append('<path d="M140 1920 L420 1150 M940 1920 L660 1150" stroke="#fff" stroke-width="6" opacity=".35"/>')
     return "".join(o)
 def bg_pitch():
     o=['<rect width="1080" height="1920" fill="#2f8a3a"/>']
@@ -163,7 +216,7 @@ def animal(x,y,s=1.0,kind="oso",face="smile",mouth=None,hands=None,tilt=0,flip=F
     """Chibi animal with animatable mouth/arms. kind: oso, gato, conejo, perro, rana."""
     a=ANIMALS[kind]; b,bl=a["body"],a["belly"]
     t=f'translate({x},{y}) rotate({tilt}) scale({-s if flip else s},{s})'
-    o=[f'<g transform="{t}">','<ellipse cx="0" cy="330" rx="150" ry="26" fill="rgba(0,0,0,.22)"/>']
+    o=[f'<g transform="{t}">']; shadow=f'<g transform="{t}"><ellipse cx="0" cy="330" rx="150" ry="26" fill="rgba(0,0,0,.22)"/></g>'
     o.append(f'<ellipse cx="-60" cy="300" rx="55" ry="40" fill="{b}"/><ellipse cx="60" cy="300" rx="55" ry="40" fill="{b}"/>')
     o.append(f'<ellipse cx="0" cy="160" rx="130" ry="150" fill="{b}"/><ellipse cx="0" cy="185" rx="85" ry="105" fill="{bl}"/>')
     hands=hands or {"celebrate":((-175,-60),(175,-60)),"sad":((-110,230),(110,230))}.get(pose,((-150,200),(150,200)))
@@ -191,13 +244,13 @@ def animal(x,y,s=1.0,kind="oso",face="smile",mouth=None,hands=None,tilt=0,flip=F
     elif face=="shock": o.append('<ellipse cx="0" cy="-15" rx="18" ry="24" fill="#7a2a2a"/>')
     else: o.append('<path d="M-32 -30 Q0 0 32 -30" stroke="#222" stroke-width="8" fill="none" stroke-linecap="round"/>')
     o.append('<ellipse cx="-95" cy="-55" rx="22" ry="12" fill="rgba(255,100,120,.4)"/><ellipse cx="95" cy="-55" rx="22" ry="12" fill="rgba(255,100,120,.4)"/>')
-    o.append('</g>'); return "".join(o)
+    o.append('</g>'); return shadow+toon("".join(o))
 
 # ---------------------------------------------------------------- vehicles (GTA channel)
 def car(x,y,s=1.0,color="#e63946",kind="sport",flip=False,wheel_rot=0,lights=False):
     """Side-view cartoon car. kind: sport, suv, police (generic, no real brand)."""
     t=f'translate({x},{y}) scale({-s if flip else s},{s})'
-    o=[f'<g transform="{t}">','<ellipse cx="0" cy="95" rx="270" ry="20" fill="rgba(0,0,0,.3)"/>']
+    o=[f'<g transform="{t}">']; shadow=f'<g transform="{t}"><ellipse cx="0" cy="95" rx="270" ry="20" fill="rgba(0,0,0,.3)"/></g>'
     if kind=="suv":
         o.append(f'<rect x="-250" y="-120" width="500" height="170" rx="40" fill="{color}"/><rect x="-190" y="-200" width="330" height="100" rx="30" fill="{color}"/>')
         o.append('<rect x="-170" y="-185" width="135" height="70" rx="12" fill="#a8dadc"/><rect x="-20" y="-185" width="140" height="70" rx="12" fill="#a8dadc"/>')
@@ -211,7 +264,8 @@ def car(x,y,s=1.0,color="#e63946",kind="sport",flip=False,wheel_rot=0,lights=Fal
     for wx in (-160,165):
         o.append(f'<g transform="rotate({wheel_rot} {wx} 50)"><circle cx="{wx}" cy="50" r="58" fill="#1b1b1b"/><circle cx="{wx}" cy="50" r="30" fill="#bfc5cc"/>'
                  f'<rect x="{wx-4}" y="22" width="8" height="56" fill="#6c757d"/><rect x="{wx-28}" y="46" width="56" height="8" fill="#6c757d"/></g>')
-    o.append('</g>'); return "".join(o)
+    o.append(f'<path d="M-200 -40 Q0 -60 230 -40" stroke="#fff" stroke-width="10" opacity=".35" fill="none" stroke-linecap="round"/>')
+    o.append('</g>'); return shadow+toon("".join(o))
 
 # ---------------------------------------------------------------- extra backgrounds
 def bg_meadow(seed=1):
@@ -255,6 +309,13 @@ def bg_neon_city(seed=1):
         for a in (-60,-25,10,45,80): o.append(f'<path d="M{px-10} 1240 q{a*1.6} -40 {a*3} 60" stroke="#1b4332" stroke-width="30" fill="none" stroke-linecap="round"/>')
     o.append('<rect x="0" y="1300" width="1080" height="620" fill="#1b1b2f"/><rect x="0" y="1300" width="1080" height="12" fill="#ff4fd8"/>')
     for i in range(0,1080,180): o.append(f'<rect x="{i+40}" y="1590" width="100" height="16" fill="#ffe066"/>')
+    # calidad v4: wet-road reflections, sun glow, haze between planes
+    o.append('<defs><radialGradient id="ncg"><stop offset="0" stop-color="#ffb347" stop-opacity=".55"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>'
+             '<linearGradient id="ncr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff4fd8" stop-opacity=".35"/><stop offset="1" stop-color="#4df3ff" stop-opacity="0"/></linearGradient>'
+             '<linearGradient id="nch" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ee5d6c" stop-opacity="0"/><stop offset="1" stop-color="#ee5d6c" stop-opacity=".35"/></linearGradient></defs>')
+    o.append('<circle cx="540" cy="1050" r="520" fill="url(#ncg)"/><rect x="0" y="900" width="1080" height="400" fill="url(#nch)"/>')
+    o.append('<rect x="0" y="1312" width="1080" height="420" fill="url(#ncr)"/>')
+    for k in range(14): o.append(f'<rect x="{random.randint(0,1000)}" y="{1330+k*28}" width="{random.randint(40,160)}" height="5" fill="{random.choice(["#ff4fd8","#4df3ff","#ffe066"])}" opacity="{0.35-k*0.02:.2f}"/>')
     return "".join(o)
 def bg_beach_sunset():
     o=['<defs><linearGradient id="bs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7e5f"/><stop offset=".55" stop-color="#feb47b"/><stop offset="1" stop-color="#ffd194"/></linearGradient></defs>',
@@ -265,4 +326,11 @@ def bg_beach_sunset():
     for px,lean in ((120,1),(960,-1)):
         o.append(f'<path d="M{px} 1750 Q{px+40*lean} 1450 {px+90*lean} 1180" stroke="#6b4226" stroke-width="36" fill="none"/>')
         for a in (-70,-30,10,50,90): o.append(f'<path d="M{px+90*lean} 1180 q{a*1.5} -50 {a*3} 70" stroke="#264653" stroke-width="32" fill="none" stroke-linecap="round"/>')
+    # calidad v4: sun glow, clouds, wave lines, wet sand shine
+    o.append('<defs><radialGradient id="bsg"><stop offset="0" stop-color="#fff3b0" stop-opacity=".7"/><stop offset="1" stop-color="#fff3b0" stop-opacity="0"/></radialGradient></defs>')
+    o.append('<circle cx="540" cy="980" r="520" fill="url(#bsg)"/>')
+    for cx,cy,w in ((200,420,260),(760,300,320),(520,620,220)):
+        o.append(f'<g fill="#ffe1c4" opacity=".75"><ellipse cx="{cx}" cy="{cy}" rx="{w/2}" ry="26"/><ellipse cx="{cx+w*0.15}" cy="{cy-22}" rx="{w*0.28}" ry="30"/></g>')
+    for k in range(6): o.append(f'<path d="M0 {1100+k*50} Q270 {1085+k*50} 540 {1100+k*50} T1080 {1100+k*50}" stroke="#ffffff" stroke-width="4" fill="none" opacity="{0.25-k*0.03:.2f}"/>')
+    o.append('<path d="M0 1400 Q540 1330 1080 1400 L1080 1440 Q540 1372 0 1440Z" fill="#fff" opacity=".25"/>')
     return "".join(o)

@@ -74,7 +74,11 @@ def scene_html(bg, tag, big, h, sub, chip="#ffd60a", accent="#ffd60a", depth=Tru
     t = (f'<div class="chip">{tag}</div>' + (f'<div class="big" style="font-size:{min(210, int(1500 / max(1, len(str(big)))))}px">{big}</div>' if big else '')
          + (f'<div class="h">{h}</div>' if h else '') + (f'<div class="sub">{sub}</div>' if sub else ''))
     d = 'data-d="1" ' if depth else ''
-    ov = '<div class="glow"></div><div class="vig"></div>' if depth else ''
+    ov = ('<svg class="s" width="1080" height="1920" style="mix-blend-mode:overlay;opacity:.16;pointer-events:none">'
+          '<filter id="gr"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/>'
+          '<feColorMatrix values="0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 1.2 0"/></filter>'
+          '<rect width="1080" height="1920" filter="url(#gr)"/></svg>'
+          '<div class="glow"></div><div class="vig"></div>') if depth else ''
     svg = 'class="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"'
     return (f'<html><head><style>:root{{--chip:{chip};--accent:{accent}}}{CSS}</style></head><body>'
             f'<svg id="bgs" {d}{svg}>{bg}</svg><svg id="fg" {d}{svg}></svg>{ov}<div class="t" id="txt">{t}</div></body></html>')
