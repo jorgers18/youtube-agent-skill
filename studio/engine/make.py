@@ -14,7 +14,7 @@ import difflib, json, os, re, subprocess, sys, shutil
 
 ENGINE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, ENGINE)
-import core  # noqa: E402
+import core, sound, captions  # noqa: E402
 
 HOME = os.path.expanduser(os.environ.get("STUDIO_HOME", "~/.studio"))
 VPY = os.path.join(HOME, "venv", "bin", "python")
@@ -64,13 +64,22 @@ def cmd_render(vd):
     b, o = paths(vd); v = core.load_video(vd); ch = core.load_channel(vd)
     style = ch.get("style", {}); audio = prepare_audio(vd)
     n_sc = len(v.SCENES); gaps = [style.get("gap", 0.35)] * (n_sc - 1) + [style.get("end_hold", 1.0)]
-    parts = []
+    parts = []; cuts = []; t0 = 0.0
     for i, sc in enumerate(v.SCENES):
         pcm, words, D = audio[i]; e = core.envelope(pcm)
         T = D + gaps[i]; n = int(round(T * core.FPS)); fr = []
+        cap = captions.chunks(v.LINES[i], words, getattr(v, "CAPTIONS", None), i) if style.get("captions", True) else []
+        cuts.append(t0); t0 += n / core.FPS
         for k in range(n):
             t = k / core.FPS; a = e[min(k, len(e) - 1)] if t < D else 0.0
-            fr.append({"svg": sc["fn"](t, a, words, D), "ts": 0.6 + 0.4 * core.ease(t / 0.25),
+            svg = sc["fn"](t, a, words, D)
+            if style.get("punch", True) and i > 0:  # transition: quick zoom-in punch + flash on every cut
+                z = 1 + 0.07 * (1 - core.ease(t / 0.22))
+                svg = (f'<g transform="translate(540 960) scale({z:.4f}) translate(-540 -960)">{svg}</g>'
+                       + (f'<rect width="1080" height="1920" fill="#fff" opacity="{0.55 * (1 - t / 0.07):.3f}"/>' if t < 0.07 else ""))
+            if cap:
+                svg += captions.svg(cap, t, style.get("captions_y", 1430), style.get("accent", "#ffd60a"))
+            fr.append({"svg": svg, "ts": 0.6 + 0.4 * core.ease(t / 0.25),
                        "to": min(1, t / 0.12), "bz": 1 + 0.05 * t / T})
         html = os.path.abspath(os.path.join(b, f"s{i}.html"))
         open(html, "w").write(core.scene_html(sc["bg"], v.TAG, sc.get("big"), sc.get("h"), sc.get("sub"),
@@ -90,9 +99,13 @@ def cmd_render(vd):
             fh.write(f"file '{os.path.abspath(a)}'\n")
     full = os.path.join(b, "full.wav")
     sh("ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(b, "auds.txt"), "-c:a", "pcm_s16le", full)
+    if style.get("music", True) or style.get("sfx", True):
+        mixed = os.path.join(b, "mixed.wav")
+        sound.mix(full, mixed, t0, cuts, style.get("mood", "energy"), style.get("music", True), style.get("sfx", True))
+        full = mixed
     mp4 = os.path.join(o, "video.mp4")
     sh("ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(b, "imgs.txt"), "-i", full,
-       "-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-crf", "20", "-preset", "medium",
+       "-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-crf", "18", "-preset", "medium",
        "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-shortest", mp4)
     print("RENDERED", mp4, flush=True)
 

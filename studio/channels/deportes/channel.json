@@ -22,7 +22,13 @@
   "chip": "#ffd60a",
   "accent": "#ffd60a",
   "gap": 0.35,
-  "end_hold": 1.0
+  "end_hold": 1.0,
+  "mood": "energy",
+  "music": true,
+  "sfx": true,
+  "punch": true,
+  "captions": false,
+  "captions_y": 1610
  },
  "voice_elevenlabs": {
   "engine": "elevenlabs",

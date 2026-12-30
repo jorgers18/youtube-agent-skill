@@ -16,7 +16,13 @@
   "chip": "#4cc9f0",
   "accent": "#4cc9f0",
   "gap": 0.35,
-  "end_hold": 1.0
+  "end_hold": 1.0,
+  "mood": "warm",
+  "music": true,
+  "sfx": true,
+  "punch": true,
+  "captions": false,
+  "captions_y": 1610
  },
  "youtube": {
   "handle": "",
