@@ -179,9 +179,9 @@ facts = [
      "debut oficial, el 9-3-2020 contra Genius, marcó de penalti con 74 años",
      "ESPN ('Oldest footballer in the world scores goal in debut match'); FIFA Inside ('How the world's oldest "
      "footballer realised a dream'); Goal (vía buscador, 30/12)",
-     "pendiente"),
+     "verificado"),
     ("Guinness World Records lo reconoce como el futbolista profesional en activo más mayor (74 años y 125 días), "
      "por delante del portero israelí Isaak Hayik (73)",
      "Guinness WR 370408 ('Oldest football (soccer) player (male)'); The National; The New Arab (vía buscador, 30/12)",
-     "pendiente"),
+     "verificado"),
 ]

@@ -74,3 +74,12 @@ Nombre, arte, títulos y miniaturas propios (la mecánica no tiene copyright; no
 - D negro: @Maloka-e3y (pide ser "el número 20") → 1
 - @vanessafernandezgonzalez2805 "B o D o C": voto múltiple, no cuenta (sí sale en la grada)
 - Nuevos para la grada del ep. 4: @Maloka-e3y (camiseta 20), @EliasEnriqueCassagneRondon, @vanessafernandezgonzalez2805
+
+## Episodio 4 (tanda del 30/12/2026): videos/0050-estadio-ep4 "Mi equipo ya tiene camiseta (74/100)"
+- 74 suscriptores (eran 71 en el ep. 3): faltan 26 para los 100 (porterías y banquillos).
+- Votación de la camiseta CERRADA: B rojo 2 · D negro 1 · A azul 0 · C verde 0 -> **GANA EL ROJO**. El equipo del
+  Estadio Santiago sale con camiseta roja y "SANTIAGO" en el pecho (sin escudo hasta la votación).
+- Grada: 22 (19 de antes + 3 nuevos con ★: @Maloka-e3y, dibujado con camiseta negra y el 20 como pidió ·
+  @EliasEnriqueCassagneRondon · @vanessafernandezgonzalez2805). @neymarjunior-v9g8s sigue con la 19.
+- Votación abierta: ESCUDO del estadio: A león · B águila · C estrella · D balón con corona.
+- Cierre: "comenta y sales en la grada del episodio 5". Episodio 5: resultado del escudo.

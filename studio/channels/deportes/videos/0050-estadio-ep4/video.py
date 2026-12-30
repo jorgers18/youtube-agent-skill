@@ -395,11 +395,11 @@ def s4(t, a, W, D):  # cierre + bucle: imagen del gancho con la barra 74/100
     o = team(t, m(a))
     if t < D - 0.35:
         k = ease(t / 0.3)
-        o += (f'<g transform="translate(540,1000) scale({0.4 + 0.6 * k:.2f}) translate(-540,-1000)">'
+        o += (f'<g transform="translate(0,260)"><g transform="translate(540,1000) scale({0.4 + 0.6 * k:.2f}) translate(-540,-1000)">'
               f'<rect x="60" y="880" width="960" height="260" rx="28" fill="#0d0f16" opacity=".94"/>'
               f'<text x="540" y="950" {FONT} font-size="42" fill="#ffd60a">¡COMENTA Y SALES EN EL EP. 5!</text>'
               + bar(120, 975, 840, SUBS, GOAL, 1) +
-              f'<text x="540" y="1115" {FONT} font-size="38" fill="#ffffff">FALTAN {GOAL - SUBS} PARA LAS PORTERÍAS</text></g>')
+              f'<text x="540" y="1115" {FONT} font-size="38" fill="#ffffff">FALTAN {GOAL - SUBS} PARA LAS PORTERÍAS</text></g></g>')
     return o
 
 
