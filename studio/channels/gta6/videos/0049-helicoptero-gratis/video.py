@@ -210,9 +210,7 @@ def hook_image(t, a, talk=True):
 
 
 def s0(t, a, W, D):  # gancho: helicóptero en grande desde el fotograma 0
-    o = hook_image(t, a)
-    o += badge(540, 790, ease(t / 0.3), "CAPÍTULO 1", fill=LIME, fs=64, rot=3)
-    return o
+    return hook_image(t, a)
 
 
 def s1(t, a, W, D):  # casa de Jason en Key Lento -> suroeste -> Southwind
@@ -266,11 +264,11 @@ SKY = ('<defs><linearGradient id="h49sky" x1="0" y1="0" x2="0" y2="1"><stop offs
        '<stop offset="1" stop-color="#90e0ef"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#h49sky)"/>')
 NIGHT = '<rect width="1080" height="1920" fill="#14213d"/>'
 SCENES = [
-    dict(bg=bg_beach_sunset(), fn=s0, big="GRATIS", h="Helicóptero en GTA 6"),
+    dict(bg=bg_beach_sunset(), fn=s0, big="GRATIS", h="Helicóptero", sub="GTA 6 · capítulo 1"),
     dict(bg=NIGHT, fn=s1, h="Casa de Jason → suroeste", sub="hasta Southwind"),
     dict(bg=SKY, fn=s2, h="El muelle del astillero", sub="detrás de la verja abierta"),
     dict(bg=SKY, fn=s3, h="No se guarda", sub="pero vuelas desde el capítulo 1"),
-    dict(bg=bg_beach_sunset(), fn=s4, big="GRATIS", h="Helicóptero en GTA 6"),
+    dict(bg=bg_beach_sunset(), fn=s4, big="GRATIS", h="Helicóptero", sub="GTA 6 · capítulo 1"),
 ]
 
 META = dict(

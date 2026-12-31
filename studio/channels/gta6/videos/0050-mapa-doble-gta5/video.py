@@ -115,9 +115,9 @@ def island(x, y, s, path, fill, label, t, details=True):
                   'stroke-dasharray="20 18" fill="none"/>'
                   + ''.join(f'<rect x="{bx}" y="{by}" width="34" height="{bh}" fill="#fff" stroke="#14213d" stroke-width="4"/>'
                             f'<rect x="{bx + 6}" y="{by + 8}" width="8" height="8" fill="{CYAN}"/>'
-                            for bx, by, bh in ((40, -60, 70), (80, -90, 100), (120, -50, 60), (20, 40, 50)))
+                            for bx, by, bh in ((40, 70, 60), (80, 40, 90), (120, 80, 50), (-20, 110, 40)))
                   + ''.join(f'<circle cx="{px}" cy="{py}" r="22" fill="#2d6a4f"/>' for px, py in
-                            ((-100, -60), (-150, 40), (60, 160), (-60, 180), (140, 80))))
+                            ((-100, -120), (-150, 40), (60, 190), (-80, 170), (140, -110))))
     o = (f'<g transform="translate({x},{y}) scale({s:.2f})">' + toon(inner)
          + f'<text y="{20 + 10 * math.sin(t * 3):.0f}" {FONT} font-size="90" text-anchor="middle" fill="#fff" '
          f'stroke="#111" stroke-width="10" paint-order="stroke">{label}</text></g>')
@@ -196,13 +196,13 @@ def s2(t, a, W, D):  # en tierra, casi GTA 4 + GTA 5 + RDR2 juntos
         k = ease((t - 0.25 * i) / 0.3)
         o += island(x, 900, 0.42 * k, SMALL, fill, lab, t, details=False)
     o += f'<text x="540" y="1130" {FONT} font-size="110" text-anchor="middle" fill="#fff" stroke="#111" stroke-width="8" paint-order="stroke">= CASI</text>'
-    o += island(540, 1530, 0.62 * ease((t - 0.6) / 0.4) + 0.01, BIG, "url(#m50big)", "GTA 6", t)
+    o += island(540, 1560, 0.78 * ease((t - 0.6) / 0.4) + 0.01, BIG, "url(#m50big)", "GTA 6", t)
     return o
 
 
 def s3(t, a, W, D):  # ni en Rockstar lo habían visto todo
     o = DEFS + sea_waves(t, 650, 1900)
-    o += island(540, 1200, 1.15, BIG, "url(#m50big)", "", t)
+    o += island(540, 1280, 1.1, BIG, "url(#m50big)", "", t)
     o += question_marks(t)
     o += binoculars(780, 1620, 1.0, t)
     o += person(240, 1760, 0.42, face="shock", mouth=m(a), **EXPLORER)
