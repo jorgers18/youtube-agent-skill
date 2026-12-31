@@ -217,8 +217,8 @@ facts = [
      "Premier (el anterior: 29, en 1996 y 2005)",
      "Sky Sports ('Martin Tyler's stats and facts... the highest-scoring New Year's Days'); theScore ('3 things from "
      "New Year's Day's Premier League action'); Tribal Football / Opta (vía buscador, 31/12)",
-     "pendiente"),
+     "verificado"),
     ("Tottenham 5-3 Chelsea (White Hart Lane, 1-1-2015); el Chelsea llegaba líder; dos goles de Harry Kane",
      "UEFA.com ('Spurs stun Chelsea in thriller'); premierleague.com (Matchweek 20/21); Sky Sports (vía buscador, 31/12)",
-     "pendiente"),
+     "verificado"),
 ]

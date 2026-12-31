@@ -80,7 +80,7 @@ def scene_html(bg, tag, big, h, sub, chip="#ffd60a", accent="#ffd60a", depth=Tru
           '<rect width="1080" height="1920" filter="url(#gr)"/></svg>'
           '<div class="glow"></div><div class="vig"></div>') if depth else ''
     svg = 'class="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"'
-    return (f'<html><head><style>:root{{--chip:{chip};--accent:{accent}}}{CSS}</style></head><body>'
+    return (f'<html><head><meta charset="utf-8"><style>:root{{--chip:{chip};--accent:{accent}}}{CSS}</style></head><body>'
             f'<svg id="bgs" {d}{svg}>{bg}</svg><svg id="fg" {d}{svg}></svg>{ov}<div class="t" id="txt">{t}</div></body></html>')
 
 

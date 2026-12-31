@@ -238,10 +238,10 @@ facts = [
      "la Premier League; sigue siendo el récord tras 2025-26 (Wolves, 20 puntos)",
      "FourFourTwo ('Derby County's shocking 2007/08 revisited'); The National ('When Derby County became the worst "
      "team in Premier League history'); The Analyst ('Worst Premier League teams'); SI / Sky Sports 2026 (vía buscador, 31/12)",
-     "pendiente"),
+     "verificado"),
     ("El 29-3-2008 (Derby 2-2 Fulham, Birmingham 3-1 Man City) el Derby quedó descendido: primer equipo de la Premier "
      "en descender en marzo",
      "FourFourTwo ('On this day in 2008: Derby's record-breaking relegation'); Sports Mole ('Derby County suffer "
      "earliest ever Premier League relegation'); Wikipedia 2007-08 Derby County season (vía buscador, 31/12)",
-     "pendiente"),
+     "verificado"),
 ]
