@@ -30,3 +30,8 @@ todo (humano, sin violencia), pregunta para comentar + "Sígueme: cada día una 
 | H14 | Le llegó una carta… que escribió él con 8 años | Su maestra guardó 30 años las cartas al «yo del futuro» de su clase de 1996 y, con 89, las envía una a una: «Eras el último» | **usada**: 0037-carta-de-nino (29/12/2026, piso 7 del Edificio, preview OK) |
 | H15 | Llamó a su casa vacía… y contestó su propia voz | El contestador de 1994 es de su madre (también Marta, misma voz), que vivió en ese piso hasta que nació ella; nadie borró la cinta; último mensaje de la abuela en 1996 | **usada**: 0039-contestador-su-voz (30/12/2026, piso 9, preview OK) |
 | H16 | Vive solo… y cada noche cantan dentro de su casa | Un vigilabebés de los 90 olvidado en su armario capta al padre primerizo del piso 11 cantando la nana a las 3:00 | **usada**: 0040-nana-de-las-tres (30/12/2026, piso 10, preview OK) |
+| H17 | Vive solo… y alguien le hace fotos mientras duerme | El robot aspirador que le regalaron por Navidad limpia a las 4:00 y fotografía cada «obstáculo»: su mano colgando de la cama | **usada**: 0041-fotos-mientras-duerme (31/12/2026, A, formato corto 25-30 s, preview OK) |
+| H18 | Se hizo un selfi solo… y detrás alguien brindaba | La mujer de la foto está al otro lado del cristal: la vecina de enfrente, que también cena sola, lleva tres Nocheviejas brindando con él sin que él lo sepa | **usada**: 0042-selfi-nochevieja (31/12/2026, B, Nochevieja, formato corto, preview OK) |
+
+
+**Desde el 31/12/2026 (alarma: 49-55 s → 26-46 visitas):** 25-30 s, 70-80 palabras, 6 frases; 1.ª frase = título (≤50 caracteres, «Situación normal… y detalle imposible»); sin presentaciones; sin el Edificio en la voz (solo la barra final SUBS/50 + «Sígueme: cada día una historia nueva»).

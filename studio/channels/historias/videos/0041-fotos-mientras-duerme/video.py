@@ -213,24 +213,24 @@ def bg_under_bed():
 
 # ---------------------------------------------------------------- scenes
 def s0(t, a, W, D):  # hook: big sign from frame 0 + phone with the photo
-    return (dust(t) + phone(540, 1330, 0.62 + 0.01 * math.sin(t * 2), t, photo_sleeping())
-            + banner("4:00", 560, 210, RED)
-            + banner("¿QUIÉN LE HACE", 760, 104, GOLD) + banner("FOTOS DORMIDO?", 880, 104, GOLD))
+    return (dust(t) + phone(540, 1420, 0.9 + 0.01 * math.sin(t * 2), t, photo_sleeping())
+            + banner("4:00", 470, 200, RED)
+            + banner("¿QUIÉN LE HACE", 650, 104, GOLD) + banner("FOTOS DORMIDO?", 770, 104, GOLD))
 
 
 def s1(t, a, W, D):  # Álex wakes up, a new photo every morning
     tp = wt(W, "cuatro", D * 0.7)
     o = [dust(t, seed=5), alex(330, 1860, 1.75, face="shock", tilt=1.5 * math.sin(t * 2)),
          phone(820, 1080, 0.55, t, photo_sleeping())]
-    o.append(text_pop("CADA MAÑANA", 540, 330, ease(t / 0.3), size=104, fill=GOLD))
+    o.append(text_pop("CADA MAÑANA", 540, 450, ease(t / 0.3), size=104, fill=GOLD))
     if t >= tp:
-        o.append(text_pop("04:00", 820, 540, ease((t - tp) / 0.3), size=120, fill=RED))
+        o.append(text_pop("04:00", 820, 640, ease((t - tp) / 0.3), size=120, fill=RED))
     return "".join(o)
 
 
 def s2(t, a, W, D):  # all from the floor
     o = [phone(540, 1100, 0.95 + 0.02 * math.sin(t * 1.5), t, photo_sleeping(low=True)),
-         text_pop("DESDE EL SUELO", 540, 330, ease(t / 0.3), size=110, fill=PINK)]
+         text_pop("DESDE EL SUELO", 540, 450, ease(t / 0.3), size=110, fill=PINK)]
     return "".join(o)
 
 

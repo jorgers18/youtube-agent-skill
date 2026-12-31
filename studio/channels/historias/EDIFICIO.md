@@ -71,3 +71,6 @@ dos títulos.
 |---|---|---|---|
 | 0 | 0030-edificio-ep0 | 25/12/2026 | Portal con buzones vacíos, planta 13 en la niebla, barra 23/50, votación del nombre |
 | 1 | 0034-edificio-ep1 | 27/12/2026 | Buzón n.º 1 = @jimenagarcia6990, 1.ª propuesta de nombre «A Renzo» (se piden más), 23→27, repaso pisos 1-3, votación piso 5 (llave / ascensor), barra 27/50 |
+
+## 31/12/2026: formato corto
+Desde 0041 el Edificio ya no se nombra en la voz ni en los rótulos: solo la barra final (27/50) con «Sígueme: cada día una historia nueva». 0041-fotos-mientras-duerme y 0042-selfi-nochevieja no tienen piso asignado. El piso 11 (anunciado en el pinned de 0040) sigue pendiente.

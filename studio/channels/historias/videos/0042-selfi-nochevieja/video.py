@@ -211,15 +211,15 @@ def window_lit(t):
 
 # ---------------------------------------------------------------- scenes
 def s0(t, a, W, D):  # hook: big sign from frame 0 + the selfie
-    return (selfie(540, 1360, 0.62 + 0.01 * math.sin(t * 2), t)
-            + banner("¿QUIÉN BRINDA", 520, 120, GOLD) + banner("DETRÁS?", 660, 140, GOLD))
+    return (selfie(540, 1390, 0.85 + 0.01 * math.sin(t * 2), t)
+            + banner("¿QUIÉN BRINDA", 450, 120, GOLD) + banner("DETRÁS?", 590, 140, GOLD))
 
 
 def s1(t, a, W, D):  # Nochevieja, Pablo alone, selfie with the grapes
     tf = wt(W, "foto", D * 0.6)
     o = [pablo(420, 1900, 1.8, face="smile", tilt=1.5 * math.sin(t * 2)),
          grapes_bowl(860, 1330, 1.1), clock(780, 880, 0.8, "23:59"),
-         text_pop("NOCHEVIEJA", 540, 340, ease(t / 0.3), size=120, fill=GOLD)]
+         text_pop("NOCHEVIEJA", 540, 450, ease(t / 0.3), size=120, fill=GOLD)]
     if tf <= t < tf + 0.4:
         o.append(f'<rect width="1080" height="1920" fill="#fff" opacity="{0.8 * (1 - (t - tf) / 0.4):.2f}"/>')
     return "".join(o)
