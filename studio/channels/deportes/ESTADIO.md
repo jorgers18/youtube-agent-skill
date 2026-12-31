@@ -83,3 +83,4 @@ Nombre, arte, títulos y miniaturas propios (la mecánica no tiene copyright; no
   @EliasEnriqueCassagneRondon · @vanessafernandezgonzalez2805). @neymarjunior-v9g8s sigue con la 19.
 - Votación abierta: ESCUDO del estadio: A león · B águila · C estrella · D balón con corona.
 - Cierre: "comenta y sales en la grada del episodio 5". Episodio 5: resultado del escudo.
+- 31/12: @ANDRESMARTINF77 vota D (balón con corona) en ep4 → nuevo para la grada del ep5.

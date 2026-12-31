@@ -123,3 +123,6 @@ Los productores, además, al dibujar:
 - **Personajes** (`art.player`, `art.person`, `art.animal`, `art.car`): acabado cartoon automático con `art.toon()`: contorno oscuro, sombra en el lado inferior derecho y brillo arriba a la izquierda. Además, cara con blanco de ojos, cejas y brillo, cabeza con degradado y camiseta con sombreado. Los productores pueden envolver cualquier dibujo propio con `art.toon(svg)` para el mismo acabado.
 - **Fondos:** el estadio es nuevo (techo, tres gradas con filas y público, focos con haz de luz, neblina, vallas de publicidad y césped en perspectiva). La ciudad neón lleva reflejos en el asfalto y brillo del sol, y la playa nubes, olas y arena mojada. Todos los fondos llevan un grano fino de textura.
 - **Regla:** en los dibujos propios de cada vídeo, usa `art.toon()` en el protagonista y los objetos principales.
+
+## 17. Historias cortas (31/12/2026)
+Las historias de 49-55 s se hundieron (26-46 visitas). Desde el 31/12: 25-30 s, 6 frases, sin nombrar el Edificio en la voz (solo la barra al final). Dato Loco: "pruébalo ahora" sobre tu cuerpo es lo que más funciona (cosquillas 1,5k).

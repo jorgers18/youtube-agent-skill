@@ -96,5 +96,7 @@ de la semana queda en espera hasta ese visto bueno.
 
 - 30/12: tanda de 8 entregada. Subs: fútbol 74, GTA 33, Dato Loco 48, historias 27.
 
+- 31/12: tanda de 8 entregada (primera con calidad v4). Subs: fútbol 77, GTA 33, Dato Loco 48, historias 27.
+
 ## Plan semanal por defecto
 3 deportes · 2 infantil · 2 GTA 6
