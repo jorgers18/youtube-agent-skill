@@ -204,8 +204,8 @@ def cmd_preview(vd):
         D = max(1.0, len(fake) * 0.3); svg = sc["fn"](D * 0.6, 0.5, fake, D)
         page = core.scene_html(sc["bg"], v.TAG, sc.get("big"), sc.get("h"), sc.get("sub"),
                                style.get("chip", "#ffd60a"), style.get("accent", "#ffd60a")).replace(
-            '<svg id="fg" class="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>',
-            f'<svg id="fg" class="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">{svg}</svg>')
+            '<svg id="fg" data-d="1" class="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>',
+            f'<svg id="fg" data-d="1" class="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">{svg}</svg>')
         p = os.path.abspath(os.path.join(b, f"preview{i}.html")); open(p, "w").write(page); fs.append(p)
     sh("node", os.path.join(ENGINE, "shot.js"), *fs)
     from PIL import Image
