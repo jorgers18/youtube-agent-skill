@@ -84,3 +84,12 @@ Nombre, arte, títulos y miniaturas propios (la mecánica no tiene copyright; no
 - Votación abierta: ESCUDO del estadio: A león · B águila · C estrella · D balón con corona.
 - Cierre: "comenta y sales en la grada del episodio 5". Episodio 5: resultado del escudo.
 - 31/12: @ANDRESMARTINF77 vota D (balón con corona) en ep4 → nuevo para la grada del ep5.
+
+## Episodio 5 (tanda del 01/01/2027): videos/0054-estadio-ep5 "Mi estadio ya tiene escudo (79/100)"
+- 79 suscriptores (eran 74 en el ep. 4): faltan 21 para los 100 (porterías y banquillos).
+- Votación del escudo CERRADA (un voto por persona): D balón con corona 1 (@ANDRESMARTINF77) · A 0 · B 0 · C 0 ->
+  **GANA EL BALÓN CON CORONA**. @vanessafernandezgonzalez2805 "B o D o C": voto múltiple, no cuenta.
+  El escudo (rojo, borde dorado, balón con corona y cinta "SANTIAGO") sale grande en la fachada del estadio.
+- Grada: 23 (22 de antes + @ANDRESMARTINF77 con ★).
+- Votación abierta: MASCOTA del estadio: A lobo · B dragón · C toro · D gato.
+- Cierre: "comenta y sales en la grada del episodio 6". Episodio 6: resultado de la mascota.
