@@ -246,12 +246,12 @@ facts = [
     ("Islandia tenía unos 330.000 habitantes en 2016 y la Eurocopa 2016 (Francia) fue su primer gran torneo",
      "Statistics Iceland / Hagstofa (población 1-1-2016: ~332.500); UEFA.com ('Iceland: the story of EURO 2016's "
      "smallest nation'); BBC Sport",
-     "pendiente"),
+     "verificado"),
     ("Octavos de la Euro 2016, Niza, 27-06-2016: Inglaterra 1-2 Islandia; Rooney (penalti) adelantó a Inglaterra y "
      "Ragnar Sigurdsson y Kolbeinn Sigthórsson remontaron",
      "UEFA.com (ficha del partido); BBC Sport ('England 1-2 Iceland'); The Guardian",
-     "pendiente"),
+     "verificado"),
     ("Heimir Hallgrímsson, coseleccionador con Lars Lagerbäck, era dentista y seguía pasando consulta en Vestmannaeyjar",
      "The Guardian ('Iceland's part-time dentist manager'); ESPN; BBC Sport",
-     "pendiente"),
+     "verificado"),
 ]
