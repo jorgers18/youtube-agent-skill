@@ -1,0 +1,6 @@
+{
+ "script": "Su altavoz obedece órdenes… mientras ella duerme. Cada mañana, Lara ve en la aplicación lo mismo: «Apagar luces, tres y doce». Vive sola, y a esa hora no hay nadie despierto en su casa. Abre el historial de voz, sube el volumen y pulsa reproducir. Es su propia voz, dormida, repitiendo en sueños lo que su madre le decía cada noche: «Apaga la luz, que ya es tarde». ¿Hablas en sueños? Comenta. Sígueme: cada día una historia nueva.",
+ "heard": "Su altavoz obedece órdenes mientras ella duerme. Cada mañana, Lara ve en la aplicación lo mismo apagar luces 3 y 12. Sive sola y a esa hora no hay nadie despierto en su casa. Abre el historial de voz, sube el volumen y pulsa a reproducir. Su propia voz dormida, repitiendo en sueños lo que su madre le decía cada noche, apaga la luz que ya es tarde. Hablas en sueños, comenta, sígueme cada día una historia nueva.",
+ "similarity_raw": 0.949,
+ "note": "Numbers are heard as digits, so raw similarity below 1.0 is normal; read both texts."
+}

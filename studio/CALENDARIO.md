@@ -51,7 +51,8 @@ con al menos 2 días (4 tandas) planificados por delante. Nunca repetir tema ent
 | 2026-12-29 | 15:00 | A 0047 San Marino 8 s + B 0048 36-0 | A 0045 moto más rápida + B 0046 Scarface | A 0037 Baarle + B 0038 Dato de @Racin131 (oso polar) | A 0037 carta de niño + B 0038 ascensor piso 8 | entregado |
 | 2026-12-30 | 15:00 | A 0049 abuelo 74 años + B 0050 estadio ep4 (gana el rojo) | A 0047 jet privado + B 0048 39 M jugadores | A 0039 cosquillas + B 0040 hora de Polonia | A 0039 contestador + B 0040 nana de las 3 | entregado |
 | 2026-12-31 | 15:00 | A 0051 33 goles Año Nuevo + B 0052 Derby 11 puntos | A 0049 helicóptero + B 0050 mapa doble | A 0041 anular + B 0042 ojos espejo | A 0041 fotos dormido + B 0042 selfi Nochevieja | entregado |
-| 2027-01-01 | 15:00 | A 0053 + B 0054 (ESTADIO ep. 5 si hay votos de escudo) | A 0051 (útil) + B 0052 (GARAJE ep. 2 si hay comentarios) | A 0043 (cuerpo) + B 0044 (mapa; MUSEO ep. 2 si cruza 50) | A 0043 + B 0044 misterio inquietante (piso 11-12) | planificado |
+| 2027-01-01 | 15:00 | A 0053 Islandia + B 0054 estadio ep5 (escudo corona) | A 0051 dinero rápido + B 0052 10x interiores | A 0043 dos narices + B 0044 museo ep2 (sala 1) | A 0043 altavoz + B 0044 reloj pasos | entregado |
 | 2027-01-02 | 15:00 | A 0055 + B 0056 | A 0053 (útil) + B 0054 | A 0045 (cuerpo, pruébalo) + B 0046 | A 0045 + B 0046 historias cortas 25-30 s | planificado |
+| 2027-01-03 | 15:00 | A 0057 (selección pequeña) + B 0058 | A 0055 (útil) + B 0056 (GARAJE ep. 2 si comentarios) | A 0047 (pruébalo) + B 0048 (mapa) | A 0047 + B 0048 historias cortas (aparato de casa) | planificado |
 
 > Desde el 9/12/2026: una sola tanda diaria, entregada a las 15:00 (Madrid).
