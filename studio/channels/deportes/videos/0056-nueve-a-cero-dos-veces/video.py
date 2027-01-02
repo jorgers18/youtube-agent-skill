@@ -110,8 +110,8 @@ def badge(x, y, s, t, txt1, txt2):
          f'<stop offset=".6" stop-color="#f4b400"/><stop offset="1" stop-color="#a86f00"/></radialGradient></defs>'
          f'<path d="M-90 -260 L-20 -120 L20 -120 L90 -260 L40 -260 L0 -180 L-40 -260 Z" fill="#1d4ed8"/>'
          f'<circle cx="0" cy="0" r="140" fill="url(#med56)"/><circle cx="0" cy="0" r="112" fill="none" stroke="#a86f00" stroke-width="8"/>'
-         f'<text x="0" y="-10" {FONT} font-size="56" fill="#5a3a00">{txt1}</text>'
-         f'<text x="0" y="50" {FONT} font-size="40" fill="#5a3a00">{txt2}</text>'
+         f'<text x="0" y="-10" {FONT} font-size="44" fill="#5a3a00">{txt1}</text>'
+         f'<text x="0" y="40" {FONT} font-size="27" fill="#5a3a00">{txt2}</text>'
          f'<ellipse cx="-50" cy="-70" rx="34" ry="16" fill="#ffffff" opacity=".6"/>')
     spark = (f'<polygon points="130,-140 140,-116 166,-116 145,-100 153,-76 130,-90 107,-76 115,-100 94,-116 120,-116" '
              f'fill="#ffffff" opacity="{0.4 + 0.6 * abs(math.sin(t * 3)):.2f}"/>')
@@ -152,7 +152,7 @@ def s0(t, a, W, D):  # gancho: "9-0 EN LA PREMIER" desde el fotograma 0
 def s1(t, a, W, D):  # 2019, en casa, contra el Leicester
     tn = wa(W, ["nueve"], D * 0.45)
     n = min(9, int(max(0.0, t - tn) / 0.18) + (1 if t >= tn else 0))
-    o = net(540, 1090, 1.05, t, n)
+    o = net(540, 640, 0.95, t, n)
     o += player(300, 1500 + 4 * math.sin(t * 3), 1.0, face="shock" if t >= tn else "sad", mouth=m(a), pose="stand", **SOU)
     o += player(810, 1500 + 6 * math.sin(t * 5), 0.95, face="joy", flip=True, pose="celebrate", **LEI)
     tc = wa(W, ["estadio", "propio"], D * 0.7)
@@ -230,12 +230,12 @@ facts = [
     ("Southampton 0-9 Leicester en St Mary's (25-10-2019): mayor victoria a domicilio de la historia de la Premier e "
      "igualaba la mayor goleada (Man Utd 9-0 Ipswich, 1995)",
      "premierleague.com (ficha 59110); ESPN ('9 amazing things record Premier League win'); The National",
-     "pendiente"),
+     "verificado"),
     ("Manchester United 9-0 Southampton en Old Trafford (02-02-2021); el Southampton acabó con nueve (dos expulsados)",
      "Sky Sports (crónica 429051); Sports Illustrated ('Man United hangs 9 on 9-man Southampton'); CBS Sports; "
      "FourFourTwo",
-     "pendiente"),
+     "verificado"),
     ("El Southampton es el único equipo que ha perdido 9-0 dos veces en la Premier",
      "CBS Sports; Goal ('Manchester United equal record Premier League win'); Yahoo Sports",
-     "pendiente"),
+     "verificado"),
 ]

@@ -256,11 +256,11 @@ facts = [
      "Mundial",
      "Al Jazeera (14-10-2025, 'Cape Verde clinches historic first qualification'); ESPN Africa; theScore "
      "('2nd-smallest nation to qualify')",
-     "pendiente"),
+     "verificado"),
     ("Se clasificó el 13-10-2025 ganando 3-0 a Esuatini en Praia",
      "Fox Sports/AP; Flashscore/Soccerway ('History written as Cape Verde beat Eswatini'); Al Jazeera",
-     "pendiente"),
+     "verificado"),
     ("Acabó primero del grupo D por delante de Camerún (4 puntos), que tiene 8 Mundiales (récord africano)",
      "Al Jazeera; ESPN Africa; Fox Sports",
-     "pendiente"),
+     "verificado"),
 ]
