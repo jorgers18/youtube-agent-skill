@@ -144,11 +144,11 @@ def mapa(x, y, s, t=0.0, brillo=1.0, etiquetas=True, gorro=True):
     o.append(f'<circle cx="{cx:.0f}" cy="{cy:.0f}" r="{s * (1.6 + 0.5 * p):.0f}" fill="none" stroke="#ffd60a" '
              f'stroke-width="8" opacity="{0.9 - 0.6 * p:.2f}"/>')
     if gorro:
-        o.append(sombrero(cx, cy - s * 0.2, s / 110, t))
+        o.append(sombrero(cx + s * 2.2, cy - s * 1.9, max(0.4, s / 150), t))
     if etiquetas:
-        o.append(f'<text x="{-s * 1.5:.0f}" y="{-s * 1.5:.0f}" {FONT} font-size="{s * 0.75:.0f}" fill="#fff" stroke="#111" '
+        o.append(f'<text x="{-s * 1.5:.0f}" y="{-s * 1.5:.0f}" {FONT} font-size="{max(56, s * 0.9):.0f}" fill="#fff" stroke="#111" '
                  f'stroke-width="7" paint-order="stroke">SUDÁFRICA</text>'
-                 f'<text x="{cx:.0f}" y="{cy + s * 2.3:.0f}" {FONT} font-size="{s * 0.62:.0f}" fill="#80ed99" stroke="#111" '
+                 f'<text x="{cx:.0f}" y="{cy + s * 1.6 + 40:.0f}" {FONT} font-size="{max(50, s * 0.5):.0f}" fill="#80ed99" stroke="#111" '
                  f'stroke-width="7" paint-order="stroke">LESOTO</text>')
     o.append('</g>')
     return "".join(o)
@@ -196,14 +196,14 @@ def montana(x, y, k, t=0.0, linea=1.0):
                  f'<text x="-120" y="-560" {FONT} font-size="48" fill="#fff" stroke="#111" stroke-width="6" '
                  'paint-order="stroke">3.482 m</text>'
                  f'<circle cx="-440" cy="-160" r="18" fill="#e63946" stroke="#111" stroke-width="5"/>'
-                 f'<text x="-300" y="-180" {FONT} font-size="48" fill="#e63946" stroke="#111" stroke-width="6" '
+                 f'<text x="-170" y="-180" {FONT} font-size="48" fill="#e63946" stroke="#111" stroke-width="6" '
                  'paint-order="stroke">MÍNIMO 1.400 m</text>')
     o.append('</g>')
     return "".join(o)
 
 
 def hook_image(t):
-    return (mar(t) + mapa(540, 1050, 95 + 3 * math.sin(t * 2), t) + nubes(t)
+    return (mar(t) + mapa(520, 1060, 55 + 2 * math.sin(t * 2), t) + nubes(t)
             + card(540, 1620, 1, "¡UN PAÍS DENTRO!", "#e63946", "#fff", 60, 640))
 
 
@@ -213,9 +213,11 @@ def s0(t, a, W, D):  # gancho: mapa de Sudáfrica con Lesoto dentro latiendo
 
 
 def s1(t, a, W, D):  # zoom a Lesoto, rodeado por completo
-    z = 95 + 60 * ease(t / 1.6)
+    e = ease(t / 1.6)
+    z = 55 + 75 * e
     tr = wa(W, ["rodeado"], D * 0.45)
-    out = mar(t, 2) + mapa(540 - (z - 95) * 3.0, 1000 - (z - 95) * 0.9, z, t) + nubes(t)
+    ox, oy = 520 + (540 - 3.5 * z - 520) * e, 1060 + (1050 - 1.2 * z - 1060) * e
+    out = mar(t, 2) + mapa(ox, oy, z, t) + nubes(t)
     out += card(540, 1700, 1, "RODEADO POR COMPLETO" if t >= tr else "ES LESOTO", "#ffd60a", "#111", 56, 780)
     return out
 
@@ -223,9 +225,9 @@ def s1(t, a, W, D):  # zoom a Lesoto, rodeado por completo
 def s2(t, a, W, D):  # solo tres: Lesoto + San Marino + Vaticano
     ti = wa(W, ["Marino"], D * 0.45)
     k = ease((t - ti + 0.3) / 0.5) if t >= ti - 0.3 else 0.0
-    out = mar(t, 3) + mapa(540 - 250 * k, 1050 - 250 * k, 95 - 45 * k, t, etiquetas=k < 0.5, gorro=True)
+    out = mar(t, 3) + mapa(520 - 250 * k, 1060 - 300 * k, 55 - 20 * k, t, etiquetas=k < 0.5, gorro=k < 0.5)
     if k > 0:
-        out += italia(640, 1200, 1.1 * k, t, a=k)
+        out += italia(660, 1280, 1.05 * k, t, a=k)
     out += nubes(t) + card(540, 1720, 1, "SOLO HAY 3", "#80ed99", "#111", 64, 520)
     return out
 
@@ -246,11 +248,11 @@ def s4(t, a, W, D):  # CTA + barra del museo; bucle: termina en el mapa del ganc
 
 
 SCENES = [
-    dict(bg=bg_soft("#023e8a", "#00b4d8", 1), fn=s0, big="LESOTO", h="un país dentro de otro"),
+    dict(bg=bg_soft("#023e8a", "#00b4d8", 1), fn=s0, big="LESOTO", h="dentro de otro"),
     dict(bg=bg_soft("#03045e", "#0077b6", 2), fn=s1, h="Rodeado", sub="por Sudáfrica"),
     dict(bg=bg_soft("#1d3557", "#457b9d", 3), fn=s2, h="Solo hay tres", sub="en el mundo"),
     dict(bg=bg_soft("#2d6a4f", "#95d5b2", 4), fn=s3, h="Todo en alto", sub="el único país así"),
-    dict(bg=bg_soft("#023e8a", "#00b4d8", 5), fn=s4, big="LESOTO", h="un país dentro de otro"),
+    dict(bg=bg_soft("#023e8a", "#00b4d8", 5), fn=s4, big="LESOTO", h="dentro de otro"),
 ]
 
 META = dict(
