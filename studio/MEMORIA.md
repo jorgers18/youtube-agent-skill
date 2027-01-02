@@ -57,3 +57,4 @@
 - 31/12 (3): CALIDAD v4: art.toon() en personajes/coches/animales, caras mejoradas, estadio nuevo, ciudad neón y playa mejoradas, grano en todos los fondos (CRECIMIENTO §16).
 - 31/12: runq.sh usaba el STUDIO_HOME viejo → arreglado (por defecto /root/.studio). Historias pasan a 25-30 s (§17).
 - 01/01: Dato Loco llega a 50 → Museo ep2 (sala 1, votación de tema). Estadio ep5: escudo = balón con corona; votación mascota. Historias cortas suben (274 vistas vs 26-46).
+- 02/01: tanda entregada. Los episodios estadio ep5 y museo ep2 aún sin subir por el dueño (no aparecen en el canal).
